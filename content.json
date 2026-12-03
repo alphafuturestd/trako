@@ -1,59 +1,308 @@
 {
-"uk":{
-"title":"Trako — датчик черги для фур",
-"description":"Trako стежить за чергою через камеру Android і подає сигнал про рух. Дізнайтеся, як працює застосунок і як отримати 3 місяці PRO за відео.",
-"nav":["Як працює","Акція","Запитання"],"skip":"До основного вмісту","language":"Мова сайту",
-"hero":["Не проспи,","коли рушає черга!","Trako — розумний помічник для далекобійників. Камера смартфона стежить за рухом черги та подає звуковий сигнал, коли вантажівки попереду починають рухатися.","Завантажити Trako","Отримати 3 місяці PRO","Вантажівки в черзі на нічному логістичному пункті"],
-"how":["Як працює Trako","Від камери до сигналу","Закріпіть телефон і залиште Trako відкритим, поки вантажівка стоїть у черзі.","Екран спостереження Trako з рамкою на вантажівці"],
-"features":[["Камера бачить чергу","Спрямуйте камеру на вантажівку попереду й виберіть денний або нічний режим."],["Ви визначаєте зону","Наведіть рамку на виразні деталі кузова вдень або задній ліхтар уночі."],["Trako подає сигнал","Після підтвердження руху застосунок вмикає звук або вібрацію за вашими налаштуваннями."]],
-"places":["Де допомагає Trako","Коли рухаються з паузами"],
-"contexts":[["Пункти пропуску","Черги перед кордоном.","Вантажівки в черзі на пункті пропуску"],["Митні пости","Очікування перед оглядом.","Вантажівка у своєму ряду"],["Склади","Черга на завантаження.","Вантажівка на території складу"],["Порти й термінали","Очікування в зоні в’їзду.","Вантажівка біля портових контейнерів"]],
-"promo":["Відеоакція Trako","Зніми відео про Trako —","отримай 3 місяці PRO безкоштовно!","Покажи, як користуєшся Trako. Після перевірки й схвалення відео ти отримаєш 3 місяці PRO.","Взяти участь в акції","Запиши відео","Опублікуй","Надішли посилання"],
-"examples":["Приклади відео","Ідеї для твого відео","Відео ще не додано",["Відгук водія","Демонстрація Trako","Спостереження в черзі"]],
-"steps":["Як взяти участь","Від відео до PRO",["Запиши коротке відео про Trako.","Опублікуй відео на платформі, дозволеній правилами акції.","Скопіюй публічне посилання.","Підготуй заявку на сайті й надішли її поштою.","Дочекайся перевірки.","Після схвалення отримай 3 місяці PRO."]],
-"form":["Заявка на акцію","Надішли посилання","Сайт підготує чернетку. Перевір її й натисни «Надіслати» у своїй поштовій програмі.","Ім’я","Країна","Посилання на опубліковане відео","Повідомлення (необов’язково)","Посилання має відкриватися без входу в обліковий запис.","Підготувати лист","Якщо пошта не відкрилася, скопіюй адресу й надішли заявку вручну.","Копіювати","Адресу скопійовано.","Виділи й скопіюй адресу вручну.","Відкрий свою пошту, перевір чернетку й надішли лист.","Введи публічне посилання, що починається з https:// або http://.","Заповни це поле.","Заявка на акцію Trako — 3 місяці PRO"],
-"faq":["Запитання про акцію",[["Хто може взяти участь?","Критерії участі ще уточнюються. Перед публікацією звірся з умовами акції."],["Що показати у відео?","Покажи Trako в реальному сценарії: запущену камеру, вибрану рамку або сигнал руху."],["Якої тривалості має бути відео?","Мінімальну та максимальну тривалість ще не підтверджено."],["Які платформи приймаються?","Перелік платформ ще не підтверджено. Підготуй публічне посилання, доступне без входу."],["Як перевіряють заявку?","Команда переглядає публічне відео й перевіряє його відповідність умовам акції. Строк відповіді ще не встановлено."],["Як отримати PRO?","Після схвалення команда повідомить, як отримати 3 місяці PRO."],["Чи можуть брати участь чинні користувачі PRO?","Правила для чинних користувачів PRO ще уточнюються."]]],
-"download":["Спробуй Trako вже сьогодні","Постав смартфон у тримач, наведи рамку й увімкни спостереження за чергою.","Відкрити в Google Play"],
-"footer":["Політика конфіденційності","Умови акції","Зв’язок із розробником","На головну"],
-"privacy":[["Дані заявки","Форма створює чернетку локально у браузері. Trako отримає ім’я, країну, посилання й повідомлення лише після того, як ти надішлеш лист. Не додавай дані, які не потрібні для участі."],["Використання даних","Команда використовує отримані дані для перевірки заявки, відповіді та надання винагороди після схвалення. Відеофайли через сайт не завантажуються."],["Сторонні сервіси","Поштовий сервіс, GitHub Pages, Google Play і платформа з відео обробляють дані за власними правилами. Сайт не використовує аналітичні трекери."],["Політика Android-застосунку","Повна політика конфіденційності Trako для Android"]],
-"terms":[["Що пропонує Trako","Після перевірки й схвалення відео команда надає 3 місяці PRO."],["Як подати заявку","Опублікуй відео за правилами акції й надішли публічне посилання поштою. Підготовка чернетки на сайті не означає, що заявку надіслано."],["Що ще потрібно підтвердити","Критерії участі, платформи, тривалість відео, строки акції та перевірки, порядок видачі винагороди і правила для чинних користувачів PRO ще уточнюються."],["Перевірка та винагорода","Команда перегляне заявку. Сам факт публікації або відкриття форми не активує PRO. Деталі отримання винагороди надійдуть після схвалення."]]
-},
-"en":{
-"title":"Trako — Truck Queue Alarm",
-"description":"Trako uses your Android camera to watch a truck queue and alert you when it moves. See how it works and how to earn 3 months of PRO with a video.",
-"nav":["How it works","Video promotion","FAQ"],"skip":"Skip to content","language":"Site language",
-"hero":["Don’t miss it","when the queue moves.","Trako helps truck drivers keep an eye on the queue. Your phone camera watches the truck ahead and sounds an alert when the queue starts moving.","Download Trako","Get 3 months of PRO","Trucks waiting at a logistics checkpoint at night"],
-"how":["How it works","From camera to alert","Mount your phone and leave Trako open while your truck is waiting.","Trako monitoring screen with a frame on the truck ahead"],
-"features":[["Watch the queue","Point the camera at the truck ahead and choose Day or Night mode."],["Set the detection area","Frame a clear detail on the truck during the day or its rear light at night."],["Hear the alert","Once Trako confirms movement, it plays a sound or vibrates according to your settings."]],
-"places":["Where Trako helps","For queues that move in bursts"],
-"contexts":[["Border crossings","Waiting to reach the border.","Trucks waiting at a checkpoint"],["Customs checkpoints","Queuing before inspection.","A truck waiting in its lane"],["Warehouses","Waiting for a loading bay.","A truck at a warehouse"],["Ports and terminals","Waiting in the entry lane.","A truck by shipping containers"]],
-"promo":["Trako video promotion","Make a video about Trako and get","3 months of PRO free!","Show how you use Trako. Once your video is reviewed and approved, you’ll receive 3 months of PRO.","Join the promotion","Record a video","Publish it","Send the link"],
-"examples":["Video examples","Ideas for your video","Video pending",["Driver testimonial","Trako walkthrough","Monitoring a real queue"]],
-"steps":["How to enter","From your video to PRO",["Record a short video about Trako.","Publish it on a platform allowed by the promotion rules.","Copy the public video link.","Prepare your entry here and send it by email.","Wait for your entry to be reviewed.","Get 3 months of PRO after approval."]],
-"form":["Promotion entry","Send your video link","This site prepares an email draft. Review it and press Send in your email app.","Name","Country","Published video link","Message (optional)","The link should open without signing in.","Prepare email","If your email app doesn’t open, copy the address and send the entry manually.","Copy","Email address copied.","Select and copy the address manually.","Open your email app, review the draft and press Send.","Enter a public link starting with https:// or http://.","Fill out this field.","Trako promotion entry — 3 months of PRO"],
-"faq":["Frequently asked questions",[["Who can enter?","The eligibility criteria are still being finalized. Check the promotion terms before publishing."],["What should the video show?","Show Trako in use. You can demonstrate the camera, the detection frame or a movement alert."],["How long should the video be?","Minimum and maximum lengths are still to be confirmed."],["Which platforms are accepted?","The list of accepted platforms is still to be confirmed. Use a public link that opens without signing in."],["How is my entry reviewed?","The team checks the public video against the promotion terms. A review timeline is still to be set."],["How do I get PRO?","After approval, the team will tell you how to claim your 3 months of PRO."],["Can existing PRO users enter?","Eligibility for existing PRO users is still being finalized."]]],
-"download":["Try Trako today","Mount your phone, position the frame and start monitoring the queue.","Open in Google Play"],
-"footer":["Privacy Policy","Promotion Terms","Contact the developer","Back to home"],
-"privacy":[["Entry data","The form prepares a draft locally in your browser. Trako receives your name, country, link and message only after you send the email. Include only information needed for your entry."],["How we use your entry","The team uses these details to review your entry, reply and provide the reward after approval. The site does not accept video file uploads."],["External services","Your email provider, GitHub Pages, Google Play and the video platform process data under their own policies. The site uses no analytics trackers."],["Android app privacy","Full Trako privacy policy for Android"]],
-"terms":[["The offer","The Trako team provides 3 months of PRO after your video is reviewed and approved."],["How to enter","Publish a video under the promotion rules and email its public link. Preparing a draft on the website does not send your entry."],["Terms still to be confirmed","Eligibility, platforms, video length, promotion dates, review timing, reward delivery and rules for existing PRO users are still being finalized."],["Review and reward","The team reviews each entry. Publishing a video or opening the form does not activate PRO. The team will share reward instructions after approval."]]
-},
-"ru":{
-"title":"Trako — датчик очереди для фур",
-"description":"Trako следит за очередью через камеру Android и подаёт сигнал при движении. Узнайте, как работает приложение и как получить 3 месяца PRO за видео.",
-"nav":["Как работает","Видеоакция","Вопросы"],"skip":"К основному содержанию","language":"Язык сайта",
-"hero":["Не пропусти момент,","когда очередь тронется.","Trako помогает дальнобойщикам следить за очередью. Камера смартфона смотрит на грузовик впереди, а приложение подаёт сигнал, когда очередь начинает двигаться.","Скачать Trako","Получить 3 месяца PRO","Грузовики в очереди у ночного логистического пункта"],
-"how":["Как работает Trako","От камеры к сигналу","Закрепите телефон и оставьте Trako открытым, пока грузовик стоит в очереди.","Экран Trako с рамкой на грузовике впереди"],
-"features":[["Камера видит очередь","Направьте камеру на грузовик впереди и выберите дневной или ночной режим."],["Вы задаёте зону","Днём наведите рамку на чёткую деталь кузова, ночью — на задний фонарь."],["Trako подаёт сигнал","Когда движение подтверждено, приложение включает звук или вибрацию согласно настройкам."]],
-"places":["Где помогает Trako","Когда очередь движется рывками"],
-"contexts":[["Погранпереходы","Очередь перед границей.","Грузовики в очереди у пункта пропуска"],["Таможенные пункты","Ожидание перед досмотром.","Грузовик в своей полосе"],["Склады","Очередь на погрузку.","Грузовик на территории склада"],["Порты и терминалы","Ожидание в полосе въезда.","Грузовик у портовых контейнеров"]],
-"promo":["Видеоакция Trako","Сними видео о Trako —","получи 3 месяца PRO бесплатно!","Покажи, как пользуешься Trako. После проверки и одобрения видео ты получишь 3 месяца PRO.","Участвовать в акции","Запиши видео","Опубликуй","Отправь ссылку"],
-"examples":["Примеры видео","Идеи для твоего видео","Видео пока не добавлено",["Отзыв водителя","Демонстрация Trako","Наблюдение в очереди"]],
-"steps":["Как принять участие","От видео до PRO",["Запиши короткое видео о Trako.","Опубликуй его на платформе, разрешённой условиями акции.","Скопируй публичную ссылку на видео.","Подготовь заявку на сайте и отправь её по почте.","Дождись проверки заявки.","После одобрения получи 3 месяца PRO."]],
-"form":["Заявка на акцию","Отправь ссылку на видео","Сайт подготовит черновик. Проверь его и нажми «Отправить» в почтовом приложении.","Имя","Страна","Ссылка на опубликованное видео","Сообщение (необязательно)","Ссылка должна открываться без входа в аккаунт.","Подготовить письмо","Если почта не открылась, скопируй адрес и отправь заявку вручную.","Копировать","Адрес скопирован.","Выдели и скопируй адрес вручную.","Открой почту, проверь черновик и отправь письмо.","Введи публичную ссылку, начинающуюся с https:// или http://.","Заполни это поле.","Заявка на акцию Trako — 3 месяца PRO"],
-"faq":["Вопросы об акции",[["Кто может участвовать?","Критерии участия пока уточняются. Перед публикацией проверь условия акции."],["Что показать в видео?","Покажи Trako в деле: запущенную камеру, выбранную рамку или сигнал движения."],["Какой длины должно быть видео?","Минимальная и максимальная длительность пока не подтверждены."],["Какие платформы подходят?","Список платформ пока не подтверждён. Подготовь публичную ссылку, доступную без входа."],["Как проверяют заявку?","Команда просматривает публичное видео и сверяет его с условиями акции. Срок проверки ещё не установлен."],["Как получить PRO?","После одобрения команда сообщит, как получить 3 месяца PRO."],["Могут ли участвовать действующие пользователи PRO?","Правила для действующих пользователей PRO пока уточняются."]]],
-"download":["Попробуй Trako уже сегодня","Закрепи телефон, наведи рамку и включи наблюдение за очередью.","Открыть в Google Play"],
-"footer":["Политика конфиденциальности","Условия акции","Связь с разработчиком","На главную"],
-"privacy":[["Данные заявки","Форма создаёт черновик локально в браузере. Trako получит имя, страну, ссылку и сообщение только после отправки письма. Указывай только данные, необходимые для участия."],["Как используются данные","Команда использует данные для проверки заявки, ответа и выдачи награды после одобрения. Сайт не принимает видеофайлы."],["Внешние сервисы","Почтовый сервис, GitHub Pages, Google Play и видеоплатформа обрабатывают данные по своим правилам. Сайт не использует аналитические трекеры."],["Конфиденциальность приложения Android","Полная политика конфиденциальности Trako для Android"]],
-"terms":[["Что предлагает Trako","После проверки и одобрения видео команда предоставляет 3 месяца PRO."],["Как подать заявку","Опубликуй видео по правилам акции и отправь публичную ссылку по почте. Подготовка черновика на сайте не отправляет заявку."],["Что ещё уточняется","Критерии участия, платформы, длительность видео, сроки акции и проверки, порядок выдачи награды и правила для действующих пользователей PRO пока уточняются."],["Проверка и награда","Команда проверит заявку. Публикация видео или открытие формы не активируют PRO. Инструкции по получению награды придут после одобрения."]]
-}
+  "uk": {
+    "title": "Trako — датчик черги для фур",
+    "description": "Trako стежить за чергою через камеру Android і подає сигнал про рух. Дізнайтеся, як працює застосунок і як отримати {reward_months} місяці PRO за відео.",
+    "nav": [
+      "Як працює",
+      "Акція",
+      "Запитання"
+    ],
+    "skip": "До основного вмісту",
+    "language": "Мова сайту",
+    "hero": [
+      "Не проспи,",
+      "коли рушає черга!",
+      "Trako — розумний помічник для далекобійників. Камера смартфона стежить за рухом черги та подає звуковий сигнал, коли вантажівки попереду починають рухатися.",
+      "Завантажити Trako",
+      "Отримати {reward_months} місяці PRO",
+      "Вантажівки в черзі на нічному логістичному пункті"
+    ],
+    "how": [
+      "Як працює Trako",
+      "Від камери до сигналу",
+      "Закріпіть телефон і залиште Trako відкритим, поки вантажівка стоїть у черзі.",
+      "Екран спостереження Trako з рамкою на вантажівці"
+    ],
+    "features": [
+      [
+        "Камера бачить чергу",
+        "Спрямуйте камеру на вантажівку попереду й виберіть денний або нічний режим."
+      ],
+      [
+        "Ви визначаєте зону",
+        "Наведіть рамку на виразні деталі кузова вдень або задній ліхтар уночі."
+      ],
+      [
+        "Trako подає сигнал",
+        "Після підтвердження руху застосунок вмикає звук або вібрацію за вашими налаштуваннями."
+      ]
+    ],
+    "places": [
+      "Де допомагає Trako",
+      "Коли рухаються з паузами"
+    ],
+    "contexts": [
+      [
+        "Пункти пропуску",
+        "Черги перед кордоном.",
+        "Вантажівки в черзі на пункті пропуску"
+      ],
+      [
+        "Митні пости",
+        "Очікування перед оглядом.",
+        "Вантажівка у своєму ряду"
+      ],
+      [
+        "Склади",
+        "Черга на завантаження.",
+        "Вантажівка на території складу"
+      ],
+      [
+        "Порти й термінали",
+        "Очікування в зоні в’їзду.",
+        "Вантажівка біля портових контейнерів"
+      ]
+    ],
+    "promo": [
+      "Відеоакція Trako",
+      "Зніми відео про Trako —",
+      "отримай {reward_months} місяці PRO безкоштовно!",
+      "Покажи, як користуєшся Trako. Після перевірки й схвалення відео ти отримаєш {reward_months} місяці PRO.",
+      "Взяти участь в акції"
+    ],
+    "form": [
+      "Заявка на акцію",
+      "Надішли посилання",
+      "Сайт підготує чернетку. Перевір її й натисни «Надіслати» у своїй поштовій програмі.",
+      "Ім’я",
+      "Країна",
+      "Посилання на опубліковане відео",
+      "Повідомлення (необов’язково)",
+      "Посилання має відкриватися без входу в обліковий запис.",
+      "Підготувати лист",
+      "Якщо пошта не відкрилася, скопіюй адресу й надішли заявку вручну.",
+      "Копіювати",
+      "Адресу скопійовано.",
+      "Виділи й скопіюй адресу вручну.",
+      "Відкрий свою пошту, перевір чернетку й надішли лист.",
+      "Введи публічне посилання, що починається з https:// або http://.",
+      "Заповни це поле.",
+      "Заявка на акцію Trako — {reward_months} місяці PRO"
+    ],
+    "download": [
+      "Спробуй Trako вже сьогодні",
+      "Постав смартфон у тримач, наведи рамку й увімкни спостереження за чергою.",
+      "Відкрити в Google Play"
+    ],
+    "footer": [
+      "Політика конфіденційності",
+      "Умови акції",
+      "Зв’язок із розробником",
+      "На головну"
+    ]
+  },
+  "en": {
+    "title": "Trako — Truck Queue Alarm",
+    "description": "Trako uses your Android camera to watch a truck queue and alert you when it moves. See how it works and how to earn {reward_months} months of PRO with a video.",
+    "nav": [
+      "How it works",
+      "Video promotion",
+      "FAQ"
+    ],
+    "skip": "Skip to content",
+    "language": "Site language",
+    "hero": [
+      "Don’t miss it",
+      "when the queue moves.",
+      "Trako helps truck drivers keep an eye on the queue. Your phone camera watches the truck ahead and sounds an alert when the queue starts moving.",
+      "Download Trako",
+      "Get {reward_months} months of PRO",
+      "Trucks waiting at a logistics checkpoint at night"
+    ],
+    "how": [
+      "How it works",
+      "From camera to alert",
+      "Mount your phone and leave Trako open while your truck is waiting.",
+      "Trako monitoring screen with a frame on the truck ahead"
+    ],
+    "features": [
+      [
+        "Watch the queue",
+        "Point the camera at the truck ahead and choose Day or Night mode."
+      ],
+      [
+        "Set the detection area",
+        "Frame a clear detail on the truck during the day or its rear light at night."
+      ],
+      [
+        "Hear the alert",
+        "Once Trako confirms movement, it plays a sound or vibrates according to your settings."
+      ]
+    ],
+    "places": [
+      "Where Trako helps",
+      "For queues that move in bursts"
+    ],
+    "contexts": [
+      [
+        "Border crossings",
+        "Waiting to reach the border.",
+        "Trucks waiting at a checkpoint"
+      ],
+      [
+        "Customs checkpoints",
+        "Queuing before inspection.",
+        "A truck waiting in its lane"
+      ],
+      [
+        "Warehouses",
+        "Waiting for a loading bay.",
+        "A truck at a warehouse"
+      ],
+      [
+        "Ports and terminals",
+        "Waiting in the entry lane.",
+        "A truck by shipping containers"
+      ]
+    ],
+    "promo": [
+      "Trako video promotion",
+      "Make a video about Trako and get",
+      "{reward_months} months of PRO free!",
+      "Show how you use Trako. Once your video is reviewed and approved, you’ll receive {reward_months} months of PRO.",
+      "Join the promotion"
+    ],
+    "form": [
+      "Promotion entry",
+      "Send your video link",
+      "This site prepares an email draft. Review it and press Send in your email app.",
+      "Name",
+      "Country",
+      "Published video link",
+      "Message (optional)",
+      "The link should open without signing in.",
+      "Prepare email",
+      "If your email app doesn’t open, copy the address and send the entry manually.",
+      "Copy",
+      "Email address copied.",
+      "Select and copy the address manually.",
+      "Open your email app, review the draft and press Send.",
+      "Enter a public link starting with https:// or http://.",
+      "Fill out this field.",
+      "Trako promotion entry — {reward_months} months of PRO"
+    ],
+    "download": [
+      "Try Trako today",
+      "Mount your phone, position the frame and start monitoring the queue.",
+      "Open in Google Play"
+    ],
+    "footer": [
+      "Privacy Policy",
+      "Promotion Terms",
+      "Contact the developer",
+      "Back to home"
+    ]
+  },
+  "ru": {
+    "title": "Trako — датчик очереди для фур",
+    "description": "Trako следит за очередью через камеру Android и подаёт сигнал при движении. Узнайте, как работает приложение и как получить {reward_months} месяца PRO за видео.",
+    "nav": [
+      "Как работает",
+      "Видеоакция",
+      "Вопросы"
+    ],
+    "skip": "К основному содержанию",
+    "language": "Язык сайта",
+    "hero": [
+      "Не пропусти момент,",
+      "когда очередь тронется.",
+      "Trako помогает дальнобойщикам следить за очередью. Камера смартфона смотрит на грузовик впереди, а приложение подаёт сигнал, когда очередь начинает двигаться.",
+      "Скачать Trako",
+      "Получить {reward_months} месяца PRO",
+      "Грузовики в очереди у ночного логистического пункта"
+    ],
+    "how": [
+      "Как работает Trako",
+      "От камеры к сигналу",
+      "Закрепите телефон и оставьте Trako открытым, пока грузовик стоит в очереди.",
+      "Экран Trako с рамкой на грузовике впереди"
+    ],
+    "features": [
+      [
+        "Камера видит очередь",
+        "Направьте камеру на грузовик впереди и выберите дневной или ночной режим."
+      ],
+      [
+        "Вы задаёте зону",
+        "Днём наведите рамку на чёткую деталь кузова, ночью — на задний фонарь."
+      ],
+      [
+        "Trako подаёт сигнал",
+        "Когда движение подтверждено, приложение включает звук или вибрацию согласно настройкам."
+      ]
+    ],
+    "places": [
+      "Где помогает Trako",
+      "Когда очередь движется рывками"
+    ],
+    "contexts": [
+      [
+        "Погранпереходы",
+        "Очередь перед границей.",
+        "Грузовики в очереди у пункта пропуска"
+      ],
+      [
+        "Таможенные пункты",
+        "Ожидание перед досмотром.",
+        "Грузовик в своей полосе"
+      ],
+      [
+        "Склады",
+        "Очередь на погрузку.",
+        "Грузовик на территории склада"
+      ],
+      [
+        "Порты и терминалы",
+        "Ожидание в полосе въезда.",
+        "Грузовик у портовых контейнеров"
+      ]
+    ],
+    "promo": [
+      "Видеоакция Trako",
+      "Сними видео о Trako —",
+      "получи {reward_months} месяца PRO бесплатно!",
+      "Покажи, как пользуешься Trako. После проверки и одобрения видео ты получишь {reward_months} месяца PRO.",
+      "Участвовать в акции"
+    ],
+    "form": [
+      "Заявка на акцию",
+      "Отправь ссылку на видео",
+      "Сайт подготовит черновик. Проверь его и нажми «Отправить» в почтовом приложении.",
+      "Имя",
+      "Страна",
+      "Ссылка на опубликованное видео",
+      "Сообщение (необязательно)",
+      "Ссылка должна открываться без входа в аккаунт.",
+      "Подготовить письмо",
+      "Если почта не открылась, скопируй адрес и отправь заявку вручную.",
+      "Копировать",
+      "Адрес скопирован.",
+      "Выдели и скопируй адрес вручную.",
+      "Открой почту, проверь черновик и отправь письмо.",
+      "Введи публичную ссылку, начинающуюся с https:// или http://.",
+      "Заполни это поле.",
+      "Заявка на акцию Trako — {reward_months} месяца PRO"
+    ],
+    "download": [
+      "Попробуй Trako уже сегодня",
+      "Закрепи телефон, наведи рамку и включи наблюдение за очередью.",
+      "Открыть в Google Play"
+    ],
+    "footer": [
+      "Политика конфиденциальности",
+      "Условия акции",
+      "Связь с разработчиком",
+      "На главную"
+    ]
+  }
 }

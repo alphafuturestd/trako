@@ -1,0 +1,131 @@
+{
+"uk": {
+  "terms_intro": "Умови участі у відеоакції Trako та отримання {reward_months} місяців PRO після ручної перевірки.",
+  "schedule": ["Період публікації відео ще не підтверджено. Дати оголосимо перед стартом акції.", "Публікація відео в межах акції: {start_date} — {end_date} включно. Перевіряйте тут актуальні дати перед публікацією."],
+  "pro": ["Участь чинних користувачів PRO ще не підтверджено.", "Чинні користувачі PRO можуть подати заявку. Спосіб видачі винагороди повідомимо окремо. Продовження активної підписки не гарантоване.", "Чинні користувачі PRO не можуть брати участь у цій акції."],
+  "highlights": ["{minimum_duration_seconds}–{maximum_duration_seconds} секунд", "{minimum_views}+ органічних переглядів", "Заявка до {submission_window_days} днів"],
+  "terms_link": "Повні умови акції",
+  "examples": ["Ідеї для відео", "Що можна зняти", [["Покажи Trako в реальній черзі", "Коли вантажівка безпечно стоїть, покажи чергу та екран Trako. Поясни, у якій ситуації вмикаєш спостереження."], ["Поясни, як працює рамка", "Покажи, як наводиш рамку на задню частину вантажівки. Поясни, яку деталь вона охоплює вдень або вночі."], ["Покажи сигнал руху", "Запиши екран і звук, коли Trako бачить рух попереду. Поясни, як сигнал допомагає помітити, що черга рушила."]]],
+  "steps": ["Як взяти участь", "Від відео до PRO", ["Зніми власне відео про Trako тривалістю {minimum_duration_seconds}–{maximum_duration_seconds} секунд, поки вантажівка безпечно стоїть.", "Опублікуй його на одній із дозволених платформ у період акції й познач промоційний характер відео.", "Дочекайся {minimum_views} справжніх органічних переглядів на цьому відео й скопіюй публічне посилання.", "Підготуй заявку й надішли її поштою протягом {submission_window_days} календарних днів після публікації.", "Очікуй перевірку до {review_business_days} робочих днів після отримання повної заявки.", "Після схвалення отримай інструкції поштою й залиш відео публічним щонайменше {public_retention_days} днів від дати схвалення."]],
+  "fields": {"platform":"Платформа","select":"Вибери платформу","views":"Поточна кількість переглядів","published":"Дата публікації відео","views_error":"Вкажи ціле число, щонайменше {minimum_views}.","date_error":"Вкажи дату в періоді акції. Відео має бути опубліковане не пізніше сьогодні й не більш як {submission_window_days} календарних днів тому.","platform_error":"Вибери платформу зі списку.","link_error":"Введи публічне посилання на відео з вибраної платформи.","attach":"Якщо кількість переглядів не видно публічно, додай скріншот аналітики вручну в поштовій програмі.","consent":"Дозволяю Trako повторно опублікувати це відео у власних рекламних матеріалах (необов’язково).","consent_label":"Згода на рекламний репост","yes":"Так","no":"Ні"},
+  "disclosure": ["Позначення промоційного контенту", "Повідомляйте глядачам, що за відео можна отримати винагороду. Використовуйте всі позначки, яких вимагає обрана платформа.", {"tiktok":"Увімкніть позначення комерційного контенту (Commercial Content Disclosure).","youtube":"У YouTube Studio увімкніть позначку про платне просування (Paid Promotion).","instagram":"Використайте позначку «Оплачене партнерство» (Paid Partnership), коли її вимагають правила платформи.","facebook":"Позначте брендований контент відповідно до чинних вимог Facebook."}, "Це відео створене в межах акції Trako. Після схвалення я можу отримати {reward_months} місяці Trako PRO безкоштовно."],
+  "faq": ["Запитання про акцію", [
+    ["Хто може взяти участь?","Учасники від {minimum_age} років, у країні Google Play яких доступний Trako. Потрібне власне оригінальне відео. Одна винагорода на людину."],
+    ["Яка мінімальна тривалість відео?","Від {minimum_duration_seconds} до {maximum_duration_seconds} секунд."],
+    ["Скільки потрібно переглядів?","Щонайменше {minimum_views} справжніх органічних переглядів одного відео на одній платформі."],
+    ["До якого моменту відео має набрати {minimum_views} переглядів?","До надсилання заявки. Надішли її протягом {submission_window_days} календарних днів після публікації відео."],
+    ["Які платформи приймаються?","{platform_names}."],
+    ["Чи можна сумувати перегляди з різних платформ?","Ні. Перегляди різних відео або платформ не сумуються."],
+    ["Чи має відео залишатися публічним?","Так. Воно має відкриватися без входу під час перевірки та залишатися публічним не менше {public_retention_days} днів після схвалення."],
+    ["Що буде за штучні перегляди?","Заявки з купленими переглядами, ботами, штучною активністю або накрученими показниками відхиляються."],
+    ["Скільки триває перевірка?","До {review_business_days} робочих днів після отримання повної заявки. Якщо потрібне уточнення, відлік починається після отримання потрібної інформації."],
+    ["Як отримати винагороду?","Після схвалення розробник надішле інструкції електронною поштою. PRO активується вручну."],
+    ["Чи можуть брати участь чинні користувачі PRO?","{pro_status}"],
+    ["Чи потрібен позитивний відгук у Google Play?","Ні. Оцінка або відгук у Google Play не потрібні. Чесна думка у відео вітається."]
+  ]],
+  "terms": [
+    ["Хто може взяти участь","Учаснику має бути щонайменше {minimum_age} років. Trako має бути доступний у його країні Google Play. Потрібне власне оригінальне відео. Протягом акції кожна людина може отримати одну винагороду. {pro_status}"],
+    ["Період акції","{schedule_status} Відео необхідно опублікувати в межах оголошеного періоду."],
+    ["Відео та перегляди","Зніміть відео тривалістю {minimum_duration_seconds}–{maximum_duration_seconds} секунд, яке чітко показує Trako. Допускаються демонстрація застосунку, спостереження за чергою, рамка, сигнал або чесний особистий досвід. Потрібно щонайменше {minimum_views} справжніх органічних переглядів одного відео на одній платформі до подання заявки. Не сумуйте перегляди. Відео має відкриватися без входу й залишатися публічним щонайменше {public_retention_days} днів після схвалення."],
+    ["Дозволені платформи","{platform_names}."],
+    ["Безпека під час знімання","Знімайте лише тоді, коли вантажівка безпечно стоїть. Відео не повинно показувати користування телефоном під час керування."],
+    ["Подання заявки","Надішліть заявку протягом {submission_window_days} календарних днів після публікації. Вкажіть ім’я, країну, платформу, публічне посилання, кількість переглядів і дату публікації. Якщо статистика не видима публічно, вручну прикріпіть скріншот аналітики у поштовому клієнті. Сайт лише готує чернетку листа."],
+    ["Перевірка та підстави для відмови","Розробник вручну перевіряє повні заявки до {review_business_days} робочих днів. Якщо потрібні уточнення, відлік починається після отримання потрібних даних. Неповні заявки або недоступні посилання можуть бути відхилені. Куплені перегляди, боти, штучна активність, накрутка, чуже відео без дозволу, вигадані чи оманливі демонстрації й порушення правил платформи є підставами для відмови. Оцінка або позитивний відгук у Google Play не потрібні."],
+    ["Винагорода","За схвалене відео надаються {reward_months} місяці Trako PRO. Публікація сама по собі не гарантує схвалення. Після перевірки розробник надішле інструкції поштою. Винагороду вважають виданою лише після фактичної ручної активації."],
+    ["Персональні дані та рекламний репост","Відомості з листа потрібні для перевірки заявки та зв’язку щодо винагороди. Дозвіл на репост цього відео в рекламі Trako надається окремо й добровільно. Відмова не впливає на участь чи винагороду. Участь не передбачає передачі ширших маркетингових прав."]
+  ],
+  "privacy": [
+    ["Дані заявки","Форма створює чернетку локально у браузері. Дані надходять Trako лише після того, як ви самостійно надсилаєте лист. До листа входять ім’я, країна, платформа, посилання, кількість переглядів, дата публікації, зазначена згода та необов’язкове повідомлення."],
+    ["Як використовуються дані","Розробник використовує ці відомості, щоб перевірити заявку, відповісти та повідомити, як отримати винагороду. Сайт не завантажує відеофайли й не зберігає заявки на сервері. Якщо статистика непублічна, ви можете самостійно додати скріншот до листа у поштовому клієнті."],
+    ["Повторна публікація відео","Використання поданого відео у рекламі Trako потребує окремої добровільної згоди. Її відсутність не впливає на перевірку чи видачу винагороди."],
+    ["Сторонні сервіси","Поштові сервіси, соціальні платформи, GitHub Pages і Google Play обробляють дані за власними правилами. Сайт не використовує аналітичні трекери."],
+    ["Політика Android-застосунку","Повна політика конфіденційності Trako для Android"]
+  ]
+},
+"en": {
+  "terms_intro": "Video promotion terms for submitting an original Trako video and receiving {reward_months} months of PRO after manual review.",
+  "schedule": ["The video publication period has not been confirmed. Dates will be announced before the campaign opens.", "Campaign video publication dates: {start_date} to {end_date}, inclusive. Check the dates here before publishing."],
+  "pro": ["Eligibility for existing PRO users has not been confirmed.", "Existing PRO users can enter. The developer will share reward instructions separately. Extending an active subscription is not guaranteed.", "Existing PRO users are not eligible for this promotion."],
+  "highlights": ["{minimum_duration_seconds}–{maximum_duration_seconds} seconds", "{minimum_views}+ organic views", "Enter within {submission_window_days} days"],
+  "terms_link": "Full promotion terms",
+  "examples": ["Video ideas", "What to film", [["Show Trako in a real queue", "With the truck safely parked, show the queue and the Trako screen. Explain when you start monitoring."], ["Show how the detection frame works", "Show how you place the frame over the truck ahead. Point out the detail you would choose in Day or Night mode."], ["Demonstrate the movement alert", "Record the screen and sound as Trako detects movement ahead. Explain how the signal helps you notice when the queue moves."]]],
+  "steps": ["How to enter", "From your video to PRO", ["Record your own {minimum_duration_seconds}–{maximum_duration_seconds} second Trako video while the truck is safely stationary.", "Publish it on a supported platform during the campaign and disclose the promotion.", "Wait for {minimum_views} genuine organic views on that video and copy the public link.", "Prepare the entry and email it within {submission_window_days} calendar days of publication.", "Allow up to {review_business_days} business days from receipt of a complete entry.", "After approval, get reward instructions by email and keep the video public for at least {public_retention_days} days."]],
+  "fields": {"platform":"Platform","select":"Choose a platform","views":"Current views","published":"Video publication date","views_error":"Enter a whole number of at least {minimum_views}.","date_error":"Enter a date in the campaign period, no later than today and no more than {submission_window_days} calendar days ago.","platform_error":"Choose a supported platform.","link_error":"Enter a public video link from the selected platform.","attach":"If views are not publicly visible, attach a screenshot of your platform analytics manually in your email app.","consent":"I give Trako permission to repost this video in its own marketing (optional).","consent_label":"Marketing repost consent","yes":"Yes","no":"No"},
+  "disclosure": ["Disclosing sponsored content", "Tell viewers that you may receive a reward for the video. Use every disclosure tool required by the platform you publish on.", {"tiktok":"Enable Commercial Content Disclosure.","youtube":"Enable the Paid Promotion declaration in YouTube Studio.","instagram":"Use the Paid Partnership label when the platform’s rules require it.","facebook":"Disclose branded content as required by Facebook’s policies."}, "This video is part of the Trako promotion. If approved, I may receive {reward_months} months of Trako PRO for free."],
+  "faq": ["Frequently asked questions", [
+    ["Who can enter?","Participants aged {minimum_age} or over in a Google Play country where Trako is available. Submit your own original video. There is one reward per person."],
+    ["What is the minimum video length?","Videos must be {minimum_duration_seconds}–{maximum_duration_seconds} seconds long."],
+    ["How many views do I need?","At least {minimum_views} genuine organic views on one video on one platform."],
+    ["When must I reach {minimum_views} views?","By the time you submit. Send the entry within {submission_window_days} calendar days after publishing the video."],
+    ["Which platforms are supported?","{platform_names}."],
+    ["Can I combine views from different platforms?","No. Views from different videos or platforms cannot be combined."],
+    ["Does the video have to stay public?","Yes. It must open without sign-in during review and remain public for at least {public_retention_days} days after approval."],
+    ["How are artificial views handled?","Entries using purchased views, bots, artificial engagement or inflated statistics are rejected."],
+    ["How long does review take?","Up to {review_business_days} business days after receipt of a complete entry. If further details are needed, the period starts when the required information is received."],
+    ["How do I receive the reward?","After approval, the developer sends instructions by email. PRO is activated manually."],
+    ["Can existing PRO users enter?","{pro_status}"],
+    ["Do I need to leave a positive Google Play review?","No. A Google Play rating or review is not required. Honest feedback in the video is welcome."]
+  ]],
+  "terms": [
+    ["Eligibility","Participants must be at least {minimum_age}. Trako must be available in their Google Play country. Submit an original video you created. There is one reward per person during the campaign. {pro_status}"],
+    ["Campaign period","{schedule_status} Your video must be published within the announced period."],
+    ["Video and views","Record a {minimum_duration_seconds}–{maximum_duration_seconds} second video that clearly presents Trako. You may show the actual app, a truck queue, the detection frame, the movement alert or your honest experience. Reach at least {minimum_views} genuine organic views on one video on one platform before sending the entry. Do not combine views. The video must open without sign-in and remain public for at least {public_retention_days} days after approval."],
+    ["Supported platforms","{platform_names}."],
+    ["Filming safety","Film only while the truck is safely stationary. The video must not show anyone operating a phone while driving."],
+    ["Submitting an entry","Send your entry within {submission_window_days} calendar days after publishing. Include your name, country, platform, public link, current views and publication date. If views are not publicly visible, attach an analytics screenshot manually in your email client. This site prepares the draft locally."],
+    ["Review and rejection","The developer manually reviews complete entries within {review_business_days} business days. When more details are requested, the period starts on receipt of that information. Incomplete entries and inaccessible links may be rejected. Purchased views, bots, artificial engagement, inflated metrics, unauthorized reuse of other creators’ videos, misleading or fabricated demonstrations and content violating platform rules are grounds for rejection. A positive opinion, Google Play rating or review is not required."],
+    ["Reward","Approved entries receive {reward_months} months of Trako PRO. Publishing a video does not guarantee approval. After approving your entry, the developer emails instructions. A reward is marked issued only after it is actually activated manually."],
+    ["Personal data and marketing reposts","The developer uses the emailed information to verify your entry and communicate about the reward. Permission to repost this video in Trako marketing is separate and optional. Declining it does not affect participation or reward eligibility. Participation does not grant broader marketing rights."]
+  ],
+  "privacy": [
+    ["Entry data","The form creates an email draft locally in your browser. Trako receives details only after you manually send the email. The email includes your name, country, platform, link, views, publication date, consent selection and any optional message."],
+    ["How entry data is used","The developer uses the emailed information to verify the entry, respond and arrange the reward. The website does not upload video files or store entries on a server. If statistics are not public, you can attach an analytics screenshot in your email client yourself."],
+    ["Marketing reuse","Reposting a submitted video in Trako marketing requires separate optional consent. Declining does not affect entry review or the reward."],
+    ["External services","Email providers, social platforms, GitHub Pages and Google Play handle data under their own policies. This site uses no analytics trackers."],
+    ["Android app privacy","Full Trako privacy policy for Android"]
+  ]
+},
+"ru": {
+  "terms_intro": "Условия участия в видеоакции Trako и получения {reward_months} месяцев PRO после ручной проверки.",
+  "schedule": ["Период публикации видео ещё не подтверждён. Даты будут объявлены до запуска акции.", "Период публикации видео: с {start_date} по {end_date} включительно. Перед публикацией проверь актуальные даты."],
+  "pro": ["Участие действующих пользователей PRO ещё не подтверждено.", "Действующие пользователи PRO могут подать заявку. Порядок получения награды сообщит разработчик. Продление активной подписки не гарантировано.", "Действующие пользователи PRO не могут участвовать в этой акции."],
+  "highlights": ["{minimum_duration_seconds}–{maximum_duration_seconds} секунд", "{minimum_views}+ органических просмотров", "Заявка в течение {submission_window_days} дней"],
+  "terms_link": "Полные условия акции",
+  "examples": ["Идеи для видео", "Что можно снять", [["Покажи Trako в реальной очереди", "Когда грузовик безопасно стоит, покажи очередь и экран Trako. Объясни, в какой момент включаешь наблюдение."], ["Расскажи, как работает рамка", "Покажи, как наводишь рамку на грузовик впереди. Объясни, какую деталь выбираешь днём или ночью."], ["Продемонстрируй сигнал движения", "Запиши экран и звук, когда Trako заметит движение впереди. Объясни, как сигнал помогает понять, что очередь тронулась."]]],
+  "steps": ["Как принять участие", "От видео до PRO", ["Сними собственное видео о Trako длительностью {minimum_duration_seconds}–{maximum_duration_seconds} секунд, пока грузовик безопасно стоит.", "Опубликуй его на одной из разрешённых платформ в период акции и обозначь рекламный характер видео.", "Дождись {minimum_views} настоящих органических просмотров на этом видео и скопируй публичную ссылку.", "Подготовь заявку и отправь её по почте в течение {submission_window_days} календарных дней после публикации.", "Дождись проверки в течение {review_business_days} рабочих дней с получения полной заявки.", "После одобрения получи инструкции по почте и оставь видео публичным не менее {public_retention_days} дней."]],
+  "fields": {"platform":"Платформа","select":"Выбери платформу","views":"Текущее число просмотров","published":"Дата публикации видео","views_error":"Введи целое число не меньше {minimum_views}.","date_error":"Укажи дату в периоде акции. Видео должно быть опубликовано не позднее сегодняшнего дня и не более {submission_window_days} календарных дней назад.","platform_error":"Выбери платформу из списка.","link_error":"Введи публичную ссылку на видео с выбранной платформы.","attach":"Если число просмотров не видно публично, прикрепи снимок статистики вручную в почтовом приложении.","consent":"Разрешаю Trako повторно опубликовать это видео в своих рекламных материалах (необязательно).","consent_label":"Согласие на рекламный репост","yes":"Да","no":"Нет"},
+  "disclosure": ["Маркировка рекламного контента", "Сообщите зрителям, что за видео можно получить награду. Используйте все отметки, обязательные на выбранной платформе.", {"tiktok":"Включите маркировку коммерческого контента (Commercial Content Disclosure).","youtube":"Включите объявление о платном продвижении (Paid Promotion) в YouTube Studio.","instagram":"Используйте отметку «Платное партнёрство» (Paid Partnership), когда этого требуют правила платформы.","facebook":"Отметьте брендированный контент по действующим требованиям Facebook."}, "Это видео создано в рамках акции Trako. После одобрения я могу получить {reward_months} месяца Trako PRO бесплатно."],
+  "faq": ["Вопросы об акции", [
+    ["Кто может участвовать?","Участники от {minimum_age} лет, в стране Google Play которых доступен Trako. Требуется собственное оригинальное видео. Одна награда на человека."],
+    ["Какова минимальная длительность видео?","От {minimum_duration_seconds} до {maximum_duration_seconds} секунд."],
+    ["Сколько просмотров нужно?","Не менее {minimum_views} настоящих органических просмотров одного видео на одной платформе."],
+    ["Когда нужно набрать {minimum_views} просмотров?","До отправки заявки. Отправь её в течение {submission_window_days} календарных дней после публикации."],
+    ["Какие платформы подходят?","{platform_names}."],
+    ["Можно ли суммировать просмотры с разных платформ?","Нет. Просмотры разных видео или платформ не суммируются."],
+    ["Должно ли видео оставаться публичным?","Да. Оно должно открываться без входа во время проверки и оставаться публичным не менее {public_retention_days} дней после одобрения."],
+    ["Что будет за накрутку?","Заявки с купленными просмотрами, ботами, искусственной активностью или завышенной статистикой отклоняются."],
+    ["Сколько занимает проверка?","До {review_business_days} рабочих дней после получения полной заявки. При запросе уточнений срок отсчитывается с момента получения необходимых сведений."],
+    ["Как получить награду?","После одобрения разработчик отправит инструкции по электронной почте. PRO активируется вручную."],
+    ["Могут ли участвовать действующие пользователи PRO?","{pro_status}"],
+    ["Нужен ли положительный отзыв в Google Play?","Нет. Оценка или отзыв в Google Play не требуются. Честное мнение в видео приветствуется."]
+  ]],
+  "terms": [
+    ["Участники","Участнику должно быть не менее {minimum_age} лет. Trako должен быть доступен в его стране Google Play. Требуется собственное оригинальное видео. За время акции один человек может получить одну награду. {pro_status}"],
+    ["Период акции","{schedule_status} Видео должно быть опубликовано в объявленный период."],
+    ["Видео и просмотры","Снимите видео длительностью {minimum_duration_seconds}–{maximum_duration_seconds} секунд, которое наглядно показывает Trako. Можно показать само приложение, наблюдение за очередью, рамку, сигнал движения либо рассказать о реальном опыте. До подачи заявки наберите не менее {minimum_views} настоящих органических просмотров одного видео на одной платформе. Не суммируйте просмотры. Видео должно открываться без входа и оставаться публичным не менее {public_retention_days} дней после одобрения."],
+    ["Поддерживаемые платформы","{platform_names}."],
+    ["Безопасность съёмки","Снимайте только тогда, когда грузовик безопасно стоит. Видео не должно показывать пользование телефоном за рулём во время движения."],
+    ["Подача заявки","Отправьте заявку в течение {submission_window_days} календарных дней после публикации. Укажите имя, страну, платформу, публичную ссылку, число просмотров и дату публикации. Если просмотры не видны публично, прикрепите снимок статистики вручную в почтовом клиенте. Сайт лишь готовит черновик."],
+    ["Проверка и отказ","Разработчик вручную проверяет полные заявки в течение {review_business_days} рабочих дней. При запросе уточнений срок начинается после получения нужных сведений. Неполные заявки и недоступные ссылки могут быть отклонены. Купленные просмотры, боты, искусственная активность, накрутка, чужое видео без разрешения, ложные демонстрации и нарушения правил платформы являются основаниями для отказа. Оценка или положительный отзыв в Google Play не требуются."],
+    ["Награда","За одобренное видео предоставляются {reward_months} месяца Trako PRO. Публикация не гарантирует одобрение. После проверки разработчик отправит инструкции по почте. Награда считается выданной только после её фактической ручной активации."],
+    ["Персональные данные и рекламный репост","Сведения из письма используются для проверки заявки и связи по награде. Разрешение на репост этого видео в рекламе Trako предоставляется отдельно и добровольно. Отказ не влияет на участие или получение награды. Участие не предполагает передачи более широких маркетинговых прав."]
+  ],
+  "privacy": [
+    ["Данные заявки","Форма создаёт черновик письма локально в браузере. Trako получает данные только после самостоятельной отправки письма. В письмо входят имя, страна, платформа, ссылка, просмотры, дата публикации, выбор согласия и необязательное сообщение."],
+    ["Как используются данные","Разработчик использует сведения для проверки заявки, ответа и связи по награде. Сайт не загружает видеофайлы и не хранит заявки на сервере. Если статистика закрыта, снимок экрана можно самостоятельно приложить в почтовом клиенте."],
+    ["Рекламное использование","Для повторной публикации видео в рекламе Trako требуется отдельное добровольное согласие. Отказ не влияет на проверку заявки или награду."],
+    ["Внешние сервисы","Почтовые сервисы, социальные платформы, GitHub Pages и Google Play обрабатывают данные по собственным правилам. Сайт не использует аналитические трекеры."],
+    ["Конфиденциальность приложения Android","Полная политика конфиденциальности Trako для Android"]
+  ]
+}
+}

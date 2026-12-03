@@ -1,20 +1,43 @@
 {
-  "minimum_age": 18,
   "minimum_views": 500,
   "minimum_duration_seconds": 30,
   "maximum_duration_seconds": 90,
-  "submission_window_days": 30,
-  "public_retention_days": 90,
-  "review_business_days": 5,
-  "recommended_campaign_days": 90,
   "reward_months": 3,
-  "start_date": null,
-  "end_date": null,
-  "existing_pro_eligible": null,
   "platforms": [
-    {"id": "tiktok", "name": "TikTok", "hosts": ["tiktok.com"], "policy": "https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service"},
-    {"id": "youtube", "name": "YouTube Shorts", "hosts": ["youtube.com", "youtu.be"], "policy": "https://support.google.com/youtube/answer/154235"},
-    {"id": "instagram", "name": "Instagram Reels", "hosts": ["instagram.com"], "policy": "https://business.facebook.com/business/news/instagram/tools-to-disclose-instagram-partnerships"},
-    {"id": "facebook", "name": "Facebook Reels", "hosts": ["facebook.com", "fb.watch", "fb.com"], "policy": "https://www.facebook.com/policies/brandedcontent/"}
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "hosts": [
+        "tiktok.com"
+      ],
+      "policy": "https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Shorts",
+      "hosts": [
+        "youtube.com",
+        "youtu.be"
+      ],
+      "policy": "https://support.google.com/youtube/answer/154235"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram Reels",
+      "hosts": [
+        "instagram.com"
+      ],
+      "policy": "https://business.facebook.com/business/news/instagram/tools-to-disclose-instagram-partnerships"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook Reels",
+      "hosts": [
+        "facebook.com",
+        "fb.watch",
+        "fb.com"
+      ],
+      "policy": "https://www.facebook.com/policies/brandedcontent/"
+    }
   ]
 }

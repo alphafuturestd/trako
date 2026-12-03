@@ -25,22 +25,8 @@ function isVideoFromPlatform(video, hosts) {
   return hosts.some(host => hostname === host || hostname.endsWith("." + host));
 }
 
-function isPublicationDateValid(value, today, campaign) {
-  function dayNumber(isoDate) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return NaN;
-    const millis = Date.parse(isoDate);
-    if (!Number.isFinite(millis) || new Date(millis).toISOString().slice(0, 10) !== isoDate) return NaN;
-    return millis / 86_400_000;
-  }
-  const day = dayNumber(value);
-  const elapsed = dayNumber(today) - day;
-  return elapsed >= 0 && elapsed <= campaign.submissionDays &&
-    (!campaign.starts || day >= dayNumber(campaign.starts)) &&
-    (!campaign.ends || day <= dayNumber(campaign.ends));
-}
-
 if (typeof module !== "undefined") {
-  module.exports = { parseVideoLink, emailDraft, isVideoFromPlatform, isPublicationDateValid };
+  module.exports = { parseVideoLink, emailDraft, isVideoFromPlatform };
 }
 
 if (typeof document !== "undefined") {
@@ -55,8 +41,8 @@ if (typeof document !== "undefined") {
   const form = document.querySelector("#entry-form");
   if (form) {
     form.noValidate = true;
-    const campaign = JSON.parse(form.dataset.campaign);
-    const fields = [...form.querySelectorAll("input:not([type=checkbox]), select, textarea")];
+    const supportedHosts = JSON.parse(form.dataset.hosts);
+    const fields = [...form.querySelectorAll("input, select")];
     const status = document.querySelector("#form-status");
     form.querySelector("button[type=submit]").disabled = false;
     function showError(input, invalid) {
@@ -71,20 +57,11 @@ if (typeof document !== "undefined") {
       event.preventDefault();
       const video = parseVideoLink(form.elements.video.value.trim());
       const platform = form.elements.platform;
-      const hosts = Object.hasOwn(campaign.hosts, platform.value) ? campaign.hosts[platform.value] : null;
-      const now = new Date();
-      const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()]
-        .map(number => String(number).padStart(2, "0")).join("-");
+      const hosts = Object.hasOwn(supportedHosts, platform.value) ? supportedHosts[platform.value] : null;
       const invalid = fields.filter(input => {
-        const value = input.value.trim();
-        switch (input.id) {
-          case "platform": return !hosts;
-          case "video": return !video || (hosts != null && !isVideoFromPlatform(video, hosts));
-          case "published": return !isPublicationDateValid(value, today, campaign);
-          case "views": return !/^\d+$/.test(value) || !Number.isSafeInteger(Number(value)) ||
-              Number(value) < campaign.minimumViews;
-          default: return input.required && !value;
-        }
+        if (input === platform) return !hosts;
+        if (input.id === "video") return !video || (hosts != null && !isVideoFromPlatform(video, hosts));
+        return false;
       });
       fields.forEach(input => showError(input, invalid.includes(input)));
       if (invalid.length) {
@@ -92,13 +69,11 @@ if (typeof document !== "undefined") {
         invalid[0].focus();
         return;
       }
-      const values = fields.map(input => [
+      const values = fields.filter(input => input.required || input.value.trim()).map(input => [
         input.labels[0].textContent,
         input === platform ? platform.selectedOptions[0].textContent :
           input.id === "video" ? video : input.value.trim(),
       ]);
-      values.push([form.dataset.consentLabel,
-        form.elements.repost_consent.checked ? form.dataset.consentYes : form.dataset.consentNo]);
       status.textContent = form.dataset.draft;
       location.href = emailDraft(form.dataset.email, form.dataset.subject, values);
     });

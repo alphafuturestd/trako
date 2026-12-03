@@ -168,7 +168,7 @@
     "promo": [
       "Trako video promotion",
       "Make a video about Trako and get",
-      "{reward_months} months of PRO free!",
+      "{reward_months} months of PRO for free!",
       "Show how you use Trako. Once your video is reviewed and approved, you’ll receive {reward_months} months of PRO.",
       "Join the promotion"
     ],
@@ -269,7 +269,7 @@
     ],
     "promo": [
       "Видеоакция Trako",
-      "Сними видео о Trako —",
+      "Сними видео о Trako и",
       "получи {reward_months} месяца PRO бесплатно!",
       "Покажи, как пользуешься Trako. После проверки и одобрения видео ты получишь {reward_months} месяца PRO.",
       "Участвовать в акции"
@@ -303,6 +303,1638 @@
       "Условия акции",
       "Связь с разработчиком",
       "На главную"
+    ]
+  },
+  "pl": {
+    "title": "Trako — Alarm kolejki ciężarówek",
+    "description": "Trako korzysta z kamery Androida, aby obserwować kolejkę ciężarówki i ostrzegać Cię, gdy się porusza. Zobacz, jak to działa i jak zarobić {reward_months} miesięcy PRO dzięki filmowi.",
+    "nav": [
+      "Jak to działa",
+      "Promocja wideo",
+      "Często zadawane pytania"
+    ],
+    "skip": "Przejdź do treści",
+    "language": "Język serwisu",
+    "hero": [
+      "Nie przegap tego",
+      "kiedy kolejka się przesuwa.",
+      "Trako pomaga kierowcom ciężarówek pilnować kolejki. Kamera w telefonie obserwuje ciężarówkę przed tobą i emituje sygnał dźwiękowy, gdy kolejka zaczyna się przesuwać.",
+      "Pobierz Trako",
+      "Zdobądź {reward_months} miesięcy PRO",
+      "Ciężarówki czekające w nocy na punkcie kontroli logistycznej"
+    ],
+    "how": [
+      "Jak to działa",
+      "Od kamery do alarmu",
+      "Zamontuj telefon i pozostaw Trako otwarty, aż ciężarówka będzie czekać.",
+      "Trako ekran monitorowania z ramką na ciężarówkę poprzedzającą"
+    ],
+    "features": [
+      [
+        "Obserwuj kolejkę",
+        "Skieruj kamerę na ciężarówkę przed tobą i wybierz tryb Dzień lub Noc."
+      ],
+      [
+        "Ustaw obszar wykrywania",
+        "Wykadruj wyraźny szczegół ciężarówki w dzień lub jej tylne światło w nocy."
+      ],
+      [
+        "Usłysz alert",
+        "Gdy Trako potwierdzi ruch, odtworzy dźwięk lub wibruje zgodnie z Twoimi ustawieniami."
+      ]
+    ],
+    "places": [
+      "Gdzie Trako pomaga",
+      "W przypadku kolejek poruszających się seriami"
+    ],
+    "contexts": [
+      [
+        "Przejścia graniczne",
+        "Oczekiwanie na dotarcie do granicy.",
+        "Ciężarówki czekają na punkcie kontrolnym"
+      ],
+      [
+        "Punkty kontroli celnej",
+        "Kolejka przed kontrolą.",
+        "Ciężarówka czeka na swoim pasie"
+      ],
+      [
+        "Magazyny",
+        "Czekam na rampę załadunkową.",
+        "Ciężarówka w magazynie"
+      ],
+      [
+        "Porty i terminale",
+        "Czekam na pasie wejściowym.",
+        "Ciężarówka przewożąca kontenery"
+      ]
+    ],
+    "promo": [
+      "Trako promocja wideo",
+      "Nakręć film o Trako i zdobądź",
+      "{reward_months} miesięcy PRO za darmo!",
+      "Pokaż, jak używasz Trako. Po sprawdzeniu i zatwierdzeniu Twojego filmu otrzymasz {reward_months} miesięcy PRO.",
+      "Dołącz do promocji"
+    ],
+    "form": [
+      "Wpis promocyjny",
+      "Wyślij link do swojego filmu",
+      "Ta witryna przygotowuje wersję roboczą wiadomości e-mail. Przejrzyj go i naciśnij Wyślij w swojej aplikacji e-mail.",
+      "Imię",
+      "Kraj",
+      "Opublikowany link do filmu",
+      "Wiadomość (opcjonalnie)",
+      "Link powinien otworzyć się bez logowania.",
+      "Przygotuj e-mail",
+      "Jeśli aplikacja poczty e-mail nie otwiera się, skopiuj adres i wyślij wpis ręcznie.",
+      "Kopiuj",
+      "Adres e-mail skopiowany.",
+      "Wybierz i skopiuj adres ręcznie.",
+      "Otwórz aplikację e-mail, przejrzyj wersję roboczą i naciśnij Wyślij.",
+      "Wprowadź link publiczny zaczynający się od https:// lub http://.",
+      "Wypełnij to pole.",
+      "Trako wpis promocyjny — {reward_months} miesięcy PRO"
+    ],
+    "download": [
+      "Wypróbuj Trako już dziś",
+      "Zamontuj telefon, ustaw ramkę i rozpocznij monitorowanie kolejki.",
+      "Otwarte w Google Play"
+    ],
+    "footer": [
+      "Polityka prywatności",
+      "Warunki promocji",
+      "Skontaktuj się z programistą",
+      "Powrót do domu"
+    ]
+  },
+  "de": {
+    "title": "Trako – LKW-Warteschlangenalarm",
+    "description": "Trako nutzt Ihre Android-Kamera, um eine LKW-Warteschlange zu beobachten und Sie zu benachrichtigen, wenn er sich bewegt. Erfahren Sie in einem Video, wie es funktioniert und wie Sie {reward_months} Monate PRO verdienen können.",
+    "nav": [
+      "Wie es funktioniert",
+      "Videowerbung",
+      "FAQ"
+    ],
+    "skip": "Zum Inhalt springen",
+    "language": "Website-Sprache",
+    "hero": [
+      "Verpassen Sie es nicht",
+      "wenn sich die Warteschlange bewegt.",
+      "Trako hilft LKW-Fahrern, die Warteschlange im Auge zu behalten. Die Kamera Ihres Telefons beobachtet den vorausfahrenden LKW und gibt einen Alarm aus, wenn sich die Schlange in Bewegung setzt.",
+      "Laden Sie Trako herunter",
+      "Erhalten Sie {reward_months} Monate PRO",
+      "Nachts warten LKWs an einem Logistikkontrollpunkt"
+    ],
+    "how": [
+      "Wie es funktioniert",
+      "Von der Kamera bis zum Alarm",
+      "Montieren Sie Ihr Telefon und lassen Sie Trako offen, während Ihr LKW wartet.",
+      "Trako Überwachungsbildschirm mit Rahmen auf dem vorausfahrenden LKW"
+    ],
+    "features": [
+      [
+        "Beobachten Sie die Warteschlange",
+        "Richten Sie die Kamera auf den LKW vor Ihnen und wählen Sie den Tag- oder Nachtmodus."
+      ],
+      [
+        "Stellen Sie den Erkennungsbereich ein",
+        "Gestalten Sie tagsüber ein klares Detail am LKW oder nachts dessen Rücklicht."
+      ],
+      [
+        "Hören Sie den Alarm",
+        "Sobald Trako die Bewegung bestätigt, gibt es je nach Ihren Einstellungen einen Ton ab oder vibriert."
+      ]
+    ],
+    "places": [
+      "Wobei Trako hilft",
+      "Für Warteschlangen, die sich in Schüben bewegen"
+    ],
+    "contexts": [
+      [
+        "Grenzübergänge",
+        "Warten darauf, die Grenze zu erreichen.",
+        "Lastwagen warten an einem Kontrollpunkt"
+      ],
+      [
+        "Zollkontrollpunkte",
+        "Warteschlange vor der Inspektion.",
+        "Ein LKW wartet auf seiner Spur"
+      ],
+      [
+        "Lagerhäuser",
+        "Warten auf eine Laderampe.",
+        "Ein LKW in einem Lagerhaus"
+      ],
+      [
+        "Häfen und Terminals",
+        "Warten in der Einfahrtsspur.",
+        "Ein LKW, der Container transportiert"
+      ]
+    ],
+    "promo": [
+      "Trako Videowerbung",
+      "Machen Sie ein Video über Trako und erhalten Sie es",
+      "{reward_months} Monate PRO kostenlos!",
+      "Zeigen Sie, wie Sie Trako verwenden. Sobald Ihr Video überprüft und genehmigt wurde, erhalten Sie {reward_months} Monate PRO.",
+      "Nehmen Sie an der Aktion teil"
+    ],
+    "form": [
+      "Promotion-Eintrag",
+      "Senden Sie Ihren Videolink",
+      "Diese Website bereitet einen E-Mail-Entwurf vor. Überprüfen Sie es und klicken Sie in Ihrer E-Mail-App auf Senden.",
+      "Name",
+      "Land",
+      "Veröffentlichter Videolink",
+      "Nachricht (optional)",
+      "Der Link sollte ohne Anmeldung geöffnet werden.",
+      "E-Mail vorbereiten",
+      "Wenn Ihre E-Mail-App nicht geöffnet wird, kopieren Sie die Adresse und senden Sie den Eintrag manuell.",
+      "Kopieren",
+      "E-Mail-Adresse kopiert.",
+      "Wählen Sie die Adresse aus und kopieren Sie sie manuell.",
+      "Öffnen Sie Ihre E-Mail-App, überprüfen Sie den Entwurf und klicken Sie auf Senden.",
+      "Geben Sie einen öffentlichen Link ein, der mit https:// oder http:// beginnt.",
+      "Füllen Sie dieses Feld aus.",
+      "Trako Aktionseintritt – {reward_months} Monate PRO"
+    ],
+    "download": [
+      "Probieren Sie Trako noch heute aus",
+      "Montieren Sie Ihr Telefon, positionieren Sie den Rahmen und beginnen Sie mit der Überwachung der Warteschlange.",
+      "Öffnen in Google Play"
+    ],
+    "footer": [
+      "Datenschutzrichtlinie",
+      "Aktionsbedingungen",
+      "Kontaktieren Sie den Entwickler",
+      "Zurück nach Hause"
+    ]
+  },
+  "ro": {
+    "title": "Trako — Alarmă de coadă pentru camioane",
+    "description": "Trako folosește camera Android pentru a urmări o coadă de camion și pentru a vă avertiza când se mișcă. Vezi cum funcționează și cum să câștigi {reward_months} luni de PRO cu un videoclip.",
+    "nav": [
+      "Cum funcționează",
+      "Promovare video",
+      "Întrebări frecvente"
+    ],
+    "skip": "Treci la conținut",
+    "language": "Limba site-ului",
+    "hero": [
+      "Nu ratați",
+      "când coada se mișcă.",
+      "Trako îi ajută pe șoferii de camion să țină cont de coadă. Camera telefonului urmărește camionul din față și emite o alertă când coada începe să se miște.",
+      "Descărcați Trako",
+      "Obțineți {reward_months} luni de PRO",
+      "Camioane care așteaptă noaptea la un punct de control logistic"
+    ],
+    "how": [
+      "Cum funcționează",
+      "De la cameră la alertă",
+      "Montați-vă telefonul și lăsați Trako deschis în timp ce camionul vă așteaptă.",
+      "Trako ecran de monitorizare cu un cadru pe camionul din față"
+    ],
+    "features": [
+      [
+        "Urmărește coada",
+        "Îndreptați camera către camionul din față și alegeți modul Zi sau Noapte."
+      ],
+      [
+        "Setați zona de detectare",
+        "Încadrați un detaliu clar pe camion în timpul zilei sau pe lumina din spate pe timp de noapte."
+      ],
+      [
+        "Ascultă alerta",
+        "Odată ce Trako confirmă mișcarea, redă un sunet sau vibrează conform setărilor tale."
+      ]
+    ],
+    "places": [
+      "Unde Trako ajută",
+      "Pentru cozile care se deplasează în rafale"
+    ],
+    "contexts": [
+      [
+        "Trecerea frontierei",
+        "Așteaptă să ajungă la graniță.",
+        "Camioane care așteaptă la un punct de control"
+      ],
+      [
+        "Puncte de control vamal",
+        "Stați la coadă înainte de inspecție.",
+        "Un camion care așteaptă pe banda sa"
+      ],
+      [
+        "Depozite",
+        "Se așteaptă o zonă de încărcare.",
+        "Un camion la un depozit"
+      ],
+      [
+        "Porturi și terminale",
+        "Aștept pe banda de intrare.",
+        "Un camion cu containere de transport"
+      ]
+    ],
+    "promo": [
+      "Trako promovare video",
+      "Faceți un videoclip despre Trako și obțineți",
+      "{reward_months} luni de PRO gratuit!",
+      "Arată cum folosești Trako. După ce videoclipul dvs. este revizuit și aprobat, veți primi {reward_months} luni de PRO.",
+      "Alăturați-vă promoției"
+    ],
+    "form": [
+      "Intrare la promoție",
+      "Trimite link-ul video",
+      "Acest site pregătește o schiță de e-mail. Examinați-l și apăsați Trimiteți în aplicația dvs. de e-mail.",
+      "Nume",
+      "Țara",
+      "Link video publicat",
+      "Mesaj (opțional)",
+      "Linkul ar trebui să se deschidă fără a te conecta.",
+      "Pregătiți e-mailul",
+      "Dacă aplicația de e-mail nu se deschide, copiați adresa și trimiteți manual intrarea.",
+      "Copiere",
+      "Adresa de e-mail a fost copiată.",
+      "Selectați și copiați manual adresa.",
+      "Deschideți aplicația de e-mail, examinați schița și apăsați pe Trimitere.",
+      "Introduceți un link public care începe cu https:// sau http://.",
+      "Completați acest câmp.",
+      "Trako intrare în promoție — {reward_months} luni de PRO"
+    ],
+    "download": [
+      "Încercați Trako astăzi",
+      "Montați-vă telefonul, poziționați cadrul și începeți să monitorizați coada.",
+      "Deschide în Google Play"
+    ],
+    "footer": [
+      "Politica de confidențialitate",
+      "Condiții de promovare",
+      "Contactați dezvoltatorul",
+      "Înapoi acasă"
+    ]
+  },
+  "tr": {
+    "title": "Trako — Kamyon Kuyruğu Alarmı",
+    "description": "Trako bir kamyon kuyruğunu izlemek ve hareket ettiğinde sizi uyarmak için Android kameranızı kullanır. Nasıl çalıştığını ve {reward_months} aylık PRO'yu nasıl kazanacağınızı bir videoyla görün.",
+    "nav": [
+      "Nasıl çalışır?",
+      "Video tanıtımı",
+      "SSS"
+    ],
+    "skip": "İçeriğe atla",
+    "language": "Site dili",
+    "hero": [
+      "Kaçırmayın",
+      "kuyruk hareket ettiğinde.",
+      "Trako kamyon sürücülerinin kuyruğu takip etmesine yardımcı olur. Telefonunuzun kamerası öndeki kamyonu izler ve kuyruk hareket etmeye başladığında sesli uyarı verir.",
+      "İndir Trako",
+      "{reward_months} aylık PRO kazanın",
+      "Geceleri lojistik kontrol noktasında bekleyen kamyonlar"
+    ],
+    "how": [
+      "Nasıl çalışır?",
+      "Kameradan uyarıya",
+      "Telefonunuzu monte edin ve kamyonunuz beklerken Trako açık bırakın.",
+      "Trako öndeki kamyonun çerçeveli izleme ekranı"
+    ],
+    "features": [
+      [
+        "Sırayı izle",
+        "Kamerayı öndeki kamyona doğrultun ve Gündüz veya Gece modunu seçin."
+      ],
+      [
+        "Algılama alanını ayarlayın",
+        "Gündüzleri kamyonun üzerine veya geceleri arka ışığına net bir ayrıntı ekleyin."
+      ],
+      [
+        "Uyarıyı duyun",
+        "Trako hareketi onayladığında, ayarlarınıza göre bir ses çalar veya titreşir."
+      ]
+    ],
+    "places": [
+      "Trako nerede yardımcı olur?",
+      "Patlamalar halinde hareket eden kuyruklar için"
+    ],
+    "contexts": [
+      [
+        "Sınır geçişleri",
+        "Sınıra ulaşmayı bekliyoruz.",
+        "Kontrol noktasında bekleyen kamyonlar"
+      ],
+      [
+        "Gümrük kontrol noktaları",
+        "Denetimden önce sıraya giriliyor.",
+        "Kendi şeridinde bekleyen bir kamyon"
+      ],
+      [
+        "Depolar",
+        "Yükleme alanı bekleniyor.",
+        "Depodaki bir kamyon"
+      ],
+      [
+        "Limanlar ve terminaller",
+        "Giriş şeridinde bekliyorum.",
+        "Konteynerleri taşıyan bir kamyon"
+      ]
+    ],
+    "promo": [
+      "Trako video tanıtımı",
+      "Trako hakkında bir video çekin ve",
+      "{reward_months} ay PRO ücretsiz!",
+      "Trako'yi nasıl kullandığınızı gösterin. Videonuz incelenip onaylandıktan sonra {reward_months} ay PRO alacaksınız.",
+      "Promosyona katılın"
+    ],
+    "form": [
+      "Promosyon girişi",
+      "Video bağlantınızı gönderin",
+      "Bu site bir e-posta taslağı hazırlamaktadır. Gözden geçirin ve e-posta uygulamanızda Gönder'e basın.",
+      "İsim",
+      "Ülke",
+      "Yayınlanan video bağlantısı",
+      "Mesaj (isteğe bağlı)",
+      "Bağlantı oturum açmadan açılmalıdır.",
+      "E-postayı hazırlayın",
+      "E-posta uygulamanız açılmazsa adresi kopyalayın ve girişi manuel olarak gönderin.",
+      "Kopyala",
+      "E-posta adresi kopyalandı.",
+      "Adresi manuel olarak seçip kopyalayın.",
+      "E-posta uygulamanızı açın, taslağı inceleyin ve Gönder'e basın.",
+      "https:// veya http:// ile başlayan genel bir bağlantı girin.",
+      "Bu alanı doldurun.",
+      "Trako promosyon girişi — {reward_months} ay PRO"
+    ],
+    "download": [
+      "Bugün Trako deneyin",
+      "Telefonunuzu monte edin, çerçeveyi konumlandırın ve kuyruğu izlemeye başlayın.",
+      "Google Play'de açılıyor"
+    ],
+    "footer": [
+      "Gizlilik Politikası",
+      "Promosyon Koşulları",
+      "Geliştiriciyle iletişime geçin",
+      "Eve dön"
+    ]
+  },
+  "bg": {
+    "title": "Trako — Аларма за опашка за камион",
+    "description": "Trako използва вашата Android камера, за да наблюдава опашката от камиони и да ви предупреждава, когато се движи. Вижте как работи и как да спечелите {reward_months} месеца PRO с видео.",
+    "nav": [
+      "Как работи",
+      "Видео промоция",
+      "ЧЗВ"
+    ],
+    "skip": "Преминете към съдържанието",
+    "language": "Език на сайта",
+    "hero": [
+      "Не го пропускайте",
+      "когато опашката се движи.",
+      "Trako помага на шофьорите на камиони да следят опашката. Камерата на вашия телефон наблюдава камиона отпред и издава сигнал, когато опашката започне да се движи.",
+      "Изтегляне Trako",
+      "Вземете {reward_months} месеца PRO",
+      "Камиони, чакащи на логистичен контролно-пропускателен пункт през нощта"
+    ],
+    "how": [
+      "Как работи",
+      "От камера до сигнал",
+      "Монтирайте телефона си и оставете Trako отворен, докато камионът ви чака.",
+      "Trako екран за наблюдение с рамка на камиона отпред"
+    ],
+    "features": [
+      [
+        "Гледайте опашката",
+        "Насочете камерата към камиона отпред и изберете Дневен или Нощен режим."
+      ],
+      [
+        "Задайте зоната на откриване",
+        "Поставете в рамка ясен детайл върху камиона през деня или задната му светлина през нощта."
+      ],
+      [
+        "Чуйте сигнала",
+        "След като Trako потвърди движение, той възпроизвежда звук или вибрира според вашите настройки."
+      ]
+    ],
+    "places": [
+      "Където Trako помага",
+      "За опашки, които се движат на залпове"
+    ],
+    "contexts": [
+      [
+        "Гранични пунктове",
+        "В очакване да стигнат до границата.",
+        "Камиони чакат на КПП"
+      ],
+      [
+        "Митнически пунктове",
+        "На опашка преди проверка.",
+        "Камион чака в лентата си"
+      ],
+      [
+        "Складове",
+        "В очакване на товарна площадка.",
+        "Камион в склад"
+      ],
+      [
+        "Пристанища и терминали",
+        "Чака се на входната лента.",
+        "Камион с превоз на контейнери"
+      ]
+    ],
+    "promo": [
+      "Trako видео промоция",
+      "Направете видео за Trako и получете",
+      "{reward_months} месеца PRO безплатно!",
+      "Покажете как използвате Trako. След като видеоклипът ви бъде прегледан и одобрен, ще получите {reward_months} месеца PRO.",
+      "Присъединете се към промоцията"
+    ],
+    "form": [
+      "Промоционален вход",
+      "Изпратете вашата видео връзка",
+      "Този сайт подготвя чернова на имейл. Прегледайте го и натиснете Изпращане във вашето имейл приложение.",
+      "Име",
+      "държава",
+      "Публикувана видео връзка",
+      "Съобщение (по избор)",
+      "Връзката трябва да се отваря без влизане.",
+      "Подгответе имейл",
+      "Ако вашето имейл приложение не се отвори, копирайте адреса и изпратете записа ръчно.",
+      "копие",
+      "Имейл адресът е копиран.",
+      "Изберете и копирайте адреса ръчно.",
+      "Отворете вашето имейл приложение, прегледайте черновата и натиснете Изпрати.",
+      "Въведете публична връзка, започваща с https:// или http://.",
+      "Попълнете това поле.",
+      "Trako влизане в промоция — {reward_months} месеца PRO"
+    ],
+    "download": [
+      "Опитайте Trako днес",
+      "Монтирайте телефона си, позиционирайте рамката и започнете да наблюдавате опашката.",
+      "Отворете в Google Play"
+    ],
+    "footer": [
+      "Политика за поверителност",
+      "Условия на промоцията",
+      "Свържете се с разработчика",
+      "Обратно към дома"
+    ]
+  },
+  "cs": {
+    "title": "Trako — Alarm fronty nákladních vozidel",
+    "description": "Trako používá vaši kameru Android ke sledování fronty kamionů a upozorní vás, když se pohne. Podívejte se, jak to funguje a jak vydělat {reward_months} měsíců PRO s videem.",
+    "nav": [
+      "Jak to funguje",
+      "Video propagace",
+      "FAQ"
+    ],
+    "skip": "Přejít na obsah",
+    "language": "Jazyk stránek",
+    "hero": [
+      "Nenechte si to ujít",
+      "když se fronta pohne.",
+      "Trako pomáhá řidičům kamionů hlídat frontu. Kamera vašeho telefonu sleduje kamion před vámi a vydává upozornění, když se fronta začne pohybovat.",
+      "Stáhnout Trako",
+      "Získejte {reward_months} měsíců PRO",
+      "Kamiony čekající v noci na logistickém kontrolním stanovišti"
+    ],
+    "how": [
+      "Jak to funguje",
+      "Od kamery k upozornění",
+      "Připevněte svůj telefon a nechte Trako otevřenou, zatímco váš vůz čeká.",
+      "Trako monitorovací obrazovka s rámem na nákladním vozidle vpředu"
+    ],
+    "features": [
+      [
+        "Sledujte frontu",
+        "Namiřte kameru na vůz před vámi a vyberte režim Den nebo Noc."
+      ],
+      [
+        "Nastavte oblast detekce",
+        "Zarámujte jasný detail na nákladním vozidle ve dne nebo jeho zadním světle v noci."
+      ],
+      [
+        "Poslechněte si upozornění",
+        "Jakmile Trako potvrdí pohyb, přehraje zvuk nebo zavibruje podle vašeho nastavení."
+      ]
+    ],
+    "places": [
+      "Kde pomáhá Trako",
+      "Pro fronty, které se pohybují v dávkách"
+    ],
+    "contexts": [
+      [
+        "Hraniční přechody",
+        "Čekání na hranici.",
+        "Kamiony čekající na kontrolním stanovišti"
+      ],
+      [
+        "Celní kontrolní body",
+        "Zařazení do fronty před kontrolou.",
+        "Náklaďák čekající ve svém pruhu"
+      ],
+      [
+        "Sklady",
+        "Čekání na nakládací rampu.",
+        "Nákladní auto ve skladu"
+      ],
+      [
+        "Porty a terminály",
+        "Čekání ve vstupním pruhu.",
+        "Nákladní auto s přepravními kontejnery"
+      ]
+    ],
+    "promo": [
+      "Trako propagace videa",
+      "Natočte video o Trako a získejte",
+      "{reward_months} měsíců PRO zdarma!",
+      "Ukažte, jak používáte Trako. Jakmile bude vaše video zkontrolováno a schváleno, získáte {reward_months} měsíců PRO.",
+      "Připojte se k propagaci"
+    ],
+    "form": [
+      "Vstup do propagace",
+      "Pošlete odkaz na své video",
+      "Tato stránka připravuje návrh e-mailu. Zkontrolujte jej a ve své e-mailové aplikaci stiskněte Odeslat.",
+      "Jméno",
+      "země",
+      "Odkaz na zveřejněné video",
+      "Zpráva (volitelné)",
+      "Odkaz by se měl otevřít bez přihlášení.",
+      "Připravte si e-mail",
+      "Pokud se vaše e-mailová aplikace neotevře, zkopírujte adresu a odešlete záznam ručně.",
+      "Kopírovat",
+      "E-mailová adresa zkopírována.",
+      "Vyberte a zkopírujte adresu ručně.",
+      "Otevřete e-mailovou aplikaci, zkontrolujte koncept a stiskněte Odeslat.",
+      "Zadejte veřejný odkaz začínající https:// nebo http://.",
+      "Vyplňte toto pole.",
+      "Trako propagační vstup — {reward_months} měsíců PRO"
+    ],
+    "download": [
+      "Vyzkoušejte Trako ještě dnes",
+      "Připevněte telefon, umístěte rám a začněte sledovat frontu.",
+      "Otevřít za Google Play"
+    ],
+    "footer": [
+      "Zásady ochrany osobních údajů",
+      "Podmínky propagace",
+      "Kontaktujte vývojáře",
+      "Zpátky domů"
+    ]
+  },
+  "sk": {
+    "title": "Trako — Alarm fronty nákladných vozidiel",
+    "description": "Trako používa vašu kameru Android na sledovanie radu nákladných áut a upozorní vás, keď sa pohne. Pozrite sa, ako to funguje a ako zarobiť {reward_months} mesiacov PRO s videom.",
+    "nav": [
+      "Ako to funguje",
+      "Propagácia videa",
+      "FAQ"
+    ],
+    "skip": "Preskočiť na obsah",
+    "language": "Jazyk stránky",
+    "hero": [
+      "Nenechajte si to ujsť",
+      "keď sa rad pohne.",
+      "Trako pomáha vodičom nákladných vozidiel sledovať rad. Kamera vášho telefónu sleduje kamión pred vami a vydá upozornenie, keď sa rad začne pohybovať.",
+      "Stiahnite si Trako",
+      "Získajte {reward_months} mesiacov PRO",
+      "Kamióny čakajúce v noci na logistickom kontrolnom stanovišti"
+    ],
+    "how": [
+      "Ako to funguje",
+      "Od kamery po upozornenie",
+      "Pripojte svoj telefón a nechajte Trako otvorený, kým váš kamión čaká.",
+      "Trako monitorovacia obrazovka s rámom na kamióne pred vami"
+    ],
+    "features": [
+      [
+        "Sledujte rad",
+        "Nasmerujte fotoaparát na nákladné vozidlo pred vami a vyberte režim Deň alebo Noc."
+      ],
+      [
+        "Nastavte oblasť detekcie",
+        "Zarámujte jasný detail na kamióne počas dňa alebo jeho zadné svetlo v noci."
+      ],
+      [
+        "Vypočujte si upozornenie",
+        "Keď Trako potvrdí pohyb, prehrá zvuk alebo zavibruje podľa vašich nastavení."
+      ]
+    ],
+    "places": [
+      "Kde pomáha Trako",
+      "Pre fronty, ktoré sa pohybujú nárazovo"
+    ],
+    "contexts": [
+      [
+        "Hraničné prechody",
+        "Čakanie na hranicu.",
+        "Kamióny čakajúce na kontrolnom stanovišti"
+      ],
+      [
+        "Colné kontrolné body",
+        "Radenie pred kontrolou.",
+        "Nákladné auto čaká vo svojom pruhu"
+      ],
+      [
+        "Sklady",
+        "Čaká sa na nakladaciu rampu.",
+        "Nákladné auto v sklade"
+      ],
+      [
+        "Porty a terminály",
+        "Čakanie vo vjazdovom pruhu.",
+        "Nákladné auto s prepravnými kontajnermi"
+      ]
+    ],
+    "promo": [
+      "Trako propagácia videa",
+      "Natočte video o Trako a získajte",
+      "{reward_months} mesiacov PRO zadarmo!",
+      "Ukážte, ako používate Trako. Keď bude vaše video skontrolované a schválené, získate {reward_months} mesiacov PRO.",
+      "Zapojte sa do propagácie"
+    ],
+    "form": [
+      "Propagačný vstup",
+      "Pošlite odkaz na svoje video",
+      "Táto stránka pripravuje návrh e-mailu. Skontrolujte ho a stlačte tlačidlo Odoslať vo svojej e-mailovej aplikácii.",
+      "Meno",
+      "Krajina",
+      "Odkaz na zverejnené video",
+      "Správa (voliteľné)",
+      "Odkaz by sa mal otvoriť bez prihlásenia.",
+      "Pripravte si e-mail",
+      "Ak sa vaša e-mailová aplikácia neotvorí, skopírujte adresu a odošlite záznam manuálne.",
+      "Kopírovať",
+      "E-mailová adresa bola skopírovaná.",
+      "Vyberte a skopírujte adresu ručne.",
+      "Otvorte e-mailovú aplikáciu, skontrolujte koncept a stlačte Odoslať.",
+      "Zadajte verejný odkaz začínajúci https:// alebo http://.",
+      "Vyplňte toto pole.",
+      "Trako propagačný vstup — {reward_months} mesiacov PRO"
+    ],
+    "download": [
+      "Vyskúšajte Trako ešte dnes",
+      "Namontujte telefón, umiestnite rám a začnite sledovať front.",
+      "Otvoriť o Google Play"
+    ],
+    "footer": [
+      "Zásady ochrany osobných údajov",
+      "Podmienky propagácie",
+      "Kontaktujte vývojára",
+      "Späť domov"
+    ]
+  },
+  "hu": {
+    "title": "Trako – Teherautó-sor riasztás",
+    "description": "Az Trako az Android-kameráját használja a teherautó-sorban állók figyelésére, és figyelmezteti Önt, ha az mozog. Nézze meg, hogyan működik, és hogyan szerezhet {reward_months} hónap PRO-t egy videóval.",
+    "nav": [
+      "Hogyan működik",
+      "Videó promóció",
+      "GYIK"
+    ],
+    "skip": "Ugrás a tartalomhoz",
+    "language": "Webhely nyelve",
+    "hero": [
+      "Ne hagyd ki",
+      "amikor a sor mozog.",
+      "Trako segít a teherautó-sofőröknek szemmel tartani a sorban állást. A telefon kamerája figyeli az elöl haladó teherautót, és figyelmeztető hangot ad, ha a sor mozogni kezd.",
+      "Letöltés Trako",
+      "Szerezzen {reward_months} hónap PRO-t",
+      "Teherautók várakoznak egy logisztikai ellenőrzőponton éjjel"
+    ],
+    "how": [
+      "Hogyan működik",
+      "A kamerától a riasztásig",
+      "Szerelje fel telefonját, és hagyja nyitva az Trako-t, amíg a teherautója vár.",
+      "Trako felügyeleti képernyő kerettel az előtte lévő teherautón"
+    ],
+    "features": [
+      [
+        "Figyeld a sort",
+        "Irányítsa a kamerát az elöl haladó teherautó felé, és válassza ki a nappali vagy az éjszakai módot."
+      ],
+      [
+        "Állítsa be az érzékelési területet",
+        "Nappal a teherautó világos részletét, éjszaka pedig a hátsó lámpáját keretezze be."
+      ],
+      [
+        "Hallgassa meg a figyelmeztetést",
+        "Miután az Trako megerősítette a mozgást, hangot ad le vagy rezeg a beállításoknak megfelelően."
+      ]
+    ],
+    "places": [
+      "Ahol az Trako segít",
+      "A sorozatokban mozgó sorokhoz"
+    ],
+    "contexts": [
+      [
+        "Határátkelőhelyek",
+        "Várakozás a határ elérésére.",
+        "Teherautók várakoznak egy ellenőrző ponton"
+      ],
+      [
+        "Vámellenőrző pontok",
+        "Sorbaállás az ellenőrzés előtt.",
+        "Egy teherautó várakozott a sávjában"
+      ],
+      [
+        "Raktárak",
+        "Rakodóra várva.",
+        "Teherautó a raktárban"
+      ],
+      [
+        "Portok és terminálok",
+        "Várakozás a bejárati sávban.",
+        "Egy teherautó konténerek szállításával"
+      ]
+    ],
+    "promo": [
+      "Trako videó promóció",
+      "Készíts egy videót az Trako-ről, és szerezd be",
+      "{reward_months} hónap PRO ingyenes!",
+      "Mutassa meg, hogyan használja az Trako-t. A videó ellenőrzése és jóváhagyása után {reward_months} hónapos PRO-t kapsz.",
+      "Csatlakozz a promócióhoz"
+    ],
+    "form": [
+      "Promóciós bejegyzés",
+      "Küldje el a videó linkjét",
+      "Ez a webhely e-mail piszkozatot készít. Tekintse át, és nyomja meg a Küldés gombot az e-mail alkalmazásban.",
+      "Név",
+      "Ország",
+      "Közzétett videó link",
+      "Üzenet (opcionális)",
+      "A linknek bejelentkezés nélkül meg kell nyílnia.",
+      "Készítsen e-mailt",
+      "Ha az e-mail alkalmazás nem nyílik meg, másolja ki a címet, és küldje el manuálisan a bejegyzést.",
+      "Másolás",
+      "E-mail cím másolva.",
+      "Válassza ki és másolja ki a címet manuálisan.",
+      "Nyissa meg az e-mail alkalmazást, tekintse át a piszkozatot, és nyomja meg a Küldés gombot.",
+      "Adjon meg egy nyilvános linket, amely https:// vagy http:// karakterekkel kezdődik.",
+      "Töltse ki ezt a mezőt.",
+      "Trako promóciós bejegyzés – {reward_months} hónap PRO"
+    ],
+    "download": [
+      "Próbálja ki az Trako-t még ma",
+      "Szerelje fel a telefont, helyezze el a keretet, és kezdje el figyelni a sort.",
+      "Megnyitás itt: Google Play"
+    ],
+    "footer": [
+      "Adatvédelmi szabályzat",
+      "Promóció feltételei",
+      "Vegye fel a kapcsolatot a fejlesztővel",
+      "Vissza haza"
+    ]
+  },
+  "lt": {
+    "title": "Trako – sunkvežimių eilės aliarmas",
+    "description": "Trako naudoja jūsų „Android“ kamerą, kad galėtų stebėti sunkvežimio eilę ir įspėti, kai jis juda. Sužinokite, kaip tai veikia ir kaip užsidirbti {reward_months} mėnesių PRO su vaizdo įrašu.",
+    "nav": [
+      "Kaip tai veikia",
+      "Video reklama",
+      "DUK"
+    ],
+    "skip": "Pereiti prie turinio",
+    "language": "Svetainės kalba",
+    "hero": [
+      "Nepraleiskite to",
+      "eilei pasislinkus.",
+      "Trako padeda sunkvežimių vairuotojams stebėti eilę. Jūsų telefono kamera stebi priekyje važiuojantį sunkvežimį ir įspėja, kai eilė pradeda judėti.",
+      "Atsisiųsti Trako",
+      "Gaukite {reward_months} mėnesių PRO",
+      "Naktį logistikos kontrolės punkte laukiantys sunkvežimiai"
+    ],
+    "how": [
+      "Kaip tai veikia",
+      "Nuo fotoaparato iki įspėjimo",
+      "Uždėkite telefoną ir palikite Trako atidarytą, kol jūsų sunkvežimis laukia.",
+      "Trako stebėjimo ekranas su rėmu ant priekyje esančio sunkvežimio"
+    ],
+    "features": [
+      [
+        "Stebėkite eilę",
+        "Nukreipkite kamerą į priekyje esantį sunkvežimį ir pasirinkite dienos arba nakties režimą."
+      ],
+      [
+        "Nustatykite aptikimo sritį",
+        "Įrėminkite aiškią detalę ant sunkvežimio dieną arba jo galinį žibintą naktį."
+      ],
+      [
+        "Išgirskite įspėjimą",
+        "Kai Trako patvirtina judėjimą, jis leidžia garsą arba vibruoja pagal jūsų nustatymus."
+      ]
+    ],
+    "places": [
+      "Kur Trako padeda",
+      "Eilėms, kurios juda serijomis"
+    ],
+    "contexts": [
+      [
+        "Sienos kirtimai",
+        "Laukiama, kol pasieksite sieną.",
+        "Sunkvežimiai laukia patikros punkte"
+      ],
+      [
+        "Muitinės patikros punktai",
+        "Eilė prieš apžiūrą.",
+        "Sunkvežimis laukia savo juostoje"
+      ],
+      [
+        "Sandėliai",
+        "Laukiama pakrovimo aikštelės.",
+        "Sunkvežimis sandėlyje"
+      ],
+      [
+        "Uostai ir terminalai",
+        "Laukia įvažiavimo juostoje.",
+        "Sunkvežimis gabenant konteinerius"
+      ]
+    ],
+    "promo": [
+      "Trako vaizdo įrašų reklama",
+      "Sukurkite vaizdo įrašą apie Trako ir gaukite",
+      "{reward_months} mėn. PRO nemokamai!",
+      "Parodykite, kaip naudojate Trako. Kai vaizdo įrašas bus peržiūrėtas ir patvirtintas, gausite {reward_months} mėnesių PRO.",
+      "Prisijunkite prie akcijos"
+    ],
+    "form": [
+      "Akcijos įrašas",
+      "Atsiųskite savo vaizdo įrašo nuorodą",
+      "Ši svetainė rengia el. pašto juodraštį. Peržiūrėkite jį ir savo el. pašto programoje paspauskite Siųsti.",
+      "Vardas",
+      "Šalis",
+      "Paskelbta vaizdo nuoroda",
+      "Pranešimas (neprivaloma)",
+      "Nuoroda turėtų atsidaryti neprisijungus.",
+      "Paruoškite el",
+      "Jei jūsų el. pašto programa neatsidaro, nukopijuokite adresą ir išsiųskite įrašą rankiniu būdu.",
+      "Kopijuoti",
+      "El. pašto adresas nukopijuotas.",
+      "Pasirinkite ir nukopijuokite adresą rankiniu būdu.",
+      "Atidarykite savo el. pašto programą, peržiūrėkite juodraštį ir paspauskite Siųsti.",
+      "Įveskite viešą nuorodą, prasidedančią https:// arba http://.",
+      "Užpildykite šį lauką.",
+      "Trako reklaminis įrašas – {reward_months} mėnesių PRO"
+    ],
+    "download": [
+      "Išbandykite Trako šiandien",
+      "Uždėkite telefoną, pastatykite rėmelį ir pradėkite stebėti eilę.",
+      "Atidaryti Google Play"
+    ],
+    "footer": [
+      "Privatumo politika",
+      "Akcijos sąlygos",
+      "Susisiekite su kūrėju",
+      "Grįžti į namus"
+    ]
+  },
+  "es": {
+    "title": "Trako — Alarma de cola de camiones",
+    "description": "Trako usa la cámara de tu Android para observar la cola de un camión y avisarte cuando se mueve. Mira cómo funciona y cómo ganar {reward_months} meses de PRO con un vídeo.",
+    "nav": [
+      "como funciona",
+      "Vídeo de promoción",
+      "Preguntas frecuentes"
+    ],
+    "skip": "Saltar al contenido",
+    "language": "Idioma del sitio",
+    "hero": [
+      "No te lo pierdas",
+      "cuando la cola se mueve.",
+      "Trako ayuda a los camioneros a vigilar la cola. La cámara de tu teléfono observa el camión que va delante y emite una alerta cuando la cola comienza a moverse.",
+      "Descargar Trako",
+      "Obtén {reward_months} meses de PRO",
+      "Camiones esperando en un puesto de control logístico por la noche"
+    ],
+    "how": [
+      "como funciona",
+      "De la cámara a la alerta",
+      "Monta tu teléfono y deja Trako abierto mientras tu camión espera.",
+      "Trako pantalla de seguimiento con un marco en el camión de delante"
+    ],
+    "features": [
+      [
+        "Mira la cola",
+        "Apunte la cámara al camión que está delante y elija el modo Día o Noche."
+      ],
+      [
+        "Establecer el área de detección",
+        "Enmarca un detalle claro en el camión durante el día o su luz trasera durante la noche."
+      ],
+      [
+        "Escuche la alerta",
+        "Una vez que Trako confirma el movimiento, reproduce un sonido o vibra según su configuración."
+      ]
+    ],
+    "places": [
+      "Donde ayuda Trako",
+      "Para colas que se mueven en ráfagas"
+    ],
+    "contexts": [
+      [
+        "Cruces fronterizos",
+        "Esperando llegar a la frontera.",
+        "Camiones esperando en un puesto de control"
+      ],
+      [
+        "Puntos de control aduanero",
+        "Cola antes de la inspección.",
+        "Un camión esperando en su carril"
+      ],
+      [
+        "Almacenes",
+        "Esperando un muelle de carga.",
+        "Un camión en un almacén."
+      ],
+      [
+        "Puertos y terminales",
+        "Esperando en el carril de entrada.",
+        "Un camión por contenedores de envío"
+      ]
+    ],
+    "promo": [
+      "Trako vídeo de promoción",
+      "Haz un vídeo sobre Trako y obtén",
+      "{reward_months} meses de PRO gratis!",
+      "Muestra cómo usas Trako. Una vez que tu video sea revisado y aprobado, recibirás {reward_months} meses de PRO.",
+      "Únete a la promoción"
+    ],
+    "form": [
+      "Entrada de promoción",
+      "Envía el enlace de tu vídeo",
+      "Este sitio prepara un borrador de correo electrónico. Revíselo y presione Enviar en su aplicación de correo electrónico.",
+      "Nombre",
+      "País",
+      "Enlace del vídeo publicado",
+      "Mensaje (opcional)",
+      "El enlace debería abrirse sin iniciar sesión.",
+      "preparar correo electrónico",
+      "Si su aplicación de correo electrónico no se abre, copie la dirección y envíe la entrada manualmente.",
+      "Copiar",
+      "Dirección de correo electrónico copiada.",
+      "Seleccione y copie la dirección manualmente.",
+      "Abra su aplicación de correo electrónico, revise el borrador y presione Enviar.",
+      "Ingrese un enlace público que comience con https:// o http://.",
+      "Complete este campo.",
+      "Trako entrada a la promoción — {reward_months} meses de PRO"
+    ],
+    "download": [
+      "Prueba Trako hoy",
+      "Monte su teléfono, coloque el marco y comience a monitorear la cola.",
+      "Abrir en Google Play"
+    ],
+    "footer": [
+      "Política de privacidad",
+      "Términos de la promoción",
+      "Contacta al desarrollador",
+      "De vuelta a casa"
+    ]
+  },
+  "fr": {
+    "title": "Trako — Alarme de file d'attente de camions",
+    "description": "Trako utilise votre caméra Android pour surveiller une file d'attente de camions et vous alerter lorsqu'il bouge. Découvrez comment cela fonctionne et comment gagner {reward_months} mois de PRO avec une vidéo.",
+    "nav": [
+      "Comment ça marche",
+      "Promotion vidéo",
+      "FAQ"
+    ],
+    "skip": "Passer au contenu",
+    "language": "Langue du site",
+    "hero": [
+      "Ne le manquez pas",
+      "lorsque la file d'attente bouge.",
+      "Trako aide les chauffeurs routiers à garder un œil sur la file d'attente. La caméra de votre téléphone surveille le camion devant vous et déclenche une alerte lorsque la file d'attente commence à bouger.",
+      "Télécharger Trako",
+      "Obtenez {reward_months} mois de PRO",
+      "Camions attendant à un point de contrôle logistique la nuit"
+    ],
+    "how": [
+      "Comment ça marche",
+      "De la caméra à l'alerte",
+      "Montez votre téléphone et laissez le Trako ouvert pendant que votre camion attend.",
+      "Trako écran de surveillance avec un cadre sur le camion devant"
+    ],
+    "features": [
+      [
+        "Surveillez la file d'attente",
+        "Pointez la caméra vers le camion qui vous précède et choisissez le mode Jour ou Nuit."
+      ],
+      [
+        "Définir la zone de détection",
+        "Cadrez un détail clair sur le camion pendant la journée ou sur son feu arrière la nuit."
+      ],
+      [
+        "Écoutez l'alerte",
+        "Une fois que Trako confirme le mouvement, il émet un son ou vibre selon vos paramètres."
+      ]
+    ],
+    "places": [
+      "Où Trako aide",
+      "Pour les files d'attente qui se déplacent en rafale"
+    ],
+    "contexts": [
+      [
+        "Passages frontaliers",
+        "En attendant d'atteindre la frontière.",
+        "Des camions attendent à un poste de contrôle"
+      ],
+      [
+        "Points de contrôle douanier",
+        "Faire la queue avant l'inspection.",
+        "Un camion attend dans sa voie"
+      ],
+      [
+        "Entrepôts",
+        "En attente d'un quai de chargement.",
+        "Un camion dans un entrepôt"
+      ],
+      [
+        "Ports et terminaux",
+        "En attente dans le couloir d'entrée.",
+        "Un camion par conteneurs maritimes"
+      ]
+    ],
+    "promo": [
+      "Trako promotion vidéo",
+      "Créez une vidéo sur Trako et obtenez",
+      "{reward_months} mois de PRO gratuits !",
+      "Montrez comment vous utilisez Trako. Une fois votre vidéo examinée et approuvée, vous recevrez {reward_months} mois de PRO.",
+      "Rejoignez la promotion"
+    ],
+    "form": [
+      "Entrée promotionnelle",
+      "Envoyez votre lien vidéo",
+      "Ce site prépare un brouillon d'e-mail. Vérifiez-le et appuyez sur Envoyer dans votre application de messagerie.",
+      "Nom",
+      "Pays",
+      "Lien vidéo publié",
+      "Message (facultatif)",
+      "Le lien devrait s'ouvrir sans vous connecter.",
+      "Préparer l'e-mail",
+      "Si votre application de messagerie ne s'ouvre pas, copiez l'adresse et envoyez l'entrée manuellement.",
+      "Copier",
+      "Adresse e-mail copiée.",
+      "Sélectionnez et copiez l'adresse manuellement.",
+      "Ouvrez votre application de messagerie, examinez le brouillon et appuyez sur Envoyer.",
+      "Entrez un lien public commençant par https:// ou http://.",
+      "Remplissez ce champ.",
+      "Trako entrée à la promotion — {reward_months} mois de PRO"
+    ],
+    "download": [
+      "Essayez Trako aujourd'hui",
+      "Montez votre téléphone, positionnez le cadre et commencez à surveiller la file d'attente.",
+      "Ouvert dans Google Play"
+    ],
+    "footer": [
+      "Politique de confidentialité",
+      "Conditions de promotion",
+      "Contacter le développeur",
+      "Retour à la maison"
+    ]
+  },
+  "it": {
+    "title": "Trako — Allarme coda camion",
+    "description": "Trako utilizza la fotocamera del tuo Android per osservare la coda di un camion e avvisarti quando si muove. Scopri come funziona e come guadagnare {reward_months} mesi di PRO con un video.",
+    "nav": [
+      "Come funziona",
+      "Promozione video",
+      "Domande frequenti"
+    ],
+    "skip": "Vai al contenuto",
+    "language": "Lingua del sito",
+    "hero": [
+      "Da non perdere",
+      "quando la coda si sposta.",
+      "Trako aiuta i camionisti a tenere d'occhio la coda. La fotocamera del tuo telefono osserva il camion che precede e emette un avviso quando la coda inizia a muoversi.",
+      "Scarica Trako",
+      "Ottieni {reward_months} mesi di PRO",
+      "Camion in attesa ad un posto di controllo logistico di notte"
+    ],
+    "how": [
+      "Come funziona",
+      "Dalla telecamera all'avviso",
+      "Monta il telefono e lascia Trako aperto mentre il tuo camion è in attesa.",
+      "Trako schermo di monitoraggio con cornice sul camion che precede"
+    ],
+    "features": [
+      [
+        "Guarda la coda",
+        "Punta la telecamera verso il camion davanti a te e scegli la modalità Giorno o Notte."
+      ],
+      [
+        "Imposta l'area di rilevamento",
+        "Inquadra un dettaglio chiaro del camion durante il giorno o la sua luce posteriore di notte."
+      ],
+      [
+        "Ascolta l'avviso",
+        "Una volta che Trako conferma il movimento, emette un suono o vibra in base alle tue impostazioni."
+      ]
+    ],
+    "places": [
+      "Dove Trako aiuta",
+      "Per le code che si muovono a raffica"
+    ],
+    "contexts": [
+      [
+        "Attraversamenti di frontiera",
+        "In attesa di raggiungere il confine.",
+        "Camion in attesa al posto di blocco"
+      ],
+      [
+        "Posti di controllo doganali",
+        "In coda prima dell'ispezione.",
+        "Un camion attende nella sua corsia"
+      ],
+      [
+        "Magazzini",
+        "In attesa di una zona di carico.",
+        "Un camion in un magazzino"
+      ],
+      [
+        "Porti e terminal",
+        "In attesa nella corsia d'ingresso.",
+        "Un camion che trasporta container"
+      ]
+    ],
+    "promo": [
+      "Trako promozione video",
+      "Realizza un video su Trako e ottieni",
+      "{reward_months} mesi di PRO gratis!",
+      "Mostra come usi Trako. Una volta esaminato e approvato il tuo video, riceverai {reward_months} mesi di PRO.",
+      "Partecipa alla promozione"
+    ],
+    "form": [
+      "Ingresso in promozione",
+      "Invia il collegamento del tuo video",
+      "Questo sito prepara una bozza di email. Controllalo e premi Invia nella tua app di posta elettronica.",
+      "Nome",
+      "Paese",
+      "Collegamento al video pubblicato",
+      "Messaggio (facoltativo)",
+      "Il collegamento dovrebbe aprirsi senza effettuare l'accesso.",
+      "Preparare l'e-mail",
+      "Se la tua app di posta elettronica non si apre, copia l'indirizzo e invia la voce manualmente.",
+      "Copia",
+      "Indirizzo email copiato.",
+      "Seleziona e copia l'indirizzo manualmente.",
+      "Apri la tua app di posta elettronica, rivedi la bozza e premi Invia.",
+      "Inserisci un collegamento pubblico che inizia con https:// o http://.",
+      "Compila questo campo.",
+      "Trako ingresso in promozione — {reward_months} mesi di PRO"
+    ],
+    "download": [
+      "Prova Trako oggi",
+      "Monta il telefono, posiziona la cornice e inizia a monitorare la coda.",
+      "Aperto tra Google Play"
+    ],
+    "footer": [
+      "Informativa sulla privacy",
+      "Termini della promozione",
+      "Contatta lo sviluppatore",
+      "Ritorno a casa"
+    ]
+  },
+  "nl": {
+    "title": "Trako — Alarm wachtrij voor vrachtwagens",
+    "description": "Trako gebruikt je Android-camera om een wachtrij voor vrachtwagens te bekijken en je te waarschuwen wanneer deze beweegt. Ontdek hoe het werkt en hoe u {reward_months} maanden PRO kunt verdienen met een video.",
+    "nav": [
+      "Hoe het werkt",
+      "Videopromotie",
+      "Veelgestelde vragen"
+    ],
+    "skip": "Ga naar de inhoud",
+    "language": "Sitetaal",
+    "hero": [
+      "Mis het niet",
+      "als de wachtrij beweegt.",
+      "Trako helpt vrachtwagenchauffeurs de wachtrij in de gaten te houden. De camera van uw telefoon houdt de vrachtwagen voor u in de gaten en geeft een waarschuwingssignaal wanneer de wachtrij in beweging komt.",
+      "Downloaden Trako",
+      "Ontvang {reward_months} maanden PRO",
+      "Vrachtwagens wachten 's nachts bij een logistiek controlepunt"
+    ],
+    "how": [
+      "Hoe het werkt",
+      "Van camera tot waarschuwing",
+      "Monteer uw telefoon en laat Trako open terwijl uw vrachtwagen wacht.",
+      "Trako monitoringscherm met een frame op de vrachtwagen verderop"
+    ],
+    "features": [
+      [
+        "Let op de wachtrij",
+        "Richt de camera op de vrachtwagen voor je en kies de dag- of nachtmodus."
+      ],
+      [
+        "Stel het detectiegebied in",
+        "Kader overdag een duidelijk detail op de truck en 's nachts op het achterlicht."
+      ],
+      [
+        "Hoor de waarschuwing",
+        "Zodra Trako de beweging bevestigt, speelt het een geluid af of trilt het volgens uw instellingen."
+      ]
+    ],
+    "places": [
+      "Waar Trako helpt",
+      "Voor wachtrijen die in bursts bewegen"
+    ],
+    "contexts": [
+      [
+        "Grensovergangen",
+        "Wachten om de grens te bereiken.",
+        "Vrachtwagens wachten bij een controlepunt"
+      ],
+      [
+        "Douanecontrolepunten",
+        "In de rij staan voor inspectie.",
+        "Een vrachtwagen die op zijn rijstrook wacht"
+      ],
+      [
+        "Magazijnen",
+        "Wachten op een laadperron.",
+        "Een vrachtwagen bij een magazijn"
+      ],
+      [
+        "Havens en terminals",
+        "Wachten op de inrit.",
+        "Een vrachtwagen die containers verzendt"
+      ]
+    ],
+    "promo": [
+      "Trako videopromotie",
+      "Maak een video over Trako en ontvang",
+      "{reward_months} maanden PRO gratis!",
+      "Laat zien hoe je Trako gebruikt. Zodra je video is beoordeeld en goedgekeurd, ontvang je {reward_months} maanden PRO.",
+      "Doe mee aan de promotie"
+    ],
+    "form": [
+      "Promotie-inzending",
+      "Stuur uw videolink",
+      "Deze site bereidt een e-mailconcept voor. Controleer het en druk op Verzenden in uw e-mailapp.",
+      "Naam",
+      "Land",
+      "Gepubliceerde videolink",
+      "Bericht (optioneel)",
+      "De link zou moeten openen zonder in te loggen.",
+      "E-mail voorbereiden",
+      "Als uw e-mailapp niet wordt geopend, kopieert u het adres en verzendt u de vermelding handmatig.",
+      "Kopieer",
+      "E-mailadres gekopieerd.",
+      "Selecteer en kopieer het adres handmatig.",
+      "Open uw e-mailapp, bekijk het concept en druk op Verzenden.",
+      "Voer een openbare link in die begint met https:// of http://.",
+      "Vul dit veld in.",
+      "Trako promotie-inzending — {reward_months} maanden PRO"
+    ],
+    "download": [
+      "Probeer vandaag nog Trako",
+      "Monteer uw telefoon, positioneer het frame en volg de wachtrij.",
+      "Open over Google Play"
+    ],
+    "footer": [
+      "Privacybeleid",
+      "Promotievoorwaarden",
+      "Neem contact op met de ontwikkelaar",
+      "Terug naar huis"
+    ]
+  },
+  "kk": {
+    "title": "Trako — Жүк көлігінің кезек дабылы",
+    "description": "Trako жүк көлігі кезегін көру және ол қозғалғанда сізге ескерту үшін Android камераңызды пайдаланады. Оның қалай жұмыс істейтінін және бейне арқылы {reward_months} ай PRO-ны қалай табуға болатынын қараңыз.",
+    "nav": [
+      "Бұл қалай жұмыс істейді",
+      "Бейнені насихаттау",
+      "Жиі қойылатын сұрақтар"
+    ],
+    "skip": "Мазмұнға өту",
+    "language": "Сайт тілі",
+    "hero": [
+      "Оны жіберіп алмаңыз",
+      "кезек жылжыған кезде.",
+      "Trako жүк көлігі жүргізушілеріне кезекті бақылауға көмектеседі. Телефоныңыздың камерасы келе жатқан жүк көлігін бақылайды және кезек қозғала бастағанда ескерту береді.",
+      "Жүктеп алу Trako",
+      "{reward_months} айлық PRO алыңыз",
+      "Жүк көліктері түнде логистикалық бақылау бекетінде күтіп тұр"
+    ],
+    "how": [
+      "Бұл қалай жұмыс істейді",
+      "Камерадан ескертуге дейін",
+      "Телефонды орнатып, жүк көлігі күтіп тұрғанда Trako ашық қалдырыңыз.",
+      "Trako Алдағы жүк көлігінде жақтауы бар бақылау экраны"
+    ],
+    "features": [
+      [
+        "Кезекті бақылаңыз",
+        "Камераны алдыңғы жүк көлігіне бағыттап, Күндізгі немесе Түнгі режимді таңдаңыз."
+      ],
+      [
+        "Анықтау аймағын орнатыңыз",
+        "Күндіз жүк көлігіне немесе түнде оның артқы жарығына нақты бөлшектерді жақтау."
+      ],
+      [
+        "Ескертуді тыңдаңыз",
+        "Trako қозғалысты растағаннан кейін ол сіздің параметрлеріңізге сәйкес дыбыс шығарады немесе дірілдейді."
+      ]
+    ],
+    "places": [
+      "Trako қайда көмектеседі",
+      "Жаппай қозғалатын кезектер үшін"
+    ],
+    "contexts": [
+      [
+        "Шекара өткелдері",
+        "Шекараға жетуді күтуде.",
+        "Жүк көліктері бақылау бекетінде күтіп тұр"
+      ],
+      [
+        "Кедендік бақылау бекеттері",
+        "Тексеру алдында кезекке тұру.",
+        "Өз жолағында жүк көлігі күтіп тұр"
+      ],
+      [
+        "Қоймалар",
+        "Жүк тиеу орнын күтуде.",
+        "Қоймада жүк көлігі"
+      ],
+      [
+        "Порттар мен терминалдар",
+        "Кіру жолағында күту.",
+        "Контейнерлерді жөнелтетін жүк көлігі"
+      ]
+    ],
+    "promo": [
+      "Trako бейне жарнамасы",
+      "Trako туралы бейне түсіріп, алыңыз",
+      "{reward_months} ай PRO тегін!",
+      "Trako пайдалану жолын көрсетіңіз. Бейнеңіз қаралып, мақұлданғаннан кейін сіз {reward_months} айлық PRO аласыз.",
+      "Акцияға қосылыңыз"
+    ],
+    "form": [
+      "Науқанға кіру",
+      "Бейне сілтемесін жіберіңіз",
+      "Бұл сайт электрондық пошта жобасын дайындайды. Оны қарап шығыңыз және электрондық пошта қолданбасында Жіберу түймесін басыңыз.",
+      "Аты",
+      "Ел",
+      "Жарияланған бейне сілтемесі",
+      "Хабарлама (міндетті емес)",
+      "Сілтеме жүйеге кірмей ашылуы керек.",
+      "Электрондық поштаны дайындаңыз",
+      "Электрондық пошта қолданбаңыз ашылмаса, мекенжайды көшіріп, жазбаны қолмен жіберіңіз.",
+      "Көшіру",
+      "Электрондық пошта мекенжайы көшірілді.",
+      "Мекенжайды таңдап, қолмен көшіріңіз.",
+      "Электрондық пошта қолданбасын ашыңыз, жобаны қарап шығыңыз және Жіберу түймесін басыңыз.",
+      "https:// немесе http:// деп басталатын жалпыға ортақ сілтемені енгізіңіз.",
+      "Осы өрісті толтырыңыз.",
+      "Trako науқанға кіру — {reward_months} ай PRO"
+    ],
+    "download": [
+      "Бүгін Trako қолданып көріңіз",
+      "Телефонды орнатыңыз, жақтауды орналастырыңыз және кезекті бақылауды бастаңыз.",
+      "Google Play ішінде ашу"
+    ],
+    "footer": [
+      "Құпиялық саясаты",
+      "Науқан шарттары",
+      "Әзірлеушіге хабарласыңыз",
+      "Үйге оралу"
+    ]
+  },
+  "be": {
+    "title": "Trako — сігналізацыя аб чарзе грузавікоў",
+    "description": "Trako выкарыстоўвае вашу камеру Android, каб назіраць за чаргой грузавікоў і папярэджваць вас, калі яны рухаюцца. Паглядзіце, як гэта працуе і як зарабіць {reward_months} месяцы PRO з відэа.",
+    "nav": [
+      "Як гэта працуе",
+      "Прасоўванне відэа",
+      "FAQ"
+    ],
+    "skip": "Перайсці да зместу",
+    "language": "Мова сайта",
+    "hero": [
+      "Не прапусціце гэта",
+      "калі чарга рухаецца.",
+      "Trako дапамагае вадзіцелям грузавікоў сачыць за чаргой. Камера вашага тэлефона назірае за грузавіком наперадзе і падае гукавы сігнал, калі чарга пачынае рухацца.",
+      "Спампаваць Trako",
+      "Атрымайце {reward_months} месяц PRO",
+      "Ноччу грузавікі чакаюць ля пункта пропуску"
+    ],
+    "how": [
+      "Як гэта працуе",
+      "Ад камеры да абвесткі",
+      "Устанавіце тэлефон і пакіньце Trako адкрытым, пакуль ваш грузавік чакае.",
+      "Trako экран маніторынгу з рамкай на грузавіку наперадзе"
+    ],
+    "features": [
+      [
+        "Сачыце за чаргой",
+        "Навядзіце камеру на грузавік наперадзе і выберыце рэжым «Дзённы» або «Начны»."
+      ],
+      [
+        "Усталюйце вобласць выяўлення",
+        "Стварыце выразную дэталь на грузавіку днём або яго заднім ліхтары ўначы."
+      ],
+      [
+        "Пачуйце абвестку",
+        "Як толькі Trako пацвярджае рух, ён прайграе гук або завібруе ў адпаведнасці з вашымі наладамі."
+      ]
+    ],
+    "places": [
+      "Дзе Trako дапамагае",
+      "За чэргі, якія рухаюцца рывкамі"
+    ],
+    "contexts": [
+      [
+        "Памежныя пераходы",
+        "У чаканні да мяжы.",
+        "Грузавікі чакаюць на КПП"
+      ],
+      [
+        "Пункты мытнага кантролю",
+        "Чарга перад аглядам.",
+        "На сваёй паласе чакае грузавік"
+      ],
+      [
+        "Склады",
+        "Чаканне пагрузачнай пляцоўкі.",
+        "Грузавік на складзе"
+      ],
+      [
+        "Парты і тэрміналы",
+        "Чаканне на ўездзе.",
+        "Грузавік па перавозцы кантэйнераў"
+      ]
+    ],
+    "promo": [
+      "Trako прасоўванне відэа",
+      "Зрабіце відэа пра Trako і атрымайце",
+      "{reward_months} месяц PRO бясплатна!",
+      "Пакажыце, як вы карыстаецеся Trako. Пасля разгляду і зацвярджэння вашага відэа вы атрымаеце {reward_months} месяцы PRO.",
+      "Далучайцеся да акцыі"
+    ],
+    "form": [
+      "Уваход у акцыю",
+      "Адпраўце спасылку на сваё відэа",
+      "Гэты сайт рыхтуе чарнавік электроннай пошты. Праглядзіце яго і націсніце \"Адправіць\" у праграме электроннай пошты.",
+      "Імя",
+      "Краіна",
+      "Апублікавана спасылка на відэа",
+      "Паведамленне (неабавязкова)",
+      "Спасылка павінна адкрыцца без уваходу.",
+      "Падрыхтуйце электронную пошту",
+      "Калі ваша праграма электроннай пошты не адкрываецца, скапіруйце адрас і адпраўце запіс уручную.",
+      "Копія",
+      "Адрас электроннай пошты скапіраваны.",
+      "Выберыце і скапіруйце адрас уручную.",
+      "Адкрыйце паштовую праграму, праглядзіце чарнавік і націсніце Адправіць.",
+      "Увядзіце агульнадаступную спасылку, якая пачынаецца з https:// або http://.",
+      "Запоўніце гэта поле.",
+      "Trako уступленне ў акцыю — {reward_months} месяцы PRO"
+    ],
+    "download": [
+      "Паспрабуйце Trako сёння",
+      "Устанавіце тэлефон, размесціце рамку і пачніце сачыць за чаргой.",
+      "Адкрыць у Google Play"
+    ],
+    "footer": [
+      "Палітыка прыватнасці",
+      "Умовы акцыі",
+      "Звяжыцеся з распрацоўшчыкам",
+      "Назад дадому"
+    ]
+  },
+  "lv": {
+    "title": "Trako — kravas automašīnu rindas trauksme",
+    "description": "Trako izmanto jūsu Android kameru, lai skatītu kravas automašīnu rindu un brīdinātu jūs, kad tā pārvietojas. Skatiet, kā tas darbojas un kā nopelnīt {reward_months} mēnešus PRO, izmantojot video.",
+    "nav": [
+      "Kā tas darbojas",
+      "Video reklāma",
+      "FAQ"
+    ],
+    "skip": "Pāriet uz saturu",
+    "language": "Vietnes valoda",
+    "hero": [
+      "Nepalaidiet to garām",
+      "kad rinda pārvietojas.",
+      "Trako palīdz kravas automašīnu vadītājiem sekot līdzi rindai. Jūsu tālruņa kamera vēro priekšā braucošo kravas automašīnu un atskan brīdinājuma signālu, kad rinda sāk kustēties.",
+      "Lejupielādēt Trako",
+      "Iegūstiet {reward_months} mēnešus PRO",
+      "Kravas automašīnas naktī gaida loģistikas kontrolpunktā"
+    ],
+    "how": [
+      "Kā tas darbojas",
+      "No kameras līdz brīdinājumam",
+      "Uzlieciet tālruni un atstājiet Trako atvērtu, kamēr jūsu kravas automašīna gaida.",
+      "Trako uzraudzības ekrāns ar rāmi uz priekšā esošās kravas automašīnas"
+    ],
+    "features": [
+      [
+        "Vērojiet rindu",
+        "Pavērsiet kameru pret priekšā braucošo kravas automašīnu un izvēlieties dienas vai nakts režīmu."
+      ],
+      [
+        "Iestatiet noteikšanas zonu",
+        "Ierāmējiet skaidru detaļu uz kravas automašīnas dienas laikā vai tās aizmugurējās gaismas naktī."
+      ],
+      [
+        "Klausieties brīdinājumu",
+        "Kad Trako apstiprina kustību, tas atskaņo skaņu vai vibrē atbilstoši jūsu iestatījumiem."
+      ]
+    ],
+    "places": [
+      "Kur Trako palīdz",
+      "Rindām, kas pārvietojas sērijveidā"
+    ],
+    "contexts": [
+      [
+        "Robežšķērsošanas vietas",
+        "Gaida robežu sasniegšanu.",
+        "Kravas automašīnas gaida kontrolpunktā"
+      ],
+      [
+        "Muitas kontrolpunkti",
+        "Rindā pirms apskates.",
+        "Kravas automašīna gaida savā joslā"
+      ],
+      [
+        "Noliktavas",
+        "Gaida iekraušanas platformu.",
+        "Kravas automašīna noliktavā"
+      ],
+      [
+        "Ostas un termināļi",
+        "Gaida iebraukšanas joslā.",
+        "Kravas automašīna, pārvadājot konteinerus"
+      ]
+    ],
+    "promo": [
+      "Trako video reklāma",
+      "Izveidojiet videoklipu par Trako un iegūstiet",
+      "{reward_months} mēneši PRO bez maksas!",
+      "Parādiet, kā izmantojat Trako. Kad jūsu videoklips būs pārskatīts un apstiprināts, jūs saņemsiet {reward_months} mēnešus PRO.",
+      "Pievienojieties akcijai"
+    ],
+    "form": [
+      "Ieeja akcijā",
+      "Nosūtiet savu video saiti",
+      "Šī vietne sagatavo e-pasta melnrakstu. Pārskatiet to un savā e-pasta lietotnē nospiediet Sūtīt.",
+      "Vārds",
+      "Valsts",
+      "Publicēta video saite",
+      "Ziņojums (pēc izvēles)",
+      "Saitei ir jāatveras bez pierakstīšanās.",
+      "Sagatavojiet e-pastu",
+      "Ja jūsu e-pasta lietotne netiek atvērta, kopējiet adresi un nosūtiet ierakstu manuāli.",
+      "Kopēt",
+      "E-pasta adrese nokopēta.",
+      "Izvēlieties un kopējiet adresi manuāli.",
+      "Atveriet savu e-pasta lietotni, pārskatiet melnrakstu un nospiediet Sūtīt.",
+      "Ievadiet publisku saiti, kas sākas ar https:// vai http://.",
+      "Aizpildiet šo lauku.",
+      "Trako akcija — {reward_months} mēneši PRO"
+    ],
+    "download": [
+      "Izmēģiniet Trako šodien",
+      "Uzstādiet tālruni, novietojiet rāmi un sāciet uzraudzīt rindu.",
+      "Atvērt Google Play"
+    ],
+    "footer": [
+      "Privātuma politika",
+      "Veicināšanas noteikumi",
+      "Sazinieties ar izstrādātāju",
+      "Atpakaļ uz mājām"
     ]
   }
 }

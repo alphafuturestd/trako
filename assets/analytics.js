@@ -109,7 +109,7 @@ function setup() {
     consent = value;
     try { localStorage.setItem(key, value); } catch { /* Choice still applies on this page. */ }
     panel.hidden = true;
-    settings.focus();
+    settings.focus({ preventScroll: true });
     if (value === "accepted") {
       enable();
       trackVisible();

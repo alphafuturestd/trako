@@ -37,6 +37,9 @@
 <meta property="og:image" content="https://alphafuturestd.github.io/trako/assets/hero.webp">
 <link rel="icon" href="../assets/icon.webp" type="image/webp">
 <link rel="stylesheet" href="../assets/site.css">
+<meta name="referrer" content="strict-origin">
+<meta name="trako-ga4" content="G-08P9CYMT66">
+<script type="module" src="../assets/analytics.js"></script>
 <script defer src="../assets/site.js"></script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
@@ -63,7 +66,7 @@
 <div class="promotion-card"><div><p class="campaign-badge">PROMOTION IS LIVE</p>
 <h2>Make a video about Trako and get <span class="reward">3 months of PRO for free!</span></h2>
 <p class="intro">Show how Trako works, publish your video, and receive 3 months of PRO after verification.</p><ul class="promo-steps"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg>30–90 seconds</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg>At least 500 genuine views</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg>One reward per participant</li></ul>
-<p class="campaign-status">Make an original video that shows Trako or explains how it works. Get 500 genuine views on one public video. Purchased or artificial views and combined totals do not count. Keep the video public during review. A Google Play rating or review is not required.</p>
+<p class="campaign-status" id="campaign-rules">Make an original video that shows Trako or explains how it works. Get 500 genuine views on one public video. Purchased or artificial views and combined totals do not count. A Google Play rating or review is not required.</p>
 <p class="campaign-status">Tell viewers that you may receive PRO for the video and use the disclosure required by the platform.</p>
 <div class="actions"><a class="button primary" href="#entry"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#gift"></use></svg>Join the promotion</a><a class="button secondary" href="terms.html">Full promotion terms</a></div></div>
 <div class="promo-art" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#gift"></use></svg></div></div>
@@ -75,7 +78,7 @@
 <div class="steps"><p class="eyebrow">How to enter</p><h2>Four steps</h2><ol><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg><h3>Record a video</h3><p>Show how Trako works.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg><h3>Publish your video</h3><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#target"></use></svg><h3>Get 500 views</h3><p>On one public video.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg><h3>Send the link</h3><p>Complete the form and send the email.</p></div></li></ol></div>
 <div class="form-card">
 <p class="eyebrow">Promotion entry</p><h2>Send your video link</h2><p class="intro">Your email application will open. Review the application and press Send.</p>
-<form id="entry-form" action="mailto:alphafuture.studio@gmail.com" method="post" enctype="text/plain" data-email="alphafuture.studio@gmail.com" data-subject="Trako promotion entry — 3 months of PRO" data-draft="Open your email app, review the draft and press Send." data-copied="Email address copied." data-copy-failed="Select and copy the address manually." data-hosts="{&quot;tiktok&quot;: [&quot;tiktok.com&quot;], &quot;youtube&quot;: [&quot;youtube.com&quot;, &quot;youtu.be&quot;], &quot;instagram&quot;: [&quot;instagram.com&quot;], &quot;facebook&quot;: [&quot;facebook.com&quot;, &quot;fb.watch&quot;, &quot;fb.com&quot;]}">
+<form id="entry-form" action="./" method="post" data-email="alphafuture.studio@gmail.com" data-subject="Trako promotion entry — 3 months of PRO" data-draft="Open your email app, review the draft and press Send." data-copied="Email address copied." data-copy-failed="Select and copy the address manually." data-hosts="{&quot;tiktok&quot;: [&quot;tiktok.com&quot;], &quot;youtube&quot;: [&quot;youtube.com&quot;, &quot;youtu.be&quot;], &quot;instagram&quot;: [&quot;instagram.com&quot;], &quot;facebook&quot;: [&quot;facebook.com&quot;, &quot;fb.watch&quot;, &quot;fb.com&quot;]}">
 <div class="fields campaign-fields"><div class="field"><label for="platform">Platform</label><select id="platform" name="platform" required aria-describedby="platform-error" data-error="Choose a supported platform."><option value="">Choose a platform</option><option value="tiktok">TikTok</option><option value="youtube">YouTube Shorts</option><option value="instagram">Instagram Reels</option><option value="facebook">Facebook Reels</option></select><small class="field-error" id="platform-error"></small></div><div class="field"><label for="video">Published video link</label><input id="video" name="video" type="url" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="900" required aria-describedby="video-hint video-error" data-error="Enter a public link from the selected platform."><small id="video-hint">The link should open without signing in.</small><small class="field-error" id="video-error"></small></div><div class="field"><label for="name">Name (optional)</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100"></div></div>
 <button class="button primary" type="submit" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg>Prepare email</button>
 <p id="form-status" class="form-status" role="status"></p>
@@ -86,7 +89,7 @@
 <p id="copy-status" class="form-status" role="status"></p>
 </div>
 </section>
-<section class="section container faq" id="faq"><h2>Promotion FAQ</h2><div><details><summary>What should my video show?</summary><p>Make your own 30–90 second video. Show Trako or explain how it works.</p></details><details><summary>Where can I publish?</summary><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></details><details><summary>How many views do I need?</summary><p>At least 500 genuine views on one video. Purchased or artificial views do not count. You cannot combine views from different platforms.</p></details><details><summary>How long must the video stay public?</summary><p>Keep it publicly accessible until review is complete.</p></details><details><summary>How do I get PRO?</summary><p>We will review your video manually and notify you by email. After approval, we will manually grant 3 months of PRO. One reward per participant.</p></details><details><summary>Do I need to review Trako on Google Play?</summary><p>No. A Google Play rating or review is not required.</p></details></div></section>
+<section class="section container faq" id="faq"><h2>Promotion FAQ</h2><div><details data-analytics-id="video_requirements"><summary>What should my video show?</summary><p>Make your own 30–90 second video. Show Trako or explain how it works.</p></details><details data-analytics-id="platforms"><summary>Where can I publish?</summary><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></details><details data-analytics-id="views"><summary>How many views do I need?</summary><p>At least 500 genuine views on one video. Purchased or artificial views do not count. You cannot combine views from different platforms.</p></details><details data-analytics-id="video_removal"><summary>Can I delete the video after posting it?</summary><p>We recommend keeping the video up and publicly accessible while we review your submission. That helps us confirm you met the promotion requirements and activate your 3 months of PRO.</p></details><details data-analytics-id="reward"><summary>How do I get PRO?</summary><p>We will review your video manually and notify you by email. After approval, we will manually grant 3 months of PRO. One reward per participant.</p></details><details data-analytics-id="play_review"><summary>Do I need to review Trako on Google Play?</summary><p>No. A Google Play rating or review is not required.</p></details></div></section>
 <section class="section container download" id="download"><div>
 <img src="../assets/icon.webp" width="64" height="64" alt="" loading="lazy">
 <div><h2>Try Trako today</h2><p>Mount your phone, position the frame and start monitoring the queue.</p></div>
@@ -99,4 +102,12 @@
 <a href="privacy.html">Privacy Policy</a>
 <a href="terms.html">Promotion Terms</a>
 <a href="mailto:alphafuture.studio@gmail.com">Contact the developer</a>
-</nav><a class="email" href="mailto:alphafuture.studio@gmail.com">alphafuture.studio@gmail.com</a></div></footer></body></html>
+</nav><a class="email" href="mailto:alphafuture.studio@gmail.com">alphafuture.studio@gmail.com</a>
+<button id="analytics-settings" type="button" class="button secondary" hidden>Analytics settings</button>
+</div></footer>
+<aside id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+<h2 id="analytics-consent-title">Analytics settings</h2><p>With your permission, Google Analytics uses cookies to measure visits and interactions. You can change your choice at the bottom of the page.</p>
+<div class="actions">
+<button type="button" class="button secondary" data-analytics-decline>Decline</button>
+<button type="button" class="button secondary" data-analytics-accept>Allow analytics</button>
+</div></aside></body></html>

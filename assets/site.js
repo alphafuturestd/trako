@@ -65,6 +65,9 @@ if (typeof document !== "undefined") {
       });
       fields.forEach(input => showError(input, invalid.includes(input)));
       if (invalid.length) {
+        for (const input of invalid) {
+          form.dispatchEvent(new CustomEvent("trako:validation-error", { detail: input.id }));
+        }
         status.textContent = "";
         invalid[0].focus();
         return;
@@ -75,6 +78,7 @@ if (typeof document !== "undefined") {
           input.id === "video" ? video : input.value.trim(),
       ]);
       status.textContent = form.dataset.draft;
+      form.dispatchEvent(new Event("trako:email-attempt"));
       location.href = emailDraft(form.dataset.email, form.dataset.subject, values);
     });
 

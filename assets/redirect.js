@@ -1,3 +1,5 @@
+import { campaignParams } from "./attribution.js";
+
 (() => {
   const entries = new Map(
     Array.from(document.querySelectorAll("[data-entry-language]"), link => [
@@ -11,7 +13,7 @@
     const code = tag.toLowerCase();
     const destination = entries.get(code) || entries.get(code.split("-")[0]);
     if (!destination) continue;
-    destination.search = location.search;
+    destination.search = campaignParams(new URL(location.href)).toString();
     destination.hash = location.hash;
     location.replace(destination.href);
     return;

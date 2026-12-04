@@ -1,0 +1,122 @@
+{
+  "uk": [
+    "Налаштування аналітики",
+    "За вашою згодою Google Analytics використовує файли cookie, щоб вимірювати відвідування й дії на сайті. Змінити вибір можна внизу сторінки.",
+    "Дозволити аналітику",
+    "Відхилити"
+  ],
+  "en": [
+    "Analytics settings",
+    "With your permission, Google Analytics uses cookies to measure visits and interactions. You can change your choice at the bottom of the page.",
+    "Allow analytics",
+    "Decline"
+  ],
+  "pl": [
+    "Ustawienia analityki",
+    "Za Twoją zgodą Google Analytics używa plików cookie do pomiaru wizyt i interakcji. Możesz zmienić wybór na dole strony.",
+    "Zezwól na analitykę",
+    "Odrzuć"
+  ],
+  "de": [
+    "Analyse-Einstellungen",
+    "Mit deiner Zustimmung nutzt Google Analytics Cookies, um Besuche und Interaktionen zu messen. Du kannst deine Auswahl unten auf der Seite ändern.",
+    "Analyse erlauben",
+    "Ablehnen"
+  ],
+  "ro": [
+    "Setări de analiză",
+    "Cu acordul tău, Google Analytics folosește cookie-uri pentru a măsura vizitele și interacțiunile. Îți poți schimba alegerea în partea de jos a paginii.",
+    "Permite analiza",
+    "Refuză"
+  ],
+  "ro-MD": [
+    "Setări de analiză",
+    "Cu acordul tău, Google Analytics utilizează cookie-uri pentru a măsura vizitele și interacțiunile pe site. Poți modifica alegerea în partea de jos a paginii.",
+    "Permite analiza",
+    "Refuză"
+  ],
+  "tr": [
+    "Analiz ayarları",
+    "İzninizle Google Analytics, ziyaretleri ve etkileşimleri ölçmek için çerez kullanır. Seçiminizi sayfanın altından değiştirebilirsiniz.",
+    "Analize izin ver",
+    "Reddet"
+  ],
+  "bg": [
+    "Настройки за анализ",
+    "С ваше съгласие Google Analytics използва бисквитки за измерване на посещенията и взаимодействията. Можете да промените избора си в долната част на страницата.",
+    "Разрешавам анализа",
+    "Отказвам"
+  ],
+  "cs": [
+    "Nastavení analytiky",
+    "S vaším souhlasem používá Google Analytics cookies k měření návštěv a interakcí. Svou volbu můžete změnit v dolní části stránky.",
+    "Povolit analytiku",
+    "Odmítnout"
+  ],
+  "sk": [
+    "Nastavenia analytiky",
+    "S vaším súhlasom používa Google Analytics súbory cookie na meranie návštev a interakcií. Svoj výber môžete zmeniť v dolnej časti stránky.",
+    "Povoliť analytiku",
+    "Odmietnuť"
+  ],
+  "hu": [
+    "Analitikai beállítások",
+    "Az engedélyeddel a Google Analytics sütiket használ a látogatások és interakciók mérésére. A választásodat az oldal alján módosíthatod.",
+    "Analitika engedélyezése",
+    "Elutasítás"
+  ],
+  "lt": [
+    "Analitikos nustatymai",
+    "Jums sutikus „Google Analytics“ naudoja slapukus apsilankymams ir sąveikai matuoti. Pasirinkimą galite pakeisti puslapio apačioje.",
+    "Leisti analitiką",
+    "Atmesti"
+  ],
+  "ru": [
+    "Настройки аналитики",
+    "С вашего согласия Google Analytics использует файлы cookie для измерения посещений и действий на сайте. Изменить выбор можно внизу страницы.",
+    "Разрешить аналитику",
+    "Отклонить"
+  ],
+  "es": [
+    "Ajustes de analítica",
+    "Con tu permiso, Google Analytics usa cookies para medir visitas e interacciones. Puedes cambiar tu elección al pie de la página.",
+    "Permitir analítica",
+    "Rechazar"
+  ],
+  "fr": [
+    "Paramètres de mesure d’audience",
+    "Avec votre accord, Google Analytics utilise des cookies pour mesurer les visites et les interactions. Vous pouvez modifier votre choix en bas de la page.",
+    "Autoriser la mesure",
+    "Refuser"
+  ],
+  "it": [
+    "Impostazioni di analisi",
+    "Con il tuo consenso, Google Analytics usa i cookie per misurare visite e interazioni. Puoi cambiare la tua scelta in fondo alla pagina.",
+    "Consenti l’analisi",
+    "Rifiuta"
+  ],
+  "nl": [
+    "Analyse-instellingen",
+    "Met je toestemming gebruikt Google Analytics cookies om bezoeken en interacties te meten. Je kunt je keuze onderaan de pagina wijzigen.",
+    "Analyse toestaan",
+    "Weigeren"
+  ],
+  "kk": [
+    "Талдау параметрлері",
+    "Рұқсатыңызбен Google Analytics сайтқа кіруді және ондағы әрекеттерді өлшеу үшін cookie файлдарын қолданады. Таңдауыңызды беттің төменгі жағында өзгерте аласыз.",
+    "Талдауға рұқсат беру",
+    "Бас тарту"
+  ],
+  "be": [
+    "Налады аналітыкі",
+    "З вашай згоды Google Analytics выкарыстоўвае файлы cookie для вымярэння наведванняў і дзеянняў на сайце. Змяніць выбар можна ўнізе старонкі.",
+    "Дазволіць аналітыку",
+    "Адхіліць"
+  ],
+  "lv": [
+    "Analītikas iestatījumi",
+    "Ar jūsu piekrišanu Google Analytics izmanto sīkdatnes, lai mērītu apmeklējumus un mijiedarbību. Savu izvēli varat mainīt lapas apakšā.",
+    "Atļaut analītiku",
+    "Noraidīt"
+  ]
+}

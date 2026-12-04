@@ -37,6 +37,9 @@
 <meta property="og:image" content="https://alphafuturestd.github.io/trako/assets/hero.webp">
 <link rel="icon" href="../assets/icon.webp" type="image/webp">
 <link rel="stylesheet" href="../assets/site.css">
+<meta name="referrer" content="strict-origin">
+<meta name="trako-ga4" content="G-08P9CYMT66">
+<script type="module" src="../assets/analytics.js"></script>
 <script defer src="../assets/site.js"></script>
 </head>
 <body><a class="skip" href="#main">Přejít na obsah</a>
@@ -63,7 +66,7 @@
 <div class="promotion-card"><div><p class="campaign-badge">AKCE PROBÍHÁ</p>
 <h2>Natočte video o Trako a získejte <span class="reward">3 měsíců PRO zdarma!</span></h2>
 <p class="intro">Ukažte, jak Trako funguje, publikujte své video a získejte 3 měsíce PRO po ověření.</p><ul class="promo-steps"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg>30–90 sekund</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg>Alespoň 500 skutečných zhlédnutí</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg>Jedna odměna na účastníka</li></ul>
-<p class="campaign-status">Vytvořte originální video, které ukazuje Trako nebo vysvětluje, jak to funguje. Získejte 500 skutečných zhlédnutí na jednom veřejném videu. Zakoupená nebo umělá zobrazení a kombinované součty se nepočítají. Během kontroly nechte video veřejné. Hodnocení nebo recenze Google Play nejsou vyžadovány.</p>
+<p class="campaign-status" id="campaign-rules">Vytvořte originální video, které ukazuje Trako nebo vysvětluje, jak to funguje. Získejte 500 skutečných zhlédnutí na jednom veřejném videu. Zakoupená nebo umělá zobrazení a kombinované součty se nepočítají. Hodnocení nebo recenze Google Play nejsou vyžadovány.</p>
 <p class="campaign-status">Řekněte divákům, že můžete za video získat PRO a použít zveřejnění požadované platformou.</p>
 <div class="actions"><a class="button primary" href="#entry"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#gift"></use></svg>Připojte se k propagaci</a><a class="button secondary" href="terms.html">Úplné podmínky propagace</a></div></div>
 <div class="promo-art" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#gift"></use></svg></div></div>
@@ -75,7 +78,7 @@
 <div class="steps"><p class="eyebrow">Jak vstoupit</p><h2>Čtyři kroky</h2><ol><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg><h3>Nahrajte video</h3><p>Ukažte, jak funguje Trako.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg><h3>Zveřejněte své video</h3><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#target"></use></svg><h3>Získejte 500 zobrazení</h3><p>Na jednom veřejném videu.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg><h3>Pošlete odkaz</h3><p>Vyplňte formulář a odešlete e-mail.</p></div></li></ol></div>
 <div class="form-card">
 <p class="eyebrow">Vstup do propagace</p><h2>Pošlete odkaz na své video</h2><p class="intro">Otevře se vaše e-mailová aplikace. Zkontrolujte aplikaci a stiskněte Odeslat.</p>
-<form id="entry-form" action="mailto:alphafuture.studio@gmail.com" method="post" enctype="text/plain" data-email="alphafuture.studio@gmail.com" data-subject="Trako propagační vstup — 3 měsíců PRO" data-draft="Otevřete e-mailovou aplikaci, zkontrolujte koncept a stiskněte Odeslat." data-copied="E-mailová adresa zkopírována." data-copy-failed="Vyberte a zkopírujte adresu ručně." data-hosts="{&quot;tiktok&quot;: [&quot;tiktok.com&quot;], &quot;youtube&quot;: [&quot;youtube.com&quot;, &quot;youtu.be&quot;], &quot;instagram&quot;: [&quot;instagram.com&quot;], &quot;facebook&quot;: [&quot;facebook.com&quot;, &quot;fb.watch&quot;, &quot;fb.com&quot;]}">
+<form id="entry-form" action="./" method="post" data-email="alphafuture.studio@gmail.com" data-subject="Trako propagační vstup — 3 měsíců PRO" data-draft="Otevřete e-mailovou aplikaci, zkontrolujte koncept a stiskněte Odeslat." data-copied="E-mailová adresa zkopírována." data-copy-failed="Vyberte a zkopírujte adresu ručně." data-hosts="{&quot;tiktok&quot;: [&quot;tiktok.com&quot;], &quot;youtube&quot;: [&quot;youtube.com&quot;, &quot;youtu.be&quot;], &quot;instagram&quot;: [&quot;instagram.com&quot;], &quot;facebook&quot;: [&quot;facebook.com&quot;, &quot;fb.watch&quot;, &quot;fb.com&quot;]}">
 <div class="fields campaign-fields"><div class="field"><label for="platform">Platforma</label><select id="platform" name="platform" required aria-describedby="platform-error" data-error="Vyberte podporovanou platformu."><option value="">Vyberte platformu</option><option value="tiktok">TikTok</option><option value="youtube">YouTube Shorts</option><option value="instagram">Instagram Reels</option><option value="facebook">Facebook Reels</option></select><small class="field-error" id="platform-error"></small></div><div class="field"><label for="video">Odkaz na zveřejněné video</label><input id="video" name="video" type="url" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="900" required aria-describedby="video-hint video-error" data-error="Zadejte veřejný odkaz z vybrané platformy."><small id="video-hint">Odkaz by se měl otevřít bez přihlášení.</small><small class="field-error" id="video-error"></small></div><div class="field"><label for="name">Jméno (volitelné)</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100"></div></div>
 <button class="button primary" type="submit" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg>Připravte si e-mail</button>
 <p id="form-status" class="form-status" role="status"></p>
@@ -86,7 +89,7 @@
 <p id="copy-status" class="form-status" role="status"></p>
 </div>
 </section>
-<section class="section container faq" id="faq"><h2>Často kladené otázky o propagaci</h2><div><details><summary>Co by mělo moje video ukázat?</summary><p>Vytvořte si vlastní 30–90 sekundové video. Ukažte Trako nebo vysvětlete, jak to funguje.</p></details><details><summary>Kde mohu publikovat?</summary><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></details><details><summary>Kolik zobrazení potřebuji?</summary><p>Alespoň 500 skutečných zhlédnutí u jednoho videa. Zakoupené nebo umělé pohledy se nepočítají. Nelze kombinovat pohledy z různých platforem.</p></details><details><summary>Jak dlouho musí video zůstat veřejné?</summary><p>Udržujte jej veřejně přístupný, dokud nebude kontrola dokončena.</p></details><details><summary>Jak získám PRO?</summary><p>Vaše video zkontrolujeme ručně a upozorníme vás e-mailem. Po schválení ručně udělíme 3 měsíců PRO. Jedna odměna na účastníka.</p></details><details><summary>Musím zkontrolovat Trako na Google Play?</summary><p>Ne. Hodnocení Google Play nebo recenze nejsou vyžadovány.</p></details></div></section>
+<section class="section container faq" id="faq"><h2>Často kladené otázky o propagaci</h2><div><details data-analytics-id="video_requirements"><summary>Co by mělo moje video ukázat?</summary><p>Vytvořte si vlastní 30–90 sekundové video. Ukažte Trako nebo vysvětlete, jak to funguje.</p></details><details data-analytics-id="platforms"><summary>Kde mohu publikovat?</summary><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></details><details data-analytics-id="views"><summary>Kolik zobrazení potřebuji?</summary><p>Alespoň 500 skutečných zhlédnutí u jednoho videa. Zakoupené nebo umělé pohledy se nepočítají. Nelze kombinovat pohledy z různých platforem.</p></details><details data-analytics-id="video_removal"><summary>Mohu video po zveřejnění smazat?</summary><p>Doporučujeme video nesmazat a nechat ho veřejně dostupné, dokud kontrolujeme vaši přihlášku. Pomůže nám to ověřit splnění podmínek akce a aktivovat vám PRO na 3 měsíce.</p></details><details data-analytics-id="reward"><summary>Jak získám PRO?</summary><p>Vaše video zkontrolujeme ručně a upozorníme vás e-mailem. Po schválení ručně udělíme 3 měsíců PRO. Jedna odměna na účastníka.</p></details><details data-analytics-id="play_review"><summary>Musím zkontrolovat Trako na Google Play?</summary><p>Ne. Hodnocení Google Play nebo recenze nejsou vyžadovány.</p></details></div></section>
 <section class="section container download" id="download"><div>
 <img src="../assets/icon.webp" width="64" height="64" alt="" loading="lazy">
 <div><h2>Vyzkoušejte Trako ještě dnes</h2><p>Připevněte telefon, umístěte rám a začněte sledovat frontu.</p></div>
@@ -99,4 +102,12 @@
 <a href="privacy.html">Zásady ochrany osobních údajů</a>
 <a href="terms.html">Podmínky propagace</a>
 <a href="mailto:alphafuture.studio@gmail.com">Kontaktujte vývojáře</a>
-</nav><a class="email" href="mailto:alphafuture.studio@gmail.com">alphafuture.studio@gmail.com</a></div></footer></body></html>
+</nav><a class="email" href="mailto:alphafuture.studio@gmail.com">alphafuture.studio@gmail.com</a>
+<button id="analytics-settings" type="button" class="button secondary" hidden>Nastavení analytiky</button>
+</div></footer>
+<aside id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+<h2 id="analytics-consent-title">Nastavení analytiky</h2><p>S vaším souhlasem používá Google Analytics cookies k měření návštěv a interakcí. Svou volbu můžete změnit v dolní části stránky.</p>
+<div class="actions">
+<button type="button" class="button secondary" data-analytics-decline>Odmítnout</button>
+<button type="button" class="button secondary" data-analytics-accept>Povolit analytiku</button>
+</div></aside></body></html>

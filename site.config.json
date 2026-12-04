@@ -2,5 +2,6 @@
   "base_url": "https://alphafuturestd.github.io/trako/",
   "play_url": "https://play.google.com/store/apps/details?id=com.truckwatch",
   "support_email": "alphafuture.studio@gmail.com",
-  "app_privacy_url": "https://alphafuturestd.github.io/truck-watch-privacy/"
+  "app_privacy_url": "https://alphafuturestd.github.io/truck-watch-privacy/",
+  "ga4_measurement_id": "G-08P9CYMT66"
 }

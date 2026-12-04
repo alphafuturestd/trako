@@ -169,3 +169,22 @@ footer .language-menu{inset-block-end:100%;inset-inline-start:0;inset-inline-end
 .language-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.5rem}
 .language-index a{padding:.75rem;border:1px solid var(--border);border-radius:8px}
 
+
+#analytics-consent[hidden], #analytics-settings[hidden] { display: none; }
+#analytics-consent {
+  position: fixed;
+  z-index: 20;
+  inset-inline-end: 1rem;
+  bottom: 1rem;
+  width: min(30rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  padding: 1.25rem;
+  border: 1px solid #45404a;
+  border-radius: 1rem;
+  background: #16171d;
+  color: #fff;
+  box-shadow: 0 12px 36px #0008;
+}
+#analytics-consent h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
+#analytics-consent p { margin: 0 0 1rem; }

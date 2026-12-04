@@ -9,7 +9,7 @@
       "Від {minimum_views} справжніх переглядів",
       "Одна винагорода на учасника"
     ],
-    "rules": "Зніми власне відео. Покажи Trako або поясни, як він працює. Набери {minimum_views} справжніх переглядів на одному публічному ролику. Накрутка й сумування переглядів не допускаються. Тримай відео відкритим до завершення перевірки. Оцінка чи відгук у Google Play не потрібні.",
+    "rules": "Зніми власне відео. Покажи Trako або поясни, як він працює. Набери {minimum_views} справжніх переглядів на одному публічному ролику. Накрутка й сумування переглядів не допускаються. Оцінка чи відгук у Google Play не потрібні.",
     "terms_link": "Повні умови акції",
     "examples": [
       "Ідеї для відео",
@@ -79,8 +79,8 @@
           "Щонайменше {minimum_views} справжніх переглядів одного відео. Куплені та штучні перегляди не приймаються. Перегляди з різних платформ не сумуються."
         ],
         [
-          "Коли можна закрити доступ до відео?",
-          "Відео має залишатися публічним до завершення перевірки."
+          "Чи можна видалити відео після публікації?",
+          "Рекомендуємо не видаляти відео та залишати його у відкритому доступі, поки ми перевіряємо вашу заявку. Так ми зможемо підтвердити виконання умов акції та активувати вам 3 місяці PRO."
         ],
         [
           "Як я отримаю PRO?",
@@ -107,7 +107,7 @@
       ],
       [
         "Заявка й винагорода",
-        "Надішли публічне посилання через форму й залиш відео відкритим до завершення перевірки. {review} За схвалене відео вручну надамо {reward_months} місяці PRO. Одна винагорода на учасника. Оцінка чи відгук у Google Play не потрібні."
+        "Надішли публічне посилання через форму. {review} За схвалене відео вручну надамо {reward_months} місяці PRO. Одна винагорода на учасника. Оцінка чи відгук у Google Play не потрібні."
       ]
     ],
     "privacy": [
@@ -139,7 +139,7 @@
       "At least {minimum_views} genuine views",
       "One reward per participant"
     ],
-    "rules": "Make an original video that shows Trako or explains how it works. Get {minimum_views} genuine views on one public video. Purchased or artificial views and combined totals do not count. Keep the video public during review. A Google Play rating or review is not required.",
+    "rules": "Make an original video that shows Trako or explains how it works. Get {minimum_views} genuine views on one public video. Purchased or artificial views and combined totals do not count. A Google Play rating or review is not required.",
     "terms_link": "Full promotion terms",
     "examples": [
       "Video ideas",
@@ -209,8 +209,8 @@
           "At least {minimum_views} genuine views on one video. Purchased or artificial views do not count. You cannot combine views from different platforms."
         ],
         [
-          "How long must the video stay public?",
-          "Keep it publicly accessible until review is complete."
+          "Can I delete the video after posting it?",
+          "We recommend keeping the video up and publicly accessible while we review your submission. That helps us confirm you met the promotion requirements and activate your 3 months of PRO."
         ],
         [
           "How do I get PRO?",
@@ -237,7 +237,7 @@
       ],
       [
         "Entry and reward",
-        "Send the public link through the form and keep the video public during review. {review} After approval, we manually grant {reward_months} months of PRO. One reward per participant. A Google Play rating or review is not required."
+        "Send the public link through the form. {review} After approval, we manually grant {reward_months} months of PRO. One reward per participant. A Google Play rating or review is not required."
       ]
     ],
     "privacy": [
@@ -269,7 +269,7 @@
       "От {minimum_views} настоящих просмотров",
       "Одна награда на участника"
     ],
-    "rules": "Сними своё видео. Покажи Trako или объясни, как он работает. Набери {minimum_views} настоящих просмотров одного публичного ролика. Накрутка и суммирование просмотров не допускаются. Оставь видео открытым до конца проверки. Оценка или отзыв в Google Play не нужны.",
+    "rules": "Сними своё видео. Покажи Trako или объясни, как он работает. Набери {minimum_views} настоящих просмотров одного публичного ролика. Накрутка и суммирование просмотров не допускаются. Оценка или отзыв в Google Play не нужны.",
     "terms_link": "Полные условия акции",
     "examples": [
       "Идеи для видео",
@@ -339,8 +339,8 @@
           "Не менее {minimum_views} настоящих просмотров одного видео. Купленные и искусственные просмотры не учитываются. Просмотры с разных платформ не суммируются."
         ],
         [
-          "Как долго видео должно оставаться открытым?",
-          "Оставь доступ открытым до завершения проверки."
+          "Можно ли удалить видео после публикации?",
+          "Рекомендуем не удалять видео и оставить его в открытом доступе, пока мы проверяем вашу заявку. Так мы сможем подтвердить выполнение условий акции и активировать для вас 3 месяца PRO."
         ],
         [
           "Как получить PRO?",
@@ -367,7 +367,7 @@
       ],
       [
         "Заявка и награда",
-        "Отправь публичную ссылку через форму и оставь видео открытым на время проверки. {review} За одобренное видео вручную выдадим {reward_months} месяца PRO. Одна награда на участника. Оценка или отзыв в Google Play не нужны."
+        "Отправь публичную ссылку через форму. {review} За одобренное видео вручную выдадим {reward_months} месяца PRO. Одна награда на участника. Оценка или отзыв в Google Play не нужны."
       ]
     ],
     "privacy": [
@@ -399,7 +399,7 @@
       "Co najmniej {minimum_views} prawdziwych poglądów",
       "Jedna nagroda na uczestnika"
     ],
-    "rules": "Zrób oryginalny film, który pokaże Trako lub wyjaśni, jak to działa. Uzyskaj {minimum_views} prawdziwych wyświetleń jednego publicznego filmu. Zakupione lub sztuczne wyświetlenia i łączne sumy nie liczą się. Podczas sprawdzania film powinien być publiczny. Ocena lub recenzja Google Play nie jest wymagana.",
+    "rules": "Zrób oryginalny film, który pokaże Trako lub wyjaśni, jak to działa. Uzyskaj {minimum_views} prawdziwych wyświetleń jednego publicznego filmu. Zakupione lub sztuczne wyświetlenia i łączne sumy nie liczą się. Ocena lub recenzja Google Play nie jest wymagana.",
     "terms_link": "Pełne warunki promocji",
     "examples": [
       "Pomysły na wideo",
@@ -469,8 +469,8 @@
           "Co najmniej {minimum_views} prawdziwych wyświetleń jednego filmu. Zakupione lub sztuczne wyświetlenia nie liczą się. Nie można łączyć widoków z różnych platform."
         ],
         [
-          "Jak długo film musi pozostać publiczny?",
-          "Zachowaj publiczny dostęp do czasu zakończenia sprawdzania."
+          "Czy mogę usunąć film po jego opublikowaniu?",
+          "Zalecamy, by nie usuwać filmu i pozostawić go publicznie dostępnym, dopóki sprawdzamy Twoje zgłoszenie. Dzięki temu możemy potwierdzić spełnienie warunków promocji i aktywować Ci 3 miesiące PRO."
         ],
         [
           "Jak uzyskać PRO?",
@@ -497,7 +497,7 @@
       ],
       [
         "Wejście i nagroda",
-        "Wyślij publiczny link za pośrednictwem formularza i upublicznij film podczas sprawdzania. {review} Po zatwierdzeniu ręcznie przyznajemy {reward_months} miesięcy PRO. Jedna nagroda na uczestnika. Ocena lub recenzja Google Play nie jest wymagana."
+        "Wyślij publiczny link za pośrednictwem formularza. {review} Po zatwierdzeniu ręcznie przyznajemy {reward_months} miesięcy PRO. Jedna nagroda na uczestnika. Ocena lub recenzja Google Play nie jest wymagana."
       ]
     ],
     "privacy": [
@@ -529,7 +529,7 @@
       "Mindestens {minimum_views} echte Ansichten",
       "Eine Belohnung pro Teilnehmer"
     ],
-    "rules": "Erstellen Sie ein Originalvideo, das Trako zeigt oder erklärt, wie es funktioniert. Erhalten Sie {minimum_views} echte Aufrufe für ein öffentliches Video. Gekaufte oder künstliche Aufrufe und kombinierte Gesamtzahlen zählen nicht. Halten Sie das Video während der Überprüfung öffentlich. Eine Google Play Bewertung oder Rezension ist nicht erforderlich.",
+    "rules": "Erstellen Sie ein Originalvideo, das Trako zeigt oder erklärt, wie es funktioniert. Erhalten Sie {minimum_views} echte Aufrufe für ein öffentliches Video. Gekaufte oder künstliche Aufrufe und kombinierte Gesamtzahlen zählen nicht. Eine Google Play Bewertung oder Rezension ist nicht erforderlich.",
     "terms_link": "Vollständige Aktionsbedingungen",
     "examples": [
       "Videoideen",
@@ -599,8 +599,8 @@
           "Mindestens {minimum_views} echte Aufrufe für ein Video. Gekaufte oder künstliche Aufrufe zählen nicht. Sie können Ansichten von verschiedenen Plattformen nicht kombinieren."
         ],
         [
-          "Wie lange muss das Video öffentlich bleiben?",
-          "Halten Sie es öffentlich zugänglich, bis die Überprüfung abgeschlossen ist."
+          "Kann ich das Video nach der Veröffentlichung löschen?",
+          "Wir empfehlen, das Video während der Prüfung deiner Einreichung online und öffentlich zugänglich zu lassen. So können wir prüfen, ob du die Teilnahmebedingungen erfüllt hast, und dir 3 Monate PRO freischalten."
         ],
         [
           "Wie erhalte ich PRO?",
@@ -627,7 +627,7 @@
       ],
       [
         "Eintritt und Belohnung",
-        "Senden Sie den öffentlichen Link über das Formular und halten Sie das Video während der Überprüfung öffentlich. {review} Nach der Genehmigung gewähren wir manuell {reward_months} Monate PRO. Eine Belohnung pro Teilnehmer. Eine Google Play Bewertung oder Rezension ist nicht erforderlich."
+        "Senden Sie den öffentlichen Link über das Formular. {review} Nach der Genehmigung gewähren wir manuell {reward_months} Monate PRO. Eine Belohnung pro Teilnehmer. Eine Google Play Bewertung oder Rezension ist nicht erforderlich."
       ]
     ],
     "privacy": [
@@ -659,7 +659,7 @@
       "Cel puțin {minimum_views} vizualizări autentice",
       "O recompensă per participant"
     ],
-    "rules": "Realizați un videoclip original care arată Trako sau explică cum funcționează. Obțineți {minimum_views} vizionări reale pentru un videoclip public. Vizualizările achiziționate sau artificiale și totalurile combinate nu sunt luate în considerare. Păstrați videoclipul public în timpul examinării. Nu este necesară o evaluare sau o evaluare Google Play.",
+    "rules": "Realizați un videoclip original care arată Trako sau explică cum funcționează. Obțineți {minimum_views} vizionări reale pentru un videoclip public. Vizualizările achiziționate sau artificiale și totalurile combinate nu sunt luate în considerare. Nu este necesară o evaluare sau o evaluare Google Play.",
     "terms_link": "Condiții complete de promovare",
     "examples": [
       "Idei video",
@@ -729,8 +729,8 @@
           "Cel puțin {minimum_views} vizualizări autentice pentru un videoclip. Vizualizările achiziționate sau artificiale nu sunt luate în considerare. Nu puteți combina vizualizările de pe platforme diferite."
         ],
         [
-          "Cât timp trebuie să rămână public videoclipul?",
-          "Păstrați-l accesibil public până la finalizarea examinării."
+          "Pot șterge videoclipul după ce l-am publicat?",
+          "Îți recomandăm să păstrezi videoclipul public cât timp verificăm înscrierea ta. Astfel putem confirma că ai îndeplinit condițiile promoției și îți putem activa accesul PRO pentru 3 luni."
         ],
         [
           "Cum obțin PRO?",
@@ -757,7 +757,7 @@
       ],
       [
         "Intrare și recompensă",
-        "Trimiteți linkul public prin formular și păstrați videoclipul public în timpul examinării. {review} După aprobare, acordăm manual {reward_months} luni de PRO. O recompensă per participant. Nu este necesară o evaluare sau o evaluare Google Play."
+        "Trimiteți linkul public prin formular. {review} După aprobare, acordăm manual {reward_months} luni de PRO. O recompensă per participant. Nu este necesară o evaluare sau o evaluare Google Play."
       ]
     ],
     "privacy": [
@@ -789,7 +789,7 @@
       "En az {minimum_views} gerçek görüntüleme",
       "Katılımcı başına bir ödül"
     ],
-    "rules": "Trako'yi gösteren veya nasıl çalıştığını açıklayan orijinal bir video hazırlayın. Herkese açık bir videoda {minimum_views} gerçek görüntüleme elde edin. Satın alınan veya yapay görüntülemeler ve birleştirilmiş toplamlar sayılmaz. İnceleme sırasında videoyu herkese açık tutun. Google Play derecelendirme veya inceleme gerekli değildir.",
+    "rules": "Trako'yi gösteren veya nasıl çalıştığını açıklayan orijinal bir video hazırlayın. Herkese açık bir videoda {minimum_views} gerçek görüntüleme elde edin. Satın alınan veya yapay görüntülemeler ve birleştirilmiş toplamlar sayılmaz. Google Play derecelendirme veya inceleme gerekli değildir.",
     "terms_link": "Tam promosyon koşulları",
     "examples": [
       "Video fikirleri",
@@ -859,8 +859,8 @@
           "Bir videoda en az {minimum_views} gerçek görüntüleme. Satın alınan veya yapay görüntülemeler sayılmaz. Farklı platformlardan görünümleri birleştiremezsiniz."
         ],
         [
-          "Video ne kadar süre herkese açık kalmalı?",
-          "İnceleme tamamlanana kadar herkesin erişimine açık tutun."
+          "Videoyu yayımladıktan sonra silebilir miyim?",
+          "Başvurunuzu incelerken videoyu kaldırmamanızı ve herkese açık tutmanızı öneririz. Böylece kampanya koşullarını karşıladığınızı doğrulayabilir ve 3 aylık PRO erişiminizi etkinleştirebiliriz."
         ],
         [
           "PRO'yu nasıl edinebilirim?",
@@ -887,7 +887,7 @@
       ],
       [
         "Giriş ve ödül",
-        "Herkese açık bağlantıyı form aracılığıyla gönderin ve inceleme sırasında videoyu herkese açık tutun. {review} Onaylandıktan sonra manuel olarak {reward_months} aylık PRO veriyoruz. Katılımcı başına bir ödül. Google Play derecelendirme veya inceleme gerekli değildir."
+        "Herkese açık bağlantıyı form aracılığıyla gönderin. {review} Onaylandıktan sonra manuel olarak {reward_months} aylık PRO veriyoruz. Katılımcı başına bir ödül. Google Play derecelendirme veya inceleme gerekli değildir."
       ]
     ],
     "privacy": [
@@ -919,7 +919,7 @@
       "Поне {minimum_views} истински изгледи",
       "Една награда на участник"
     ],
-    "rules": "Направете оригинално видео, което показва Trako или обяснява как работи. Вземете {minimum_views} истински гледания на един обществен видеоклип. Закупени или изкуствени изгледи и комбинирани суми не се броят. Запазете видеоклипа публичен по време на прегледа. Не се изисква оценка или рецензия Google Play.",
+    "rules": "Направете оригинално видео, което показва Trako или обяснява как работи. Вземете {minimum_views} истински гледания на един обществен видеоклип. Закупени или изкуствени изгледи и комбинирани суми не се броят. Не се изисква оценка или рецензия Google Play.",
     "terms_link": "Пълни условия на промоцията",
     "examples": [
       "Видео идеи",
@@ -989,8 +989,8 @@
           "Най-малко {minimum_views} истински гледания на един видеоклип. Купени или изкуствени гледания не се броят. Не можете да комбинирате изгледи от различни платформи."
         ],
         [
-          "Колко време видеото трябва да остане обществено достояние?",
-          "Дръжте го публично достъпен, докато проверката приключи."
+          "Мога ли да изтрия видеото след публикуване?",
+          "Препоръчваме да оставите видеото публикувано и общодостъпно, докато проверяваме заявката ви. Така можем да потвърдим, че сте изпълнили условията на промоцията, и да активираме вашите 3 месеца PRO."
         ],
         [
           "Как да получа PRO?",
@@ -1017,7 +1017,7 @@
       ],
       [
         "Вход и награда",
-        "Изпратете публичната връзка през формуляра и запазете видеоклипа публичен по време на прегледа. {review} След одобрение ние ръчно предоставяме {reward_months} месеца PRO. Една награда на участник. Не се изисква оценка или рецензия Google Play."
+        "Изпратете публичната връзка през формуляра. {review} След одобрение ние ръчно предоставяме {reward_months} месеца PRO. Една награда на участник. Не се изисква оценка или рецензия Google Play."
       ]
     ],
     "privacy": [
@@ -1049,7 +1049,7 @@
       "Alespoň {minimum_views} skutečných zhlédnutí",
       "Jedna odměna na účastníka"
     ],
-    "rules": "Vytvořte originální video, které ukazuje Trako nebo vysvětluje, jak to funguje. Získejte {minimum_views} skutečných zhlédnutí na jednom veřejném videu. Zakoupená nebo umělá zobrazení a kombinované součty se nepočítají. Během kontroly nechte video veřejné. Hodnocení nebo recenze Google Play nejsou vyžadovány.",
+    "rules": "Vytvořte originální video, které ukazuje Trako nebo vysvětluje, jak to funguje. Získejte {minimum_views} skutečných zhlédnutí na jednom veřejném videu. Zakoupená nebo umělá zobrazení a kombinované součty se nepočítají. Hodnocení nebo recenze Google Play nejsou vyžadovány.",
     "terms_link": "Úplné podmínky propagace",
     "examples": [
       "Nápady na videa",
@@ -1119,8 +1119,8 @@
           "Alespoň {minimum_views} skutečných zhlédnutí u jednoho videa. Zakoupené nebo umělé pohledy se nepočítají. Nelze kombinovat pohledy z různých platforem."
         ],
         [
-          "Jak dlouho musí video zůstat veřejné?",
-          "Udržujte jej veřejně přístupný, dokud nebude kontrola dokončena."
+          "Mohu video po zveřejnění smazat?",
+          "Doporučujeme video nesmazat a nechat ho veřejně dostupné, dokud kontrolujeme vaši přihlášku. Pomůže nám to ověřit splnění podmínek akce a aktivovat vám PRO na 3 měsíce."
         ],
         [
           "Jak získám PRO?",
@@ -1147,7 +1147,7 @@
       ],
       [
         "Vstup a odměna",
-        "Odešlete veřejný odkaz prostřednictvím formuláře a ponechte video během kontroly veřejné. {review} Po schválení ručně udělujeme {reward_months} měsíců PRO. Jedna odměna na účastníka. Hodnocení nebo recenze Google Play nejsou vyžadovány."
+        "Odešlete veřejný odkaz prostřednictvím formuláře. {review} Po schválení ručně udělujeme {reward_months} měsíců PRO. Jedna odměna na účastníka. Hodnocení nebo recenze Google Play nejsou vyžadovány."
       ]
     ],
     "privacy": [
@@ -1179,7 +1179,7 @@
       "Aspoň {minimum_views} skutočných názorov",
       "Jedna odmena na účastníka"
     ],
-    "rules": "Vytvorte originálne video, ktoré ukáže Trako alebo vysvetlí, ako to funguje. Získajte {minimum_views} skutočných zobrazení na jednom verejnom videu. Zakúpené alebo umelé zobrazenia a kombinované súčty sa nepočítajú. Počas kontroly nechajte video verejné. Hodnotenie alebo recenzia Google Play sa nevyžadujú.",
+    "rules": "Vytvorte originálne video, ktoré ukáže Trako alebo vysvetlí, ako to funguje. Získajte {minimum_views} skutočných zobrazení na jednom verejnom videu. Zakúpené alebo umelé zobrazenia a kombinované súčty sa nepočítajú. Hodnotenie alebo recenzia Google Play sa nevyžadujú.",
     "terms_link": "Úplné podmienky propagácie",
     "examples": [
       "Video nápady",
@@ -1249,8 +1249,8 @@
           "Aspoň {minimum_views} skutočných zhliadnutí jedného videa. Zakúpené alebo umelé pohľady sa nepočítajú. Nemôžete kombinovať zobrazenia z rôznych platforiem."
         ],
         [
-          "Ako dlho musí byť video verejné?",
-          "Uchovávajte ju verejne prístupnú až do dokončenia kontroly."
+          "Môžem video po zverejnení odstrániť?",
+          "Odporúčame video neodstraňovať a nechať ho verejne dostupné, kým kontrolujeme vašu prihlášku. Pomôže nám to overiť splnenie podmienok akcie a aktivovať vám PRO na 3 mesiace."
         ],
         [
           "Ako získam PRO?",
@@ -1277,7 +1277,7 @@
       ],
       [
         "Vstup a odmena",
-        "Pošlite verejný odkaz prostredníctvom formulára a počas kontroly ponechajte video verejné. {review} Po schválení manuálne udeľujeme {reward_months} mesiacov PRO. Jedna odmena na účastníka. Hodnotenie alebo recenzia Google Play sa nevyžadujú."
+        "Pošlite verejný odkaz prostredníctvom formulára. {review} Po schválení manuálne udeľujeme {reward_months} mesiacov PRO. Jedna odmena na účastníka. Hodnotenie alebo recenzia Google Play sa nevyžadujú."
       ]
     ],
     "privacy": [
@@ -1309,7 +1309,7 @@
       "Legalább {minimum_views} valódi nézet",
       "Résztvevőnként egy jutalom"
     ],
-    "rules": "Készíts egy eredeti videót, amely bemutatja az Trako-t, vagy elmagyarázza, hogyan működik. Szerezzen {minimum_views} valódi megtekintést egyetlen nyilvános videón. A vásárolt vagy mesterséges megtekintések és a kombinált összesítés nem számítanak bele. Tartsa nyilvánosan a videót az ellenőrzés során. Google Play értékelés vagy értékelés nem szükséges.",
+    "rules": "Készíts egy eredeti videót, amely bemutatja az Trako-t, vagy elmagyarázza, hogyan működik. Szerezzen {minimum_views} valódi megtekintést egyetlen nyilvános videón. A vásárolt vagy mesterséges megtekintések és a kombinált összesítés nem számítanak bele. Google Play értékelés vagy értékelés nem szükséges.",
     "terms_link": "Teljes promóciós feltételek",
     "examples": [
       "Videó ötletek",
@@ -1379,8 +1379,8 @@
           "Legalább {minimum_views} valódi megtekintés egy videón. A vásárolt vagy mesterséges megtekintések nem számítanak. A különböző platformokról származó nézetek nem kombinálhatók."
         ],
         [
-          "Mennyi ideig kell nyilvánosnak lennie a videónak?",
-          "Tartsa nyilvánosan elérhetővé az ellenőrzés befejezéséig."
+          "Törölhetem a videót a közzététel után?",
+          "Azt javasoljuk, hogy hagyd fent és nyilvánosan elérhetően a videót, amíg ellenőrizzük a jelentkezésedet. Így ellenőrizhetjük, hogy teljesítetted-e az akció feltételeit, és aktiválhatjuk a 3 hónapos PRO-hozzáférésedet."
         ],
         [
           "Hogyan szerezhetem be a PRO-t?",
@@ -1407,7 +1407,7 @@
       ],
       [
         "Belépés és jutalom",
-        "Küldje el a nyilvános linket az űrlapon keresztül, és tartsa nyilvánosan a videót a felülvizsgálat során. {review} A jóváhagyást követően manuálisan {reward_months} hónap PRO-t biztosítunk. Résztvevőnként egy jutalom. Google Play értékelés vagy értékelés nem szükséges."
+        "Küldje el a nyilvános linket az űrlapon keresztül. {review} A jóváhagyást követően manuálisan {reward_months} hónap PRO-t biztosítunk. Résztvevőnként egy jutalom. Google Play értékelés vagy értékelés nem szükséges."
       ]
     ],
     "privacy": [
@@ -1439,7 +1439,7 @@
       "Bent {minimum_views} tikros peržiūros",
       "Vienas atlygis vienam dalyviui"
     ],
-    "rules": "Sukurkite originalų vaizdo įrašą, kuriame rodoma Trako arba paaiškinama, kaip tai veikia. Gaukite {minimum_views} tikras vieno viešo vaizdo įrašo peržiūras. Įsigytos arba dirbtinės peržiūros ir bendros sumos neįskaičiuojamos. Peržiūros metu vaizdo įrašas turi būti viešas. Google Play įvertinimas ar apžvalga nereikalinga.",
+    "rules": "Sukurkite originalų vaizdo įrašą, kuriame rodoma Trako arba paaiškinama, kaip tai veikia. Gaukite {minimum_views} tikras vieno viešo vaizdo įrašo peržiūras. Įsigytos arba dirbtinės peržiūros ir bendros sumos neįskaičiuojamos. Google Play įvertinimas ar apžvalga nereikalinga.",
     "terms_link": "Visos reklamos sąlygos",
     "examples": [
       "Vaizdo įrašų idėjos",
@@ -1509,8 +1509,8 @@
           "Bent {minimum_views} tikros peržiūros viename vaizdo įraše. Įsigytos ar dirbtinės peržiūros neįskaičiuojamos. Negalite derinti skirtingų platformų rodinių."
         ],
         [
-          "Kiek laiko vaizdo įrašas turi būti viešas?",
-          "Laikykite jį viešai prieinamą, kol peržiūra bus baigta."
+          "Ar galiu ištrinti paskelbtą vaizdo įrašą?",
+          "Rekomenduojame neištrinti vaizdo įrašo ir palikti jį viešai prieinamą, kol tikriname jūsų paraišką. Taip galėsime patvirtinti, kad įvykdėte akcijos sąlygas, ir aktyvuoti jums PRO prieigą 3 mėnesiams."
         ],
         [
           "Kaip gauti PRO?",
@@ -1537,7 +1537,7 @@
       ],
       [
         "Įėjimas ir atlygis",
-        "Siųskite viešą nuorodą naudodami formą ir laikykite vaizdo įrašą viešą peržiūros metu. {review} Po patvirtinimo rankiniu būdu suteikiame {reward_months} mėnesių PRO. Vienas atlygis vienam dalyviui. Google Play įvertinimas ar apžvalga nereikalinga."
+        "Siųskite viešą nuorodą naudodami formą. {review} Po patvirtinimo rankiniu būdu suteikiame {reward_months} mėnesių PRO. Vienas atlygis vienam dalyviui. Google Play įvertinimas ar apžvalga nereikalinga."
       ]
     ],
     "privacy": [
@@ -1569,7 +1569,7 @@
       "Al menos {minimum_views} vistas genuinas",
       "Una recompensa por participante"
     ],
-    "rules": "Haz un vídeo original que muestre Trako o explique cómo funciona. Obtenga {minimum_views} vistas genuinas en un video público. Las vistas compradas o artificiales y los totales combinados no cuentan. Mantenga el vídeo público durante la revisión. No se requiere una calificación o reseña de Google Play.",
+    "rules": "Haz un vídeo original que muestre Trako o explique cómo funciona. Obtenga {minimum_views} vistas genuinas en un video público. Las vistas compradas o artificiales y los totales combinados no cuentan. No se requiere una calificación o reseña de Google Play.",
     "terms_link": "Términos de promoción completos",
     "examples": [
       "Ideas de vídeos",
@@ -1639,8 +1639,8 @@
           "Al menos {minimum_views} visualizaciones genuinas en un video. Las vistas compradas o artificiales no cuentan. No se pueden combinar vistas de diferentes plataformas."
         ],
         [
-          "¿Cuánto tiempo debe permanecer público el vídeo?",
-          "Manténgalo accesible públicamente hasta que se complete la revisión."
+          "¿Puedo borrar el vídeo después de publicarlo?",
+          "Te recomendamos dejar el vídeo publicado y accesible para todo el mundo mientras revisamos tu solicitud. Así podremos confirmar que has cumplido las condiciones de la promoción y activar tus 3 meses de PRO."
         ],
         [
           "¿Cómo obtengo PRO?",
@@ -1667,7 +1667,7 @@
       ],
       [
         "Entrada y recompensa",
-        "Envíe el enlace público a través del formulario y mantenga el vídeo público durante la revisión. {review} Después de la aprobación, otorgamos manualmente {reward_months} meses de PRO. Una recompensa por participante. No se requiere una calificación o reseña de Google Play."
+        "Envíe el enlace público a través del formulario. {review} Después de la aprobación, otorgamos manualmente {reward_months} meses de PRO. Una recompensa por participante. No se requiere una calificación o reseña de Google Play."
       ]
     ],
     "privacy": [
@@ -1699,7 +1699,7 @@
       "Au moins {minimum_views} vues authentiques",
       "Une récompense par participant"
     ],
-    "rules": "Créez une vidéo originale qui montre Trako ou explique son fonctionnement. Obtenez {minimum_views} vues authentiques sur une vidéo publique. Les vues achetées ou artificielles et les totaux combinés ne comptent pas. Gardez la vidéo publique pendant l'examen. Une note ou un avis Google Play n'est pas requis.",
+    "rules": "Créez une vidéo originale qui montre Trako ou explique son fonctionnement. Obtenez {minimum_views} vues authentiques sur une vidéo publique. Les vues achetées ou artificielles et les totaux combinés ne comptent pas. Une note ou un avis Google Play n'est pas requis.",
     "terms_link": "Conditions complètes de la promotion",
     "examples": [
       "Idées de vidéos",
@@ -1769,8 +1769,8 @@
           "Au moins {minimum_views} vues réelles sur une vidéo. Les vues achetées ou artificielles ne comptent pas. Vous ne pouvez pas combiner les vues de différentes plateformes."
         ],
         [
-          "Combien de temps la vidéo doit-elle rester publique ?",
-          "Gardez-le accessible au public jusqu'à ce que l'examen soit terminé."
+          "Puis-je supprimer la vidéo après sa publication ?",
+          "Nous vous recommandons de laisser la vidéo en ligne et accessible au public pendant l’examen de votre demande. Cela nous aide à vérifier que les conditions de l’offre sont remplies et à activer vos 3 mois de PRO."
         ],
         [
           "Comment puis-je obtenir PRO ?",
@@ -1797,7 +1797,7 @@
       ],
       [
         "Entrée et récompense",
-        "Envoyez le lien public via le formulaire et gardez la vidéo publique pendant l'examen. {review} Après approbation, nous accordons manuellement {reward_months} mois de PRO. Une récompense par participant. Une note ou un avis Google Play n'est pas requis."
+        "Envoyez le lien public via le formulaire. {review} Après approbation, nous accordons manuellement {reward_months} mois de PRO. Une récompense par participant. Une note ou un avis Google Play n'est pas requis."
       ]
     ],
     "privacy": [
@@ -1829,7 +1829,7 @@
       "Almeno {minimum_views} visualizzazioni autentiche",
       "Un premio per partecipante"
     ],
-    "rules": "Realizza un video originale che mostri Trako o spieghi come funziona. Ottieni {minimum_views} visualizzazioni autentiche su un video pubblico. Le visualizzazioni acquistate o artificiali e i totali combinati non contano. Mantieni il video pubblico durante la revisione. Non è richiesta una valutazione o recensione Google Play.",
+    "rules": "Realizza un video originale che mostri Trako o spieghi come funziona. Ottieni {minimum_views} visualizzazioni autentiche su un video pubblico. Le visualizzazioni acquistate o artificiali e i totali combinati non contano. Non è richiesta una valutazione o recensione Google Play.",
     "terms_link": "Termini completi della promozione",
     "examples": [
       "Idee video",
@@ -1899,8 +1899,8 @@
           "Almeno {minimum_views} visualizzazioni autentiche su un video. Le visualizzazioni acquistate o artificiali non contano. Non è possibile combinare visualizzazioni da piattaforme diverse."
         ],
         [
-          "Per quanto tempo il video deve restare pubblico?",
-          "Mantienilo accessibile al pubblico fino al completamento della revisione."
+          "Posso eliminare il video dopo averlo pubblicato?",
+          "Ti consigliamo di lasciare il video online e accessibile al pubblico mentre esaminiamo la tua richiesta. Così potremo verificare che hai rispettato le condizioni della promozione e attivare i tuoi 3 mesi di PRO."
         ],
         [
           "Come posso ottenere PRO?",
@@ -1927,7 +1927,7 @@
       ],
       [
         "Ingresso e ricompensa",
-        "Invia il collegamento pubblico tramite il modulo e mantieni il video pubblico durante la revisione. {review} Dopo l'approvazione, concediamo manualmente {reward_months} mesi di PRO. Un premio per partecipante. Non è richiesta una valutazione o recensione Google Play."
+        "Invia il collegamento pubblico tramite il modulo. {review} Dopo l'approvazione, concediamo manualmente {reward_months} mesi di PRO. Un premio per partecipante. Non è richiesta una valutazione o recensione Google Play."
       ]
     ],
     "privacy": [
@@ -1959,7 +1959,7 @@
       "Tenminste {minimum_views} oprechte meningen",
       "Eén beloning per deelnemer"
     ],
-    "rules": "Maak een originele video waarin Trako wordt getoond of waarin wordt uitgelegd hoe het werkt. Ontvang {minimum_views} echte views op één openbare video. Gekochte of kunstmatige weergaven en gecombineerde totalen tellen niet mee. Houd de video openbaar tijdens de beoordeling. Een beoordeling of recensie van Google Play is niet vereist.",
+    "rules": "Maak een originele video waarin Trako wordt getoond of waarin wordt uitgelegd hoe het werkt. Ontvang {minimum_views} echte views op één openbare video. Gekochte of kunstmatige weergaven en gecombineerde totalen tellen niet mee. Een beoordeling of recensie van Google Play is niet vereist.",
     "terms_link": "Volledige promotievoorwaarden",
     "examples": [
       "Video-ideeën",
@@ -2029,8 +2029,8 @@
           "Minimaal {minimum_views} echte weergaven voor één video. Gekochte of kunstmatige weergaven tellen niet mee. Je kunt weergaven van verschillende platforms niet combineren."
         ],
         [
-          "Hoe lang moet de video openbaar blijven?",
-          "Houd het openbaar toegankelijk totdat de beoordeling is voltooid."
+          "Kan ik de video na het plaatsen verwijderen?",
+          "We raden je aan de video online en openbaar toegankelijk te houden terwijl we je aanvraag beoordelen. Zo kunnen we nagaan of je aan de actievoorwaarden hebt voldaan en je 3 maanden PRO activeren."
         ],
         [
           "Hoe krijg ik PRO?",
@@ -2057,7 +2057,7 @@
       ],
       [
         "Toegang en beloning",
-        "Stuur de openbare link via het formulier en houd de video tijdens de beoordeling openbaar. {review} Na goedkeuring verlenen we handmatig {reward_months} maanden PRO. Eén beloning per deelnemer. Een beoordeling of recensie van Google Play is niet vereist."
+        "Stuur de openbare link via het formulier. {review} Na goedkeuring verlenen we handmatig {reward_months} maanden PRO. Eén beloning per deelnemer. Een beoordeling of recensie van Google Play is niet vereist."
       ]
     ],
     "privacy": [
@@ -2089,7 +2089,7 @@
       "Кем дегенде {minimum_views} шынайы көріністер",
       "Әр қатысушыға бір сыйлық"
     ],
-    "rules": "Trako көрсететін немесе оның қалай жұмыс істейтінін түсіндіретін түпнұсқа бейне жасаңыз. Бір жалпыға ортақ бейнеде {minimum_views} шынайы көріністерге ие болыңыз. Сатып алынған немесе жасанды көріністер мен жиынтық қорытындылар есепке алынбайды. Тексеру кезінде бейнені жалпыға ортақ ұстаңыз. Google Play рейтингі немесе шолу қажет емес.",
+    "rules": "Trako көрсететін немесе оның қалай жұмыс істейтінін түсіндіретін түпнұсқа бейне жасаңыз. Бір жалпыға ортақ бейнеде {minimum_views} шынайы көріністерге ие болыңыз. Сатып алынған немесе жасанды көріністер мен жиынтық қорытындылар есепке алынбайды. Google Play рейтингі немесе шолу қажет емес.",
     "terms_link": "Науқанның толық шарттары",
     "examples": [
       "Бейне идеялар",
@@ -2159,8 +2159,8 @@
           "Бір бейнені кем дегенде {minimum_views} шынайы көру саны. Сатып алынған немесе жасанды көріністер есепке алынбайды. Сіз әртүрлі платформалардағы көріністерді біріктіре алмайсыз."
         ],
         [
-          "Бейне қанша уақыт жалпыға қолжетімді болуы керек?",
-          "Тексеру аяқталғанша оны жалпыға қолжетімді етіп сақтаңыз."
+          "Бейнені жариялағаннан кейін өшіруге бола ма?",
+          "Өтініміңізді тексеріп жатқанда бейнені өшірмей, ашық қолжетімді қалдыруды ұсынамыз. Осылайша акция шарттарын орындағаныңызды растап, 3 айлық PRO қолжетімділігін іске қоса аламыз."
         ],
         [
           "PRO-ны қалай алуға болады?",
@@ -2187,7 +2187,7 @@
       ],
       [
         "Кіру және марапаттау",
-        "Пішін арқылы жалпыға ортақ сілтемені жіберіңіз және шолу кезінде бейнені жалпыға ортақ сақтаңыз. {review} Бекітілгеннен кейін {reward_months} ай PRO қолданбасын қолмен береміз. Әр қатысушыға бір сыйлық. Google Play рейтингі немесе шолу қажет емес."
+        "Пішін арқылы жалпыға ортақ сілтемені жіберіңіз. {review} Бекітілгеннен кейін {reward_months} ай PRO қолданбасын қолмен береміз. Әр қатысушыға бір сыйлық. Google Play рейтингі немесе шолу қажет емес."
       ]
     ],
     "privacy": [
@@ -2219,7 +2219,7 @@
       "Прынамсі {minimum_views} сапраўдныя прагляды",
       "Адна ўзнагарода на ўдзельніка"
     ],
-    "rules": "Зрабіце арыгінальнае відэа, якое паказвае Trako або тлумачыць, як гэта працуе. Атрымайце {minimum_views} сапраўдныя прагляды аднаго публічнага відэа. Набытыя або штучныя прагляды і агульныя сумы не залічваюцца. Захоўвайце відэа агульнадаступным падчас разгляду. Ацэнка Google Play або агляд не патрабуюцца.",
+    "rules": "Зрабіце арыгінальнае відэа, якое паказвае Trako або тлумачыць, як гэта працуе. Атрымайце {minimum_views} сапраўдныя прагляды аднаго публічнага відэа. Набытыя або штучныя прагляды і агульныя сумы не залічваюцца. Ацэнка Google Play або агляд не патрабуюцца.",
     "terms_link": "Поўныя ўмовы прасоўвання",
     "examples": [
       "Відэа ідэі",
@@ -2289,8 +2289,8 @@
           "Як мінімум {minimum_views} сапраўдны прагляд аднаго відэа. Набытыя або штучныя прагляды не залічваюцца. Вы не можаце аб'ядноўваць прагляды з розных платформаў."
         ],
         [
-          "Як доўга відэа павінна заставацца агульнадаступным?",
-          "Захоўвайце яго ў адкрытым доступе да завяршэння разгляду."
+          "Ці можна выдаліць відэа пасля публікацыі?",
+          "Раім не выдаляць відэа і пакінуць яго ў адкрытым доступе, пакуль мы правяраем вашу заяўку. Так мы зможам пацвердзіць выкананне ўмоў акцыі і актываваць для вас 3 месяцы PRO."
         ],
         [
           "Як атрымаць PRO?",
@@ -2317,7 +2317,7 @@
       ],
       [
         "Уваход і ўзнагарода",
-        "Адпраўце агульнадаступную спасылку праз форму і захавайце відэа агульнадаступным падчас разгляду. {review} Пасля зацвярджэння мы ўручную даем PRO на {reward_months} месяцы. Адна ўзнагарода на ўдзельніка. Ацэнка Google Play або агляд не патрабуюцца."
+        "Адпраўце агульнадаступную спасылку праз форму. {review} Пасля зацвярджэння мы ўручную даем PRO на {reward_months} месяцы. Адна ўзнагарода на ўдзельніка. Ацэнка Google Play або агляд не патрабуюцца."
       ]
     ],
     "privacy": [
@@ -2349,7 +2349,7 @@
       "Vismaz {minimum_views} patiesi skatījumi",
       "Viena balva katram dalībniekam"
     ],
-    "rules": "Izveidojiet oriģinālu videoklipu, kurā parādīts Trako vai izskaidrots, kā tas darbojas. Saņemiet {minimum_views} patiesus skatījumus vienam publiskam videoklipam. Iegādātie vai mākslīgie skatījumi un kopējās summas netiek ņemtas vērā. Pārskatīšanas laikā saglabājiet videoklipu publisku. Vērtējums Google Play vai pārskats nav nepieciešams.",
+    "rules": "Izveidojiet oriģinālu videoklipu, kurā parādīts Trako vai izskaidrots, kā tas darbojas. Saņemiet {minimum_views} patiesus skatījumus vienam publiskam videoklipam. Iegādātie vai mākslīgie skatījumi un kopējās summas netiek ņemtas vērā. Vērtējums Google Play vai pārskats nav nepieciešams.",
     "terms_link": "Pilni veicināšanas noteikumi",
     "examples": [
       "Video idejas",
@@ -2419,8 +2419,8 @@
           "Vismaz {minimum_views} patiess skatījums vienam videoklipam. Iegādātie vai mākslīgie skatījumi netiek skaitīti. Jūs nevarat apvienot skatus no dažādām platformām."
         ],
         [
-          "Cik ilgi videoklipam jābūt publiskam?",
-          "Saglabājiet to publiski pieejamu, līdz pārskatīšana ir pabeigta."
+          "Vai varu izdzēst video pēc tā publicēšanas?",
+          "Iesakām atstāt video publicētu un publiski pieejamu, kamēr pārbaudām jūsu pieteikumu. Tas mums palīdzēs apstiprināt, ka esat izpildījis akcijas noteikumus, un aktivizēt jums PRO piekļuvi uz 3 mēnešiem."
         ],
         [
           "Kā iegūt PRO?",
@@ -2447,7 +2447,7 @@
       ],
       [
         "Ieeja un balva",
-        "Nosūtiet publisko saiti, izmantojot veidlapu, un saglabājiet videoklipu publisku pārskatīšanas laikā. {review} Pēc apstiprināšanas mēs manuāli piešķiram {reward_months} mēnešus PRO. Viena balva katram dalībniekam. Vērtējums Google Play vai pārskats nav nepieciešams."
+        "Nosūtiet publisko saiti, izmantojot veidlapu. {review} Pēc apstiprināšanas mēs manuāli piešķiram {reward_months} mēnešus PRO. Viena balva katram dalībniekam. Vērtējums Google Play vai pārskats nav nepieciešams."
       ]
     ],
     "privacy": [
@@ -2467,6 +2467,12 @@
         "Lietotņu konfidencialitāte",
         "Pilna Trako privātuma politika operētājsistēmai Android"
       ]
+    ]
+  },
+  "ro-MD": {
+    "video_removal_faq": [
+      "Pot să șterg videoclipul după publicare?",
+      "Îți recomandăm să nu ștergi videoclipul și să-l lași accesibil publicului cât timp îți verificăm solicitarea. Astfel putem confirma că ai respectat condițiile promoției și îți putem activa accesul PRO pentru 3 luni."
     ]
   }
 }

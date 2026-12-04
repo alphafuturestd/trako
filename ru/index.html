@@ -37,6 +37,9 @@
 <meta property="og:image" content="https://alphafuturestd.github.io/trako/assets/hero.webp">
 <link rel="icon" href="../assets/icon.webp" type="image/webp">
 <link rel="stylesheet" href="../assets/site.css">
+<meta name="referrer" content="strict-origin">
+<meta name="trako-ga4" content="G-08P9CYMT66">
+<script type="module" src="../assets/analytics.js"></script>
 <script defer src="../assets/site.js"></script>
 </head>
 <body><a class="skip" href="#main">К основному содержанию</a>
@@ -63,7 +66,7 @@
 <div class="promotion-card"><div><p class="campaign-badge">АКЦИЯ УЖЕ ИДЁТ</p>
 <h2>Сними видео о Trako и <span class="reward">получи 3 месяца PRO бесплатно!</span></h2>
 <p class="intro">Покажи, как работает Trako, опубликуй видео и получи 3 месяца PRO после проверки.</p><ul class="promo-steps"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg>30–90 секунд</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg>От 500 настоящих просмотров</li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg>Одна награда на участника</li></ul>
-<p class="campaign-status">Сними своё видео. Покажи Trako или объясни, как он работает. Набери 500 настоящих просмотров одного публичного ролика. Накрутка и суммирование просмотров не допускаются. Оставь видео открытым до конца проверки. Оценка или отзыв в Google Play не нужны.</p>
+<p class="campaign-status" id="campaign-rules">Сними своё видео. Покажи Trako или объясни, как он работает. Набери 500 настоящих просмотров одного публичного ролика. Накрутка и суммирование просмотров не допускаются. Оценка или отзыв в Google Play не нужны.</p>
 <p class="campaign-status">Сообщи зрителям, что за видео можно получить PRO, и используй обязательную маркировку выбранной платформы.</p>
 <div class="actions"><a class="button primary" href="#entry"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#gift"></use></svg>Участвовать в акции</a><a class="button secondary" href="terms.html">Полные условия акции</a></div></div>
 <div class="promo-art" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#gift"></use></svg></div></div>
@@ -75,7 +78,7 @@
 <div class="steps"><p class="eyebrow">Как принять участие</p><h2>Четыре шага</h2><ol><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg><h3>Сними видео</h3><p>Покажи, как работает Trako.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#play"></use></svg><h3>Опубликуй видео</h3><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#target"></use></svg><h3>Набери 500 просмотров</h3><p>На одном публичном видео.</p></div></li><li><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg><h3>Отправь ссылку</h3><p>Заполни форму и отправь письмо.</p></div></li></ol></div>
 <div class="form-card">
 <p class="eyebrow">Заявка на акцию</p><h2>Отправь ссылку на видео</h2><p class="intro">Откроется почтовое приложение. Проверь заявку и нажми «Отправить».</p>
-<form id="entry-form" action="mailto:alphafuture.studio@gmail.com" method="post" enctype="text/plain" data-email="alphafuture.studio@gmail.com" data-subject="Заявка на акцию Trako — 3 месяца PRO" data-draft="Открой почту, проверь черновик и отправь письмо." data-copied="Адрес скопирован." data-copy-failed="Выдели и скопируй адрес вручную." data-hosts="{&quot;tiktok&quot;: [&quot;tiktok.com&quot;], &quot;youtube&quot;: [&quot;youtube.com&quot;, &quot;youtu.be&quot;], &quot;instagram&quot;: [&quot;instagram.com&quot;], &quot;facebook&quot;: [&quot;facebook.com&quot;, &quot;fb.watch&quot;, &quot;fb.com&quot;]}">
+<form id="entry-form" action="./" method="post" data-email="alphafuture.studio@gmail.com" data-subject="Заявка на акцию Trako — 3 месяца PRO" data-draft="Открой почту, проверь черновик и отправь письмо." data-copied="Адрес скопирован." data-copy-failed="Выдели и скопируй адрес вручную." data-hosts="{&quot;tiktok&quot;: [&quot;tiktok.com&quot;], &quot;youtube&quot;: [&quot;youtube.com&quot;, &quot;youtu.be&quot;], &quot;instagram&quot;: [&quot;instagram.com&quot;], &quot;facebook&quot;: [&quot;facebook.com&quot;, &quot;fb.watch&quot;, &quot;fb.com&quot;]}">
 <div class="fields campaign-fields"><div class="field"><label for="platform">Платформа</label><select id="platform" name="platform" required aria-describedby="platform-error" data-error="Выбери платформу из списка."><option value="">Выбери платформу</option><option value="tiktok">TikTok</option><option value="youtube">YouTube Shorts</option><option value="instagram">Instagram Reels</option><option value="facebook">Facebook Reels</option></select><small class="field-error" id="platform-error"></small></div><div class="field"><label for="video">Ссылка на опубликованное видео</label><input id="video" name="video" type="url" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="900" required aria-describedby="video-hint video-error" data-error="Введи публичную ссылку с выбранной платформы."><small id="video-hint">Ссылка должна открываться без входа в аккаунт.</small><small class="field-error" id="video-error"></small></div><div class="field"><label for="name">Имя (необязательно)</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100"></div></div>
 <button class="button primary" type="submit" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#mail"></use></svg>Подготовить письмо</button>
 <p id="form-status" class="form-status" role="status"></p>
@@ -86,7 +89,7 @@
 <p id="copy-status" class="form-status" role="status"></p>
 </div>
 </section>
-<section class="section container faq" id="faq"><h2>Вопросы об акции</h2><div><details><summary>Каким должно быть видео?</summary><p>Сними своё видео длительностью 30–90 секунд. Покажи Trako или объясни, как он работает.</p></details><details><summary>Где публиковать?</summary><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></details><details><summary>Сколько просмотров нужно?</summary><p>Не менее 500 настоящих просмотров одного видео. Купленные и искусственные просмотры не учитываются. Просмотры с разных платформ не суммируются.</p></details><details><summary>Как долго видео должно оставаться открытым?</summary><p>Оставь доступ открытым до завершения проверки.</p></details><details><summary>Как получить PRO?</summary><p>Мы проверим твоё видео вручную и сообщим результат по электронной почте. После одобрения вручную выдадим 3 месяца PRO. Одна награда на участника.</p></details><details><summary>Нужен ли отзыв в Google Play?</summary><p>Нет. Оценка или отзыв в Google Play не требуются.</p></details></div></section>
+<section class="section container faq" id="faq"><h2>Вопросы об акции</h2><div><details data-analytics-id="video_requirements"><summary>Каким должно быть видео?</summary><p>Сними своё видео длительностью 30–90 секунд. Покажи Trako или объясни, как он работает.</p></details><details data-analytics-id="platforms"><summary>Где публиковать?</summary><p>TikTok, YouTube Shorts, Instagram Reels, Facebook Reels.</p></details><details data-analytics-id="views"><summary>Сколько просмотров нужно?</summary><p>Не менее 500 настоящих просмотров одного видео. Купленные и искусственные просмотры не учитываются. Просмотры с разных платформ не суммируются.</p></details><details data-analytics-id="video_removal"><summary>Можно ли удалить видео после публикации?</summary><p>Рекомендуем не удалять видео и оставить его в открытом доступе, пока мы проверяем вашу заявку. Так мы сможем подтвердить выполнение условий акции и активировать для вас 3 месяца PRO.</p></details><details data-analytics-id="reward"><summary>Как получить PRO?</summary><p>Мы проверим твоё видео вручную и сообщим результат по электронной почте. После одобрения вручную выдадим 3 месяца PRO. Одна награда на участника.</p></details><details data-analytics-id="play_review"><summary>Нужен ли отзыв в Google Play?</summary><p>Нет. Оценка или отзыв в Google Play не требуются.</p></details></div></section>
 <section class="section container download" id="download"><div>
 <img src="../assets/icon.webp" width="64" height="64" alt="" loading="lazy">
 <div><h2>Попробуй Trako уже сегодня</h2><p>Закрепи телефон, наведи рамку и включи наблюдение за очередью.</p></div>
@@ -99,4 +102,12 @@
 <a href="privacy.html">Политика конфиденциальности</a>
 <a href="terms.html">Условия акции</a>
 <a href="mailto:alphafuture.studio@gmail.com">Связь с разработчиком</a>
-</nav><a class="email" href="mailto:alphafuture.studio@gmail.com">alphafuture.studio@gmail.com</a></div></footer></body></html>
+</nav><a class="email" href="mailto:alphafuture.studio@gmail.com">alphafuture.studio@gmail.com</a>
+<button id="analytics-settings" type="button" class="button secondary" hidden>Настройки аналитики</button>
+</div></footer>
+<aside id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+<h2 id="analytics-consent-title">Настройки аналитики</h2><p>С вашего согласия Google Analytics использует файлы cookie для измерения посещений и действий на сайте. Изменить выбор можно внизу страницы.</p>
+<div class="actions">
+<button type="button" class="button secondary" data-analytics-decline>Отклонить</button>
+<button type="button" class="button secondary" data-analytics-accept>Разрешить аналитику</button>
+</div></aside></body></html>

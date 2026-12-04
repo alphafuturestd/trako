@@ -35,7 +35,7 @@
       [
         [
           "Зніми відео",
-          "Покажи, як працює Trako."
+          "Покажи, як працює застосунок, і назви його «Trako» вголос або додай назву Trako на екран."
         ],
         [
           "Опублікуй відео",
@@ -59,10 +59,7 @@
       "link_error": "Введи публічне посилання з вибраної платформи.",
       "instructions": "Відкриється твоя поштова програма. Перевір заявку й натисни «Надіслати»."
     },
-    "disclosure": [
-      "Маркування промоційного контенту",
-      "Повідом глядачам, що за відео можна отримати PRO, і скористайся потрібною позначкою на вибраній платформі."
-    ],
+    "disclosure": "Маркування промоційного контенту",
     "faq": [
       "Запитання про акцію",
       [
@@ -165,7 +162,7 @@
       [
         [
           "Record a video",
-          "Show how Trako works."
+          "Show how the app works and say “Trako” aloud or display the name Trako on screen."
         ],
         [
           "Publish your video",
@@ -189,10 +186,7 @@
       "link_error": "Enter a public link from the selected platform.",
       "instructions": "Your email application will open. Review the application and press Send."
     },
-    "disclosure": [
-      "Promotional content disclosure",
-      "Tell viewers that you may receive PRO for the video and use the disclosure required by the platform."
-    ],
+    "disclosure": "Promotional content disclosure",
     "faq": [
       "Promotion FAQ",
       [
@@ -295,7 +289,7 @@
       [
         [
           "Сними видео",
-          "Покажи, как работает Trako."
+          "Покажи, как работает приложение, и произнеси название «Trako» вслух или добавь его на экран."
         ],
         [
           "Опубликуй видео",
@@ -319,10 +313,7 @@
       "link_error": "Введи публичную ссылку с выбранной платформы.",
       "instructions": "Откроется почтовое приложение. Проверь заявку и нажми «Отправить»."
     },
-    "disclosure": [
-      "Маркировка рекламного контента",
-      "Сообщи зрителям, что за видео можно получить PRO, и используй обязательную маркировку выбранной платформы."
-    ],
+    "disclosure": "Маркировка рекламного контента",
     "faq": [
       "Вопросы об акции",
       [
@@ -425,7 +416,7 @@
       [
         [
           "Nagraj wideo",
-          "Pokaż jak działa Trako."
+          "Pokaż, jak działa aplikacja, i wypowiedz nazwę „Trako” lub wyświetl ją na ekranie."
         ],
         [
           "Opublikuj swój film",
@@ -449,10 +440,7 @@
       "link_error": "Wprowadź publiczny link z wybranej platformy.",
       "instructions": "Otworzy się Twoja aplikacja e-mail. Przejrzyj aplikację i naciśnij Wyślij."
     },
-    "disclosure": [
-      "Ujawnianie treści promocyjnych",
-      "Poinformuj widzów, że możesz otrzymać PRO za film i skorzystaj z informacji wymaganych przez platformę."
-    ],
+    "disclosure": "Ujawnianie treści promocyjnych",
     "faq": [
       "Często zadawane pytania dotyczące promocji",
       [
@@ -555,7 +543,7 @@
       [
         [
           "Nehmen Sie ein Video auf",
-          "Zeigen Sie, wie Trako funktioniert."
+          "Zeig, wie die App funktioniert, und sag den Namen „Trako“ oder blende ihn im Video ein."
         ],
         [
           "Veröffentlichen Sie Ihr Video",
@@ -579,10 +567,7 @@
       "link_error": "Geben Sie einen öffentlichen Link von der ausgewählten Plattform ein.",
       "instructions": "Ihre E-Mail-Anwendung wird geöffnet. Überprüfen Sie den Antrag und klicken Sie auf Senden."
     },
-    "disclosure": [
-      "Offenlegung von Werbeinhalten",
-      "Sagen Sie den Zuschauern, dass Sie möglicherweise PRO für das Video erhalten und nutzen Sie die von der Plattform geforderte Offenlegung."
-    ],
+    "disclosure": "Offenlegung von Werbeinhalten",
     "faq": [
       "Häufig gestellte Fragen zu Werbeaktionen",
       [
@@ -685,7 +670,7 @@
       [
         [
           "Înregistrați un videoclip",
-          "Arată cum funcționează Trako."
+          "Arată cum funcționează aplicația și spune numele „Trako” cu voce tare sau afișează-l pe ecran."
         ],
         [
           "Publicați-vă videoclipul",
@@ -709,10 +694,7 @@
       "link_error": "Introduceți un link public de pe platforma selectată.",
       "instructions": "Aplicația dvs. de e-mail se va deschide. Examinați aplicația și apăsați pe Trimitere."
     },
-    "disclosure": [
-      "Dezvăluirea conținutului promoțional",
-      "Spuneți spectatorilor că este posibil să primiți PRO pentru videoclip și să utilizați dezvăluirea cerută de platformă."
-    ],
+    "disclosure": "Dezvăluirea conținutului promoțional",
     "faq": [
       "Întrebări frecvente privind promovarea",
       [
@@ -815,7 +797,7 @@
       [
         [
           "Video kaydetme",
-          "Trako'nin nasıl çalıştığını gösterin."
+          "Uygulamanın nasıl çalıştığını göster. “Trako” adını söyle veya ekranda yazılı olarak göster."
         ],
         [
           "Videonuzu yayınlayın",
@@ -839,10 +821,7 @@
       "link_error": "Seçilen platformdan herkese açık bir bağlantı girin.",
       "instructions": "E-posta uygulamanız açılacaktır. Uygulamayı gözden geçirin ve Gönder'e basın."
     },
-    "disclosure": [
-      "Promosyon içeriği açıklaması",
-      "İzleyicilere video için PRO alabileceğinizi ve platformun gerektirdiği açıklamayı kullanabileceğinizi söyleyin."
-    ],
+    "disclosure": "Promosyon içeriği açıklaması",
     "faq": [
       "Promosyon SSS",
       [
@@ -945,7 +924,7 @@
       [
         [
           "Запишете видеоклип",
-          "Покажете как работи Trako."
+          "Покажи как работи приложението и кажи името „Trako“ или го изпиши на екрана."
         ],
         [
           "Публикувайте вашето видео",
@@ -969,10 +948,7 @@
       "link_error": "Въведете публична връзка от избраната платформа.",
       "instructions": "Вашето имейл приложение ще се отвори. Прегледайте приложението и натиснете Изпрати."
     },
-    "disclosure": [
-      "Разкриване на промоционално съдържание",
-      "Кажете на зрителите, че може да получите PRO за видеоклипа и използвайте разкриването, изисквано от платформата."
-    ],
+    "disclosure": "Разкриване на промоционално съдържание",
     "faq": [
       "Често задавани въпроси за промоцията",
       [
@@ -1075,7 +1051,7 @@
       [
         [
           "Nahrajte video",
-          "Ukažte, jak funguje Trako."
+          "Ukažte, jak aplikace funguje, a vyslovte název „Trako“ nebo ho zobrazte na obrazovce."
         ],
         [
           "Zveřejněte své video",
@@ -1099,10 +1075,7 @@
       "link_error": "Zadejte veřejný odkaz z vybrané platformy.",
       "instructions": "Otevře se vaše e-mailová aplikace. Zkontrolujte aplikaci a stiskněte Odeslat."
     },
-    "disclosure": [
-      "Zveřejňování propagačního obsahu",
-      "Řekněte divákům, že můžete za video získat PRO a použít zveřejnění požadované platformou."
-    ],
+    "disclosure": "Zveřejňování propagačního obsahu",
     "faq": [
       "Často kladené otázky o propagaci",
       [
@@ -1205,7 +1178,7 @@
       [
         [
           "Nahrajte video",
-          "Ukážte, ako funguje Trako."
+          "Ukážte, ako aplikácia funguje, a vyslovte názov „Trako“ alebo ho zobrazte na obrazovke."
         ],
         [
           "Zverejnite svoje video",
@@ -1229,10 +1202,7 @@
       "link_error": "Zadajte verejný odkaz z vybranej platformy.",
       "instructions": "Otvorí sa vaša e-mailová aplikácia. Skontrolujte aplikáciu a stlačte Odoslať."
     },
-    "disclosure": [
-      "Sprístupnenie propagačného obsahu",
-      "Povedzte divákom, že za video môžete získať PRO a použiť sprístupnenie informácií vyžadované platformou."
-    ],
+    "disclosure": "Sprístupnenie propagačného obsahu",
     "faq": [
       "Často kladené otázky o propagácii",
       [
@@ -1335,7 +1305,7 @@
       [
         [
           "Videó rögzítése",
-          "Mutassa be, hogyan működik az Trako."
+          "Mutasd meg, hogyan működik az alkalmazás, és mondd ki vagy jelenítsd meg a képernyőn a „Trako” nevet."
         ],
         [
           "Tedd közzé a videódat",
@@ -1359,10 +1329,7 @@
       "link_error": "Adjon meg egy nyilvános hivatkozást a kiválasztott platformról.",
       "instructions": "Megnyílik az e-mail alkalmazás. Tekintse át az alkalmazást, és nyomja meg a Küldés gombot."
     },
-    "disclosure": [
-      "Promóciós tartalom közzététele",
-      "Mondja el a nézőknek, hogy PRO-t kaphat a videóért, és használja a platform által megkövetelt közzétételt."
-    ],
+    "disclosure": "Promóciós tartalom közzététele",
     "faq": [
       "Promóció GYIK",
       [
@@ -1465,7 +1432,7 @@
       [
         [
           "Įrašykite vaizdo įrašą",
-          "Parodykite, kaip veikia Trako."
+          "Parodykite, kaip veikia programėlė, ir garsiai pasakykite jos pavadinimą „Trako“ arba parodykite jį ekrane."
         ],
         [
           "Paskelbkite savo vaizdo įrašą",
@@ -1489,10 +1456,7 @@
       "link_error": "Įveskite viešą nuorodą iš pasirinktos platformos.",
       "instructions": "Atsidarys jūsų el. pašto programa. Peržiūrėkite programą ir paspauskite Siųsti."
     },
-    "disclosure": [
-      "Reklaminio turinio atskleidimas",
-      "Pasakykite žiūrovams, kad galite gauti PRO už vaizdo įrašą, ir naudokitės platformos reikalaujamu atskleidimu."
-    ],
+    "disclosure": "Reklaminio turinio atskleidimas",
     "faq": [
       "Reklamos DUK",
       [
@@ -1595,7 +1559,7 @@
       [
         [
           "grabar un vídeo",
-          "Muestra cómo funciona Trako."
+          "Muestra cómo funciona la aplicación y di «Trako» en voz alta o muestra el nombre en pantalla."
         ],
         [
           "Publica tu vídeo",
@@ -1619,10 +1583,7 @@
       "link_error": "Ingrese un enlace público de la plataforma seleccionada.",
       "instructions": "Se abrirá su aplicación de correo electrónico. Revise la solicitud y presione Enviar."
     },
-    "disclosure": [
-      "Divulgación de contenido promocional",
-      "Dígales a los espectadores que puede recibir PRO por el video y utilizar la divulgación requerida por la plataforma."
-    ],
+    "disclosure": "Divulgación de contenido promocional",
     "faq": [
       "Preguntas frecuentes sobre la promoción",
       [
@@ -1725,7 +1686,7 @@
       [
         [
           "Enregistrer une vidéo",
-          "Montrez comment fonctionne Trako."
+          "Montrez comment fonctionne l’application et prononcez le nom « Trako » ou affichez-le à l’écran."
         ],
         [
           "Publiez votre vidéo",
@@ -1749,10 +1710,7 @@
       "link_error": "Entrez un lien public depuis la plateforme sélectionnée.",
       "instructions": "Votre application de messagerie s'ouvrira. Examinez la demande et appuyez sur Envoyer."
     },
-    "disclosure": [
-      "Divulgation du contenu promotionnel",
-      "Dites aux téléspectateurs que vous pouvez recevoir PRO pour la vidéo et utilisez la divulgation requise par la plateforme."
-    ],
+    "disclosure": "Divulgation du contenu promotionnel",
     "faq": [
       "FAQ sur les promotions",
       [
@@ -1855,7 +1813,7 @@
       [
         [
           "Registra un video",
-          "Mostra come funziona Trako."
+          "Mostra come funziona l’app e pronuncia il nome «Trako» oppure mostralo sullo schermo."
         ],
         [
           "Pubblica il tuo video",
@@ -1879,10 +1837,7 @@
       "link_error": "Inserisci un collegamento pubblico dalla piattaforma selezionata.",
       "instructions": "Si aprirà la tua applicazione di posta elettronica. Esaminare l'applicazione e premere Invia."
     },
-    "disclosure": [
-      "Divulgazione dei contenuti promozionali",
-      "Spiega agli spettatori che potresti ricevere PRO per il video e utilizza l'informativa richiesta dalla piattaforma."
-    ],
+    "disclosure": "Divulgazione dei contenuti promozionali",
     "faq": [
       "Domande frequenti sulla promozione",
       [
@@ -1985,7 +1940,7 @@
       [
         [
           "Neem een video op",
-          "Laat zien hoe Trako werkt."
+          "Laat zien hoe de app werkt en spreek de naam ‘Trako’ uit of zet die in beeld."
         ],
         [
           "Publiceer uw video",
@@ -2009,10 +1964,7 @@
       "link_error": "Voer een openbare link in van het geselecteerde platform.",
       "instructions": "Uw e-mailtoepassing wordt geopend. Controleer de aanvraag en druk op Verzenden."
     },
-    "disclosure": [
-      "Openbaarmaking van promotionele inhoud",
-      "Vertel kijkers dat je mogelijk PRO ontvangt voor de video en maak gebruik van de door het platform vereiste openbaarmaking."
-    ],
+    "disclosure": "Openbaarmaking van promotionele inhoud",
     "faq": [
       "Veelgestelde vragen over promotie",
       [
@@ -2115,7 +2067,7 @@
       [
         [
           "Бейне түсіріңіз",
-          "Trako қалай жұмыс істейтінін көрсетіңіз."
+          "Қолданбаның қалай жұмыс істейтінін көрсетіңіз. «Trako» атауын дауыстап айтыңыз немесе экранға жазыңыз."
         ],
         [
           "Бейнеңізді жариялаңыз",
@@ -2139,10 +2091,7 @@
       "link_error": "Таңдалған платформадан жалпыға ортақ сілтемені енгізіңіз.",
       "instructions": "Электрондық пошта қолданбаңыз ашылады. Қолданбаны қарап шығыңыз және Жіберу түймесін басыңыз."
     },
-    "disclosure": [
-      "Жарнамалық мазмұнды ашу",
-      "Көрермендерге бейне үшін PRO ала алатыныңызды айтыңыз және платформа талап ететін ашуды пайдаланыңыз."
-    ],
+    "disclosure": "Жарнамалық мазмұнды ашу",
     "faq": [
       "Жарнама туралы жиі қойылатын сұрақтар",
       [
@@ -2245,7 +2194,7 @@
       [
         [
           "Запісаць відэа",
-          "Пакажыце, як працуе Trako."
+          "Пакажы, як працуе праграма, і вымаві назву «Trako» ўголас або дадай яе на экран."
         ],
         [
           "Апублікаваць сваё відэа",
@@ -2269,10 +2218,7 @@
       "link_error": "Увядзіце публічную спасылку з абранай платформы.",
       "instructions": "Адкрыецца ваша паштовая праграма. Праглядзіце заяўку і націсніце Адправіць."
     },
-    "disclosure": [
-      "Раскрыццё рэкламнага кантэнту",
-      "Скажыце гледачам, што вы можаце атрымаць PRO за відэа і выкарыстоўваць раскрыццё інфармацыі, якое патрабуе платформа."
-    ],
+    "disclosure": "Раскрыццё рэкламнага кантэнту",
     "faq": [
       "FAQ па прасоўванні",
       [
@@ -2375,7 +2321,7 @@
       [
         [
           "Ierakstiet video",
-          "Parādiet, kā darbojas Trako."
+          "Parādiet, kā lietotne darbojas, un izrunājiet nosaukumu “Trako” vai parādiet to ekrānā."
         ],
         [
           "Publicējiet savu video",
@@ -2399,10 +2345,7 @@
       "link_error": "Ievadiet publisko saiti no atlasītās platformas.",
       "instructions": "Tiks atvērta jūsu e-pasta programma. Pārskatiet pieteikumu un nospiediet Sūtīt."
     },
-    "disclosure": [
-      "Reklāmas satura atklāšana",
-      "Pastāstiet skatītājiem, ka varat saņemt PRO par videoklipu, un izmantojiet platformas pieprasīto informāciju."
-    ],
+    "disclosure": "Reklāmas satura atklāšana",
     "faq": [
       "Reklāmas FAQ",
       [
